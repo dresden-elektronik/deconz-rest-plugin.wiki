@@ -9,7 +9,7 @@ Section | Resource | Conclusion
 [Scenes](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Scenes) | `/scenes` | Incompatible, but not used by homebridge-hue.
 [Sensors](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Sensors) | `/sensors` | t.b.d.
 [Rules](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Rules) | `/rules` | t.b.d.
-[Configuration](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Configuration) | `/config` | Incompatible - deCONZ doesn't provide an unauthenticated GET `/api/config` (vs. GET `/api/<username>/config`).
+[Configuration](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Configuration) | `/config` | t.b.d.
 [Info](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Info) | | Deprecated.
 [Resourcelinks](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Resourcelinks) | `/resourcelinks` | Not used by homebridge-hue.
 [Capabilities](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Capabilities) | `/capabilities` | Not used by homebridge-hue.
