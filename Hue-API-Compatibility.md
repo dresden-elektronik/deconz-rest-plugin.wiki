@@ -2,12 +2,12 @@ These pages document the differences between the [deCONZ REST API](http://dresde
 
 Section | Resource | Conclusion
 ------- | -------- | -------
-[Bridge Discovery](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Bridge-Discovery) | | Incompatible.
-[Lights](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Lights) | `/lights` | Compatible from an API perspective.  Handling of colours seems to be slightly different.
-[Groups](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Groups) | `/groups` | Incompatible.
+[Bridge Discovery](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Bridge-Discovery) | | Significant application changes needed.
+[Lights](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Lights) | `/lights` | No application changes needed.  Handling of colours seems to be slightly different.
+[Groups](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Groups) | `/groups` | Significant application changes needed.  Notably deCONZ doesn't return the details per group on a GET of `/groups`, so groups need to be polled individually.
 [Schedules](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Schedules) | `/schedules` | t.b.d.
-[Scenes](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Scenes) | `/scenes` | Incompatible, but not used by homebridge-hue.
-[Sensors](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Sensors) | `/sensors` | t.b.d.
+[Scenes](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Scenes) | `/scenes` | Not used by homebridge-hue.
+[Sensors](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Sensors) | `/sensors` | t.b.d.<br>Some application changes needed, as deCONZ reports a different sensor type (e.g. `ZHASwitch` vs `ZLLSwitch` for the Hue dimmer switch).
 [Rules](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Rules) | `/rules` | t.b.d.
 [Configuration](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Configuration) | `/config` | t.b.d.
 [Info](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Info) | | Deprecated.
