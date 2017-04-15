@@ -22,7 +22,7 @@ USN: uuid:2f402f80-da50-11e1-9b23-001788xxxxxx::upnp:rootdevice
 
 The `hue-bridgeid` header field contains the serial number of the Hue bridge.  This serial number is based on the bridge's Ethernet MAC address (and differs from the bridge's ZigBee MAC address).  Likewise, the UUID is based on the Ethernet MAC address.
 
-Note that the Hue bridge returns too many responses, and doesn't honour the search parameters, see [Hue Developer Forum](https://developers.meethue.com/content/m-search-always-responds-whatever-st).
+Note that the Hue bridge returns too many responses, and doesn't honour the search parameters, see the [Hue Developer Forum](https://developers.meethue.com/content/m-search-always-responds-whatever-st).
 
 When doing an UPnP `M-SEARCH` discovery request, deCONZ responds with:
 ```
@@ -70,7 +70,7 @@ GWID.phoscon.de:0x00212effffxxxxxx
 ```
 
 ## Conclusion
-Both the Hue bridge and deCONZ can be discovered through UPnP, by scanning for `IpBridge` in the `SERVER` header field, but additional validation is required to determine what type of IpBridge we've found.  This could be by checking the XML description provided by the `LOCATION` header field, or, preferably, by querying the bridge.
+Both the Hue bridge and deCONZ can be discovered through UPnP, by scanning for `IpBridge` in the `SERVER` header field, but additional validation is required to determine what type of IpBridge we've found.  This could be by checking the XML description provided by the `LOCATION` header field, or, preferably, by querying the bridge configuration, see below.
 
 Alternatively, a Hue bridge can be recognised by scanning for the `hue-bridgeid` header field, and deCONZ by scanning for the `GWID.phoscon.de` header field, but this requires app changes.
 
