@@ -90,7 +90,7 @@ The MeetHue portal at `https://www.meethue.com/api/nupnp` returns the following 
 
 The `id` attribute contains the Hue bridge serial number, based on the Ethernet MAC address.  This is consistent with the `hue-bridgeid` header in UPnP discovery.
 
-The dresden electronik portal at `https://dresden-light.appspot.com/discover` returns the following JSON body:
+The dresden elektronik portal at `https://dresden-light.appspot.com/discover` returns the following JSON body:
 ```json
 [
   {
@@ -108,7 +108,7 @@ The `id` attribute contains the (Ethernet) MAC address of the Raspberry Pi runni
 Note that the Hue bridge always uses port 80, whereas deCONZ might use a different port.
 
 ## Conclusion
-Both the Hue bridge and deCONZ can be discovered through their respective vendor portals.  As these are different portals, an app change is needed to include the dresden electronik portal.
+Both the Hue bridge and deCONZ can be discovered through their respective vendor portals.  As these are different portals, an app change is needed to include the dresden elektronik portal.
 
 # Description
 The Hue bridge XML description contains the following:
