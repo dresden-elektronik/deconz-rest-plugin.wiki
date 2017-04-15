@@ -3,7 +3,7 @@ These pages document the differences between the [deCONZ REST API](http://dresde
 Section | Resource | Conclusion
 ------- | -------- | -------
 [Bridge Discovery](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Bridge-Discovery) | | Incompatible.
-[Lights](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Lights) | `/lights` | Largely compatible from an API perspective.  Handling of colours is different.
+[Lights](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Lights) | `/lights` | Compatible from an API perspective.  Handling of colours seems to be slightly different.
 [Groups](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Groups) | `/groups` | Incompatible.
 [Schedules](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Schedules) | `/schedules` | t.b.d.
 [Scenes](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Scenes) | `/scenes` | Incompatible, but not used by homebridge-hue.
