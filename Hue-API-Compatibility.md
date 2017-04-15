@@ -1,4 +1,4 @@
-These pages document the differences between the [deCONZ REST API](http://dresden-elektronik.github.io/deconz-rest-doc/) and the [Philips Hue API](https://developers.meethue.com/philips-hue-api).  Ultimately, we would like Philips Hue applications (like my [Homebridge plugin](https://github.com/ebaauw/homebridge-hue)) to work unaltered with deCONZ.
+These pages document the differences between the [deCONZ REST API](http://dresden-elektronik.github.io/deconz-rest-doc/), v2_04_40 beta, and the [Philips Hue API](https://developers.meethue.com/philips-hue-api), v1.17.0.  Ultimately, we would like Philips Hue applications (like my [Homebridge plugin](https://github.com/ebaauw/homebridge-hue)) to work unaltered with deCONZ.
 
 Section | Resource | Conclusion
 ------- | -------- | -------
