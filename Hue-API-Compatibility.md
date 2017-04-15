@@ -6,10 +6,10 @@ Section | Resource | Conclusion
 [Lights](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Lights) | `/lights` | No application changes needed.  <br>Handling of colours seems to be slightly different.
 [Groups](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Groups) | `/groups` | Major application changes needed.  Notably deCONZ doesn't return the details per group on a GET of `/groups`, so groups need to be polled individually.
 [Schedules](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Schedules) | `/schedules` | t.b.d.
-[Scenes](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Scenes) | `/scenes` | Not used by homebridge-hue.
+[Scenes](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Scenes) | `/scenes` | Major application changes needed, but not used by homebridge-hue.
 [Sensors](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Sensors) | `/sensors` | t.b.d.<br>Minor application changes needed, as deCONZ reports a different sensor type (e.g. `ZHASwitch` vs `ZLLSwitch` for the Hue dimmer switch).
 [Rules](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Rules) | `/rules` | t.b.d.
 [Configuration](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Configuration) | `/config` | t.b.d.
 [Info](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Info) | | Deprecated.
-[Resourcelinks](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Resourcelinks) | `/resourcelinks` | Not used by homebridge-hue.
-[Capabilities](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Capabilities) | `/capabilities` | Not used by homebridge-hue.
+[Resourcelinks](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Resourcelinks) | `/resourcelinks` | Not supported by deCONZ, but not used by homebridge-hue.
+[Capabilities](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Capabilities) | `/capabilities` | Not supported by deCONZ, but not used by homebridge-hue.
