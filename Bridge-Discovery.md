@@ -252,7 +252,7 @@ deCONZ doesn't provide a way to verify the device unauthenticated.  An authentic
 }
 ```
 
-Note that `modelid` and `bridgeid` are missing, that `apiversion` is wrong.
+Note that `modelid` and `bridgeid` are missing and that `apiversion` is wrong.
 
 ## Conclusion
 In it's current form, the deCONZ bridge configuration doesn't help in bridge discovery and validation. 
