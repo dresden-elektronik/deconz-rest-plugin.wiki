@@ -189,7 +189,7 @@ The deCONZ XML description contains the following:
 </root>
 ```
 
-I have not been able to figure out where the `serialNumber` comes from.
+I have not been able to figure out where the `serialNumber` or `modelNumber` come from.
 
 ## Conclusion
 Apart from the `modelName`, the XML description doesn't seem particularly useful.  Note that a v1 Hue bridge also uses `Philips hue bridge 2012`.
