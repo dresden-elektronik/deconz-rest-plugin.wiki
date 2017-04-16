@@ -90,6 +90,7 @@ On a GET of the same group, the deCONZ REST API returns:
 Attribute | Hue | deCONZ | Remarks
 --------- | --- | ------ | -------
 `action` | Y | Y |
+`action.alert` | Y | N | Missing from the deCONZ API.
 `action.bri` | Y | Y |
 `action.colormode` | Y | | Missing from the deCONZ API.
 `action.ct` | Y | Y |
