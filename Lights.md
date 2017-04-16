@@ -1,5 +1,5 @@
 ## Get Light State
-On a GET `/lights/1`, the Hue API returns:
+On a GET of a single light, `/lights/1`, the Hue API returns:
 ```json
 {
   "state": {
@@ -59,8 +59,8 @@ On a GET of the same light, the deCONZ REST API returns:
 ### Comparison
 Attribute | Hue | deCONZ | Remarks
 ----------| --- | ------ | -------
-`etag` | | Y | Valuable addition by deCONZ. 
-`hascolor` | | Y | Seems redundant - could be derived from `type`.
+`etag` | | Y | Missing from the Hue API.
+`hascolor` | | Y | Missing from the Hue API.  Seems redundant - could be derived from `type`.
 `manufacturer` | Y | Y |
 `modelid` | Y | Y |
 `name` | Y | Y
@@ -71,14 +71,14 @@ Attribute | Hue | deCONZ | Remarks
 `state.colormode` | Y | Y |
 `state.ct` | Y | Y |
 `state.effect` | Y | Y |
-`state.hue` | Y | Y | Values differ.
+`state.hue` | Y | Y | Values differ, see below.
 `state.on` | Y | Y |
 `state.reachable` | Y | Y |
-`state.sat` | Y | Y | Values differ.
-`state.xy` | Y | Y | Values differ.  Hue bridge limits the values to four decimals, deCONZ uses six decimals.
-`swversion` | Y | Y
-`type` | Y | Y
-`uniqueid` | Y | Y
+`state.sat` | Y | Y | Values differ, see below.
+`state.xy` | Y | Y | Values differ, see below. <br> Hue bridge limits the values to four decimals, deCONZ uses six decimals.
+`swversion` | Y | Y |
+`type` | Y | Y |
+`uniqueid` | Y | Y |
 
 ### Notes
 The deCONZ API returns the attributes in alphabetical order of key; the Hue API returns the attributes in a pre-defined logical (?) order.  This is not an issue from an API perspective, as the order of keys within an JSON object doesn't matter.
