@@ -99,7 +99,7 @@ Attribute | Hue | deCONZ | Remarks
 `action.on` | Y | Y |
 `action.sat` | Y | Y | Different values (see [Lights](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Lights)).
 `action.xy` | Y | Y | Different values (see [Lights](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Lights)).
-`class` | Y | | Indicates the room type for `Room` groups, see `type`.  Not used by homebridge-hue.
+`class` | Y | | Missing from the deCONZ API, but not used by homebridge-hue. <br>Indicates the room type for `Room` groups, see `type`.
 `devicemembership` | N | Y | Missing from the Hue API, as it does not support binding switches or sensors to groups.
 `etag` | | Y | Missing from the Hue API.
 `hidden` | | Y | Missing from the Hue API.  Used by the Wireless Light Control web application.
@@ -108,12 +108,12 @@ Attribute | Hue | deCONZ | Remarks
 `lightsequence` | | Y | Missing from the Hue API.  Used by the Wireless Light Control web application.
 `multideviceids` | | Y | Missing from the Hue API, which does not create any group resource for the FLS-PP.  Currently, homebridge-hue exposes the FLS-PP to HomeKit as a single Light accessory with two LightBulb services.  It matches the light resources corresponding to the different endpoints through (the MAC address in) the `uniqueid`.
 `name` | Y | Y |
-`recycle` | Y | | Missing from the deCONZ API.  Not used by homebridge-hue.
+`recycle` | Y | | Missing from the deCONZ API, but not used by homebridge-hue.
 `scenes` | | Y | Missing from the Hue API, which uses a separate `/scenes` resource.  homebridge-hue does not support scenes.
 `state` | Y | Y | Is an object in the Hue API, but a number in the deCONZ API.  Has been deprecated in the deCONZ API.  
-`state.all_on` | Y | | Missing from deCONZ.
-`state.any_on` | Y | | Missing from deCONZ.
-`type` | Y | | Missing from deCONZ.  Indicates the type of group: `Lightgroup`, `Room`, `Luminaire`, or `Lightsource`.  The latter two are used for multisource luminaires, like the Hue Beyond, which contain multiple ZigBee devices (light modules).  I don't have any of these, and I don't know of any homebridge-hue user who has one either, so homebridge-hue does not (yet) support these.  `Room` groups are like regular `Lightgroup` groups, with the additional limitation that a light can belong to only one `Room` group.  The Hue app uses these to create HomeKit rooms and to assign HomeKit light accessories to these.
+`state.all_on` | Y | | Missing from the deCONZ API.
+`state.any_on` | Y | | Missing from the deCONZ API.
+`type` | Y | | Missing from the deCONZ API.  Indicates the type of group: `Lightgroup`, `Room`, `Luminaire`, or `Lightsource`.  The latter two are used for multisource luminaires, like the Hue Beyond, which contain multiple ZigBee devices (light modules).  I don't have any of these, and I don't know of any homebridge-hue user who has one either, so homebridge-hue does not (yet) support these.  `Room` groups are like regular `Lightgroup` groups, with the additional limitation that a light can belong to only one `Room` group.  The Hue app uses these to create HomeKit rooms and to assign HomeKit light accessories to these.
 
 # Get All Groups
 
