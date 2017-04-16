@@ -4,7 +4,7 @@ Section | Resource | Conclusion
 ------- | -------- | -------
 [Bridge Discovery](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Bridge-Discovery) | | Major application changes needed.
 [Lights](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Lights) | `/lights` | No application changes needed.  <br>Handling of colours seems to be slightly different.
-[Groups](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Groups) | `/groups` | Major application changes needed.  Notably deCONZ doesn't return the details per group on a GET of `/groups`, so groups need to be polled individually.
+[Groups](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Groups) | `/groups` | Major application changes needed. <br>Notably deCONZ doesn't return the details per group on a GET of `/groups`, so groups need to be polled individually.
 [Schedules](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Schedules) | `/schedules` | t.b.d.
 [Scenes](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Scenes) | `/scenes` | Major application changes needed, but not used by homebridge-hue.
 [Sensors](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Sensors) | `/sensors` | t.b.d.<br>Minor application changes needed, as deCONZ reports a different sensor type (e.g. `ZHASwitch` vs `ZLLSwitch` for the Hue dimmer switch).
