@@ -60,7 +60,7 @@ On a GET of the same light, the deCONZ REST API returns:
 Attribute | Hue | deCONZ | Remarks
 ----------| --- | ------ | -------
 `etag` | | Y | Missing from the Hue API.
-`hascolor` | | Y | Missing from the Hue API.  Seems redundant - could be derived from `type`.
+`hascolor` | | Y | Missing from the Hue API. <br>Seems redundant - could be derived from `type`.
 `manufacturer` | Y | Y |
 `modelid` | Y | Y |
 `name` | Y | Y
@@ -75,7 +75,7 @@ Attribute | Hue | deCONZ | Remarks
 `state.on` | Y | Y |
 `state.reachable` | Y | Y |
 `state.sat` | Y | Y | Values differ, see below.
-`state.xy` | Y | Y | Values differ, see below. <br> Hue bridge limits the values to four decimals, deCONZ uses six decimals.
+`state.xy` | Y | Y | Values differ, see below. <br>The Hue API limits the values to four decimals, the deCONZ API uses six decimals.
 `swversion` | Y | Y |
 `type` | Y | Y |
 `uniqueid` | Y | Y |
