@@ -65,6 +65,7 @@ Attribute | Hue | deCONZ | Remarks
 `modelid` | Y | Y |
 `name` | Y | Y
 `pointsymbol` | | Y | Has been removed from Hue API.
+`state` | Y | Y |
 `state.alert` | Y | Y |
 `state.bri` | Y | Y | 
 `state.colormode` | Y | Y |
