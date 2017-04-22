@@ -2,7 +2,7 @@ These pages document the differences between the [deCONZ REST API](http://dresde
 
 Section | Resource | Conclusion
 ------- | -------- | -------
-[Bridge Discovery](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Bridge-Discovery) | | Major application changes needed, see issue #19.
+[Bridge Discovery](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Bridge-Discovery) | | Major application changes needed.
 [Lights](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Lights) | `/lights` | Minor application changes needed.  <br>Handling of colours seems to be slightly different.
 [Groups](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Groups) | `/groups` | Major application changes needed. <br>Notably deCONZ doesn't return the details per group on a GET of `/groups`, so groups need to be polled individually.
 [Schedules](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Schedules) | `/schedules` | t.b.d.
