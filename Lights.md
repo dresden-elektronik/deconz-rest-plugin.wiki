@@ -83,13 +83,27 @@ Attribute | Hue | deCONZ | Remarks
 `uniqueid` | Y | Y |
 
 ### Notes
+#### Brightness
+When PUTing `{"bri": 0}` to a light `state`, the Hue API turns down the light to minimum brightness, but the deCONZ API turns off the light.  When subsequently trying to set `{"bri": 254}', deCONZ throws an error 201, `parameter, /lights/xx/bri, is not modifiable. Device is set to off.`
+
+The Hue API only shows `state.bri` for lights that actually support dimming.  The deCONZ API also shows `state.bri` for _On/off plugin units_.
+
+#### Colour Temperature
 Both the Hue API and the deCONZ API seem to base `state.ct` on the _Color temparature_ attribute (0x0007) in the _Color  control_ cluster (0x0300).  The value of this attribute is used directly, without any conversions.
 
+The Hue API only shows `state.ct` for lights that actually support colour temperature.  The deCONZ API also shows `state.ct` for _Color Lights_.
+
+#### Colour
 The Hue API seems to base `state.hue` on the _Enhanced current hue_ attribute (0x4000) in the _Color Control_ cluster.  The value of this attribute is used directly, without any conversions.  The deCONZ API reports a slightly different value, which doesn't seem to be based on the _Current hue_ attribute (0x0000) either.
 
-The Hue bridge seems to base `state.sat` on the _Current saturation_ attribute (0x0002) in the _Color  control_ cluster (0x0300).  The value of this attribute is used directly, without any conversions.  Sometimes the deCONZ API reports a slightly different value.
+The Hue API seems to base `state.sat` on the _Current saturation_ attribute (0x0002) in the _Color  control_ cluster (0x0300).  The value of this attribute is used directly, without any conversions.  Sometimes the deCONZ API reports a slightly different value.
 
 The Hue API seems to base `state.xy[0]` on the _Current x_ attribute (0x0003) and `state.xy[1]` on the _Current y_ attribute (0x0004) in the _Color  control_ cluster (0x0300).  The attributes are `u16`; the API values are float, which are derived by dividing the attribute values by `65536`.  The deCONZ API reports slightly different values.
+
+The Hue API only shows `state.hue`, `state.sat`, and `state.xy` for lights that actually support colour.  The deCONZ API also shows these attributes for _Color temperature lights_.
+
+The Hue API only shows `state.effect` for lights that actually support colour.  The deCONZ API shows `state.effect` for any light or plug-in unit.
+
 
 ## Get All Lights
 Both the Hue API and the deCONZ API report the same attributes per light as when getting a single light resource.  The Hue API returns the lights in numerical order; the deCONZ API returns the lights in alphabetical order (see issue #22).  Again, from an API perspective this doesn't matter, as JSON doesn't define any order of keys within an object.
