@@ -1,7 +1,9 @@
 This page documents the differences between the Hue API and the deCONZ API for the `/lights` resource.
 
 ## Get Light State
-On a GET of a single light, `/lights/1`, the Hue API returns (my formatting and sorting):
+
+### Extended Colour Light
+On a GET of an _Extended color light_, the Hue API returns (my formatting and sorting):
 ```json
 {
   "manufacturername": "Philips",
@@ -56,6 +58,197 @@ On a GET of the same light, the deCONZ REST API returns (my formatting):
   "swversion": "5.50.1.19085",
   "type": "Extended color light",
   "uniqueid": "00:17:88:01:00:f0:71:18-0b"
+}
+```
+
+### Color Light
+On a GET of a _Color light_, the Hue API returns (my formatting and sorting):
+```json
+{
+  "manufacturername": "Philips",
+  "modelid": "LLC011",
+  "name": "Living Room Left",
+  "state": {
+    "alert": "none",
+    "bri": 127,
+    "colormode": "hs",
+    "effect": "none",
+    "hue": 5500,
+    "on": true,
+    "reachable": true,
+    "sat": 254,
+    "xy": [
+      0.6468,
+      0.348
+    ]
+  },
+  "swversion": "5.23.1.13452",
+  "type": "Color light",
+  "uniqueid": "00:17:88:01:00:xx:xx:xx-0b"
+}
+```
+
+On a GET of the same light, the deCONZ REST API returns (my formatting):
+```json
+{
+  "etag": "87bdc7362238192c26d5a9ad861f0690",
+  "hascolor": true,
+  "manufacturer": "Philips",
+  "modelid": "LLC011",
+  "name": "Living Room Left",
+  "pointsymbol": {},
+  "state": {
+    "alert": "none",
+    "bri": 127,
+    "colormode": "hs",
+    "ct": 0,
+    "effect": "none",
+    "hue": 5418,
+    "on": true,
+    "reachable": true,
+    "sat": 254,
+    "xy": [
+      0.649321,
+      0.349362
+    ]
+  },
+  "swversion": "5.23.1.13452",
+  "type": "Color light",
+  "uniqueid": "00:17:88:01:00:xx:xx:xx-0b"
+}
+```
+
+### Color Temperature Light
+On a GET of a _Color temperature light_, the Hue API returns (my formatting and sorting):
+```json
+{
+  "manufacturername": "Philips",
+  "modelid": "LTW013",
+  "name": "Bathroom 1",
+  "productid": "Philips-LTW013-1-GU10CTv1",
+  "state": {
+    "alert": "none",
+    "bri": 254,
+    "colormode": "ct",
+    "ct": 451,
+    "on": false,
+    "reachable": true
+  },
+  "swconfigid": "B7A3ED0F",
+  "swversion": "1.15.2_r19181",
+  "type": "Color temperature light",
+  "uniqueid": "00:17:88:01:02:xx:xx:xx-0b"
+}
+```
+
+On a GET of the same light, the deCONZ REST API returns (my formatting):
+```json
+{
+  "etag": "54350909d9d3e622678db8d16a730dc2",
+  "hascolor": true,
+  "manufacturer": "Philips",
+  "modelid": "LTW013",
+  "name": "Bathroom 1",
+  "pointsymbol": {},
+  "state": {
+    "alert": "none",
+    "bri": 254,
+    "colormode": "ct",
+    "ct": 451,
+    "effect": "none",
+    "hue": 0,
+    "on": true,
+    "reachable": true,
+    "sat": 0,
+    "xy": [
+      0.507131,
+      0.416719
+    ]
+  },
+  "swversion": "1.15.2_r19181",
+  "type": "Color temperature light",
+  "uniqueid": "00:17:88:01:02:xx:xx:xx-0b"
+}
+```
+
+### Dimmable Light
+On a GET of a _Dimmable light_, the Hue API returns (my formatting and sorting):
+```json
+{
+  "manufacturername": "Philips",
+  "modelid": "LWB006",
+  "name": "Entrance 1",
+  "state": {
+    "alert": "select",
+    "bri": 254,
+    "on": false,
+    "reachable": true
+  },
+  "swversion": "5.38.2.19136",
+  "type": "Dimmable light",
+  "uniqueid": "00:17:88:01:10:xx:xx:xx-0b"
+}
+```
+
+On a GET of the same light, the deCONZ REST API returns (my formatting):
+```json
+{
+  "etag": "a5376897e04934cc2011dd1704b36474",
+  "hascolor": false,
+  "manufacturer": "Philips",
+  "modelid": "LWB006",
+  "name": "Entrance 1",
+  "pointsymbol": {},
+  "state": {
+    "alert": "none",
+    "bri": 254,
+    "effect": "none",
+    "on": true,
+    "reachable": true
+  },
+  "swversion": "5.38.2.19136",
+  "type": "Dimmable light",
+  "uniqueid": "00:17:88:01:10:xx:xx:xx-0b"
+}
+```
+
+### On/off plugin unit
+On a GET of an _On/off plug-in unit_, the Hue API returns (my formatting and sorting):
+```json
+{
+  "manufacturername": "OSRAM",
+  "modelid": "Plug - LIGHTIFY",
+  "name": "Living Room Fan",
+  "state": {
+    "alert": "none",
+    "on": false,
+    "reachable": true
+  },
+  "swversion": "V1.03.21",
+  "type": "On/Off plug-in unit",
+  "uniqueid": "84:18:26:00:00:xx:xx:xx-03"
+}
+```
+
+On a GET of the same light, the deCONZ REST API returns (my formatting):
+```json
+{
+  "etag": "ee5fbdc4a04a66dd34f41697f33c9e22",
+  "hascolor": false,
+  "manufacturer": "OSRAM",
+  "modelid": "Plug - LIGHTIFY",
+  "name": "Living Room Fan",
+  "pointsymbol": {},
+  "state": {
+    "alert": "none",
+    "bri": 0,
+    "effect": "none",
+    "on": false,
+    "reachable": true
+  },
+  "swversion": "V1.03.21",
+  "type": "On/Off plug-in unit",
+  "uniqueid": "84:18:26:00:00:xx:xx:xx-03"
 }
 ```
 
