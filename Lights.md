@@ -78,7 +78,7 @@ Attribute | Hue | deCONZ | Remarks
 `state.on` | Y | Y |
 `state.reachable` | Y | Y |
 `state.sat` | Y | Y* | Values differ, see below. <br>The deCONZ API also shows `state.sat` for _Color Temperature Lights_.
-`state.xy` | Y | Y* | Values differ, see below. <br>The Hue API limits the values to four decimals, the deCONZ API uses six decimals. <br>The deCONZ API also shows this attribute for _Color Temperature Lights_.**
+`state.xy` | Y | Y* | Values differ, see below. <br>The Hue API limits the values to four decimals, the deCONZ API uses six decimals. <br>The deCONZ API also shows this attribute for _Color Temperature Lights_.
 `swversion` | Y | Y |
 `type` | Y | Y |
 `uniqueid` | Y | Y |
