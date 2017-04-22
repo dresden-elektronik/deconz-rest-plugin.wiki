@@ -70,7 +70,7 @@ Attribute | Hue | deCONZ | Remarks
 `productid` | Y | | Missing from the deCONZ API.  The Hue API only shows this (undocumented!) attribute for some lights, like the GU10 White Ambiance (model `LWT013`) lights.
 `state` | Y | Y |
 `state.alert` | Y | Y |
-`state.bri` | Y | Y* | The deCONZ API also shows `bri` for an _On/off plugin unit_.
+`state.bri` | Y | Y* | Functionality differs, see below. <br>The deCONZ API also shows `bri` for an _On/off plugin unit_.
 `state.colormode` | Y | Y |
 `state.ct` | Y | Y* | The deCONZ API also shows this attribute for _Color Lights_.
 `state.effect` | Y | Y* | The deCONZ API also shows this attribute for a _Dimmable light_ and for an _On/off plugin unit_.
