@@ -61,8 +61,8 @@ Attribute | Hue | deCONZ | Remarks
 ----------| --- | ------ | -------
 `etag` | | Y | Missing from the Hue API.
 `hascolor` | | Y | Missing from the Hue API. <br>Seems redundant - could be derived from `type`.
-`manufacturer` | N | Y |
-`manudacturername` | Y | N
+`manufacturer` | N | Y | Is `manufacturername` in the Hue API.
+`manudacturername` | Y | N | Is `manufacturer` in the deCONZ API.
 `modelid` | Y | Y |
 `name` | Y | Y
 `pointsymbol` | | Y | Has been removed from Hue API.
@@ -98,4 +98,3 @@ When setting a light to an unsupported colour (e.g `"xy": [0, 0]`), its attribut
 
 ## Get All Lights
 Both the Hue API and the deCONZ API report the same attributes per light as when getting a single light resource.  The Hue API returns the lights in numerical order; the deCONZ API returns the lights in alphabetical order (see issue #22).  Again, from an API perspective this doesn't matter, as JSON doesn't define any order of keys within an object.
-
