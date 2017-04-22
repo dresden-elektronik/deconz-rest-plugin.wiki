@@ -1,7 +1,7 @@
 This page documents the differences between the Hue API and the deCONZ API for the `/lights` resource.
 
 ## Get Light State
-On a GET of a single light, `/lights/1`, the Hue API returns:
+On a GET of a single light, `/lights/1`, the Hue API returns (my formatting and sorting):
 ```json
 {
   "manufacturername": "Philips",
@@ -29,7 +29,7 @@ On a GET of a single light, `/lights/1`, the Hue API returns:
 
 ```
 
-On a GET of the same light, the deCONZ REST API returns:
+On a GET of the same light, the deCONZ REST API returns (my formatting):
 ```json
 {
   "etag": "1e6fe902a4aa8c0bbd2ef8528f654532",
