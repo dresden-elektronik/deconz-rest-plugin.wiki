@@ -67,24 +67,25 @@ Attribute | Hue | deCONZ | Remarks
 `modelid` | Y | Y |
 `name` | Y | Y
 `pointsymbol` | | Y | Has been removed from Hue API.
+`productid` | Y | | Missing from the deCONZ API.  The Hue API only shows this (undocumented!) attribute for some lights, like the GU10 White Ambiance (model `LWT013`) lights.
 `state` | Y | Y |
 `state.alert` | Y | Y |
-`state.bri` | Y | Y | deCONZ also shows `bri` for an _On/off plugin unit_.
+`state.bri` | Y | Y* | The deCONZ API also shows `bri` for an _On/off plugin unit_.
 `state.colormode` | Y | Y |
-`state.ct` | Y | Y | deCONZ also shows `ct` for _Color Lights_.
-`state.effect` | Y | Y | deCONZ also shows `effect` for a _Dimmable light_ and for an _On/off plugin unit_.
-`state.hue` | Y | Y | Values differ, see below.
+`state.ct` | Y | Y* | The deCONZ API also shows this attribute for _Color Lights_.
+`state.effect` | Y | Y* | The deCONZ API also shows this attribute for a _Dimmable light_ and for an _On/off plugin unit_.
+`state.hue` | Y | Y* | Values differ, see below. <br>The deCONZ API also shows this attribute for _Color Temperature Lights_.
 `state.on` | Y | Y |
 `state.reachable` | Y | Y |
-`state.sat` | Y | Y | Values differ, see below.
-`state.xy` | Y | Y | Values differ, see below. <br>The Hue API limits the values to four decimals, the deCONZ API uses six decimals.
+`state.sat` | Y | Y* | Values differ, see below. <br>The deCONZ API also shows `state.sat` for _Color Temperature Lights_.
+`state.xy` | Y | Y* | Values differ, see below. <br>The Hue API limits the values to four decimals, the deCONZ API uses six decimals. <br>The deCONZ API also shows this attribute for _Color Temperature Lights_.**
 `swversion` | Y | Y |
 `type` | Y | Y |
 `uniqueid` | Y | Y |
 
 ### Notes
 #### Brightness
-When PUTing `{"bri": 0}` to a light `state`, the Hue API turns down the light to minimum brightness, but the deCONZ API turns off the light.  When subsequently trying to set `{"bri": 254}', deCONZ throws an error 201, `parameter, /lights/xx/bri, is not modifiable. Device is set to off.`
+On a PUT `{"bri": 0}` to a light `state`, the Hue API turns down the light to minimum brightness, but the deCONZ API turns off the light.  When subsequently trying to set `{"bri": 254}', deCONZ throws an error 201, `parameter, /lights/xx/bri, is not modifiable. Device is set to off.`
 
 The Hue API only shows `state.bri` for lights that actually support dimming.  The deCONZ API also shows `state.bri` for _On/off plugin units_.
 
@@ -103,7 +104,6 @@ The Hue API seems to base `state.xy[0]` on the _Current x_ attribute (0x0003) an
 The Hue API only shows `state.hue`, `state.sat`, and `state.xy` for lights that actually support colour.  The deCONZ API also shows these attributes for _Color temperature lights_.
 
 The Hue API only shows `state.effect` for lights that actually support colour.  The deCONZ API shows `state.effect` for any light or plug-in unit.
-
 
 ## Get All Lights
 Both the Hue API and the deCONZ API report the same attributes per light as when getting a single light resource.  The Hue API returns the lights in numerical order; the deCONZ API returns the lights in alphabetical order (see issue #22).  Again, from an API perspective this doesn't matter, as JSON doesn't define any order of keys within an object.
