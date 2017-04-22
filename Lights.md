@@ -221,7 +221,7 @@ On a GET of an _On/off plug-in unit_, the Hue API returns (my formatting and sor
   "name": "Living Room Fan",
   "state": {
     "alert": "none",
-    "on": false,
+    "on": true,
     "reachable": true
   },
   "swversion": "V1.03.21",
@@ -233,7 +233,7 @@ On a GET of an _On/off plug-in unit_, the Hue API returns (my formatting and sor
 On a GET of the same light, the deCONZ REST API returns (my formatting):
 ```json
 {
-  "etag": "ee5fbdc4a04a66dd34f41697f33c9e22",
+  "etag": "3baff0625dbf27d3256fa801432c1710",
   "hascolor": false,
   "manufacturer": "OSRAM",
   "modelid": "Plug - LIGHTIFY",
@@ -241,9 +241,9 @@ On a GET of the same light, the deCONZ REST API returns (my formatting):
   "pointsymbol": {},
   "state": {
     "alert": "none",
-    "bri": 0,
+    "bri": 255,
     "effect": "none",
-    "on": false,
+    "on": true,
     "reachable": true
   },
   "swversion": "V1.03.21",
