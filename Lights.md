@@ -181,7 +181,7 @@ On a GET of a _Dimmable light_, the Hue API returns (my formatting and sorting):
   "state": {
     "alert": "select",
     "bri": 254,
-    "on": false,
+    "on": true,
     "reachable": true
   },
   "swversion": "5.38.2.19136",
