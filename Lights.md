@@ -2,34 +2,35 @@
 On a GET of a single light, `/lights/1`, the Hue API returns:
 ```json
 {
+  "manufacturername": "Philips",
+  "modelid": "LCT003",
+  "name": "Living Room 1",
   "state": {
-    "on": true,
+    "alert": "none",
     "bri": 254,
-    "hue": 13195,
-    "sat": 210,
+    "colormode": "xy",
+    "ct": 463,
     "effect": "none",
+    "hue": 13195,
+    "on": false,
+    "reachable": true,
+    "sat": 210,
     "xy": [
       0.5106,
       0.415
-    ],
-    "ct": 463,
-    "alert": "none",
-    "colormode": "xy",
-    "reachable": true
+    ]
   },
+  "swversion": "5.50.1.19085",
   "type": "Extended color light",
-  "name": "Living Room 1",
-  "modelid": "LCT003",
-  "manufacturername": "Philips",
-  "uniqueid": "00:17:88:01:00:xx:xx:xx-0b",
-  "swversion": "5.50.1.19085"
+  "uniqueid": "00:17:88:01:00:f0:71:18-0b"
 }
+
 ```
 
 On a GET of the same light, the deCONZ REST API returns:
 ```json
 {
-  "etag": "5cb86e5afc7077abed02ff18eca41d2f",
+  "etag": "1e6fe902a4aa8c0bbd2ef8528f654532",
   "hascolor": true,
   "manufacturer": "Philips",
   "modelid": "LCT003",
@@ -42,7 +43,7 @@ On a GET of the same light, the deCONZ REST API returns:
     "ct": 463,
     "effect": "none",
     "hue": 13158,
-    "on": true,
+    "on": false,
     "reachable": true,
     "sat": 210,
     "xy": [
@@ -52,7 +53,7 @@ On a GET of the same light, the deCONZ REST API returns:
   },
   "swversion": "5.50.1.19085",
   "type": "Extended color light",
-  "uniqueid": "00:17:88:01:00:xx:xx:xx-0b"
+  "uniqueid": "00:17:88:01:00:f0:71:18-0b"
 }
 ```
 
