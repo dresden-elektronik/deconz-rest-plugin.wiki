@@ -80,6 +80,7 @@ Attribute | Hue | deCONZ | Remarks
 `state.sat` | Y | Y* | Values differ, see below. <br>The deCONZ API also shows `state.sat` for _Color Temperature Lights_.
 `state.xy` | Y | Y* | Values differ, see below. <br>The Hue API limits the values to four decimals, the deCONZ API uses six decimals. <br>The deCONZ API also shows this attribute for _Color Temperature Lights_.
 `swversion` | Y | Y |
+`swconfigid` | Y | | Missing from the deCONZ API.  The Hue API only shows this (undocumented!) attribute for some lights, like the GU10 White Ambiance (model `LWT013`) lights.
 `type` | Y | Y |
 `uniqueid` | Y | Y |
 
