@@ -131,7 +131,7 @@ On a GET of a _Color temperature light_, the Hue API returns (my formatting and 
     "bri": 254,
     "colormode": "ct",
     "ct": 451,
-    "on": false,
+    "on": true,
     "reachable": true
   },
   "swconfigid": "B7A3ED0F",
@@ -144,7 +144,7 @@ On a GET of a _Color temperature light_, the Hue API returns (my formatting and 
 On a GET of the same light, the deCONZ REST API returns (my formatting):
 ```json
 {
-  "etag": "54350909d9d3e622678db8d16a730dc2",
+  "etag": "58ac074dcec2585f4255c9f65b32ab0c",
   "hascolor": true,
   "manufacturer": "Philips",
   "modelid": "LTW013",
@@ -161,8 +161,8 @@ On a GET of the same light, the deCONZ REST API returns (my formatting):
     "reachable": true,
     "sat": 0,
     "xy": [
-      0.507131,
-      0.416719
+      0.505231,
+      0.416842
     ]
   },
   "swversion": "1.15.2_r19181",
