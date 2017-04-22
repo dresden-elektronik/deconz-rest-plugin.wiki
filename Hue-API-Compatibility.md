@@ -16,5 +16,5 @@ Section | Resource | Conclusion
 
 ### Notes
 #### JSON formatting
-Typically the deCONZ API returns the key/value pairs of an object in alphabetical order of the key, whereas the Hue API returns them in some pre-defined order.  This is not an issue from an API perspective, as JSON doesn't assign any meaning to the order of the key/value pairs in a JSON object.  Likewise, the formatting of JSON (whitespace, newlines) has no meaning.  
+Typically the deCONZ REST API returns the key/value pairs of an object in alphabetical order of the key, whereas the Hue API returns them in some pre-defined order.  This is not an issue from an API perspective, as JSON doesn't assign any meaning to the order of the key/value pairs in a JSON object.  Likewise, the formatting of JSON (whitespace, newlines) has no meaning.  
 For readability, the JSON examples used in this Wiki are formatted and sorted.
