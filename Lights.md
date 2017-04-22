@@ -63,7 +63,7 @@ Attribute | Hue | deCONZ | Remarks
 `etag` | | Y | Missing from the Hue API.
 `hascolor` | | Y | Missing from the Hue API. <br>Seems redundant - could be derived from `type`.
 `manufacturer` | N | Y | Is `manufacturername` in the Hue API.
-`manudacturername` | Y | N | Is `manufacturer` in the deCONZ API.
+`manufacturername` | Y | N | Is `manufacturer` in the deCONZ API.
 `modelid` | Y | Y |
 `name` | Y | Y
 `pointsymbol` | | Y | Has been removed from Hue API.
