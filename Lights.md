@@ -281,7 +281,7 @@ Attribute | Hue | deCONZ | Remarks
 
 ### Notes
 #### Brightness
-On a PUT `{"bri": 0}` to a light `state`, the Hue API turns down the light to minimum brightness, but the deCONZ API turns off the light.  When subsequently trying to set `{"bri": 254}', deCONZ throws an error 201, `parameter, /lights/xx/bri, is not modifiable. Device is set to off.`
+On a PUT `{"bri": 0}` to a light `state`, the Hue API turns down the light to minimum brightness, but the deCONZ API turns off the light.  When subsequently trying to set `{"bri": 254}`, deCONZ throws an error 201, `parameter, /lights/xx/bri, is not modifiable. Device is set to off.`
 
 The Hue API only shows `state.bri` for lights that actually support dimming.  The deCONZ API also shows `state.bri` for _On/off plugin units_.
 
