@@ -64,7 +64,11 @@ Setting `state.sat` results in a _Move to saturation_ (0x0300/0x03) command, wit
 Setting `state.sat_inc` results in a _Step saturation_ (0x0300/0x05) command, with parameters _stepMode_, _stepSize_, and _transTime_.  The value of _stepMode_ is 0x01 for positive values and 0x03 for negative values.  Setting `state.sat_inc` to 0 results in a _Stop move step_ (0x0300/0x47) command.
 
 ### `state.xy`
-The value of `state.xy` is based on the values of 0x0300/0x0003 and 0x0300/0x0004: xy[0] = attr1 / 65535; xy[1] = attr2 / 65535;
+The value of `state.xy` is based on the values of 0x0300/0x0003 (`state.xy[0]`) and 0x0300/0x0004 (`state.xy[1]`).  The Hue bridge reports fixed point values in the range 0.0000..1.0000, where the 0x0300 attributes hold 16-bit integer values 0x0000 - 0xFFFF.  The conversion is straigtforward: bridge_value = zigbee_value / 0xFFFF, rounded to four decimals.
+
+Setting `state.xy` results in a _Move to color_ (0x0300/0x07) command, with parameters _colorX_, _colorY_ and _transTime_.  The value for _colorX_ is `state.xy[0]` * 0xFFFF, the value for _colorY_ is `state.xy[1]` * 0xFFFF.  The value of _transTime_ is the value of `state.transitiontime`, or 4 when `state.transitiontime` is not specified.
+
+Setting `state.inc_xy` results in a _Step color_ (0x0300/0x09) command, with parameters _stepX_, _stepY_, and _transTime_. The value for _stepX_ is the value of `state.inc_xy[0]` * 0xFFFF as a signed integer (0x8000 for -0.5, 0x0000 for 0.0, and 0x7FFF for 0.5).  Similarly, the value for _stepY_ is based on the value of `state.inc_xy[1]`. The value of _transTime_ is the value of `state.transitiontime`, or 4 when `state.transitiontime` is not specified.  Setting `state.inc_xy` to `[0.0, 0.0]` results in a _Stop move step_ (0x0300/0x47) command.
 
 ### `state.colormode`
 The value of `state.colormode` matches the value of attribute 0x0300/0x0008.  This is a read-only attribute.
