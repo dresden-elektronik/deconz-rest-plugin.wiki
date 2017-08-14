@@ -50,23 +50,27 @@ Setting `state.ct` results in a 0x0300/0x0A command with parameters for the colo
 Setting `state.ct_inc` results in a 0x0300/0x4C command with parameters for the direction, value, transition time, and four additional bytes holding 0.  Direction is 0x01 for positive values, and 0x03 for negative values.  Setting `state.ct_inc` to 0 results in the same command, with direction 0x03 and value 0x0000.
 
 ### `state.hue`
-The value of `state.hue` matches the value of 0x0300/0x4000.
+The value of `state.hue` matches the value of attribute 0x0300/0x4000.
 
 Setting `state.hue` results is an _Enhanced move to hue_ (0x0300/0x40) command, with parameters for _enhancedHue_, _direction_ and _transTime_.  The value for _direction_ is 0x00.  When `state.transitiontime` is not specified, the bridge provides the default value (0x0004).
 
 Setting `state.hue_inc` results in an _Enhanced step hue_ (0x0300/0x42) command, with parameters for _stepMode_, _stepSize_, and transition time.  The value for _stepMode_ is 0x01 for positive values, and 0x03 for negative values.  Setting `state.hue_inc` to 0 results in a _Stop move step_ (0x0300/0x47) command.
 
 ### `state.sat`
+The value of `state.sat` is baed on the value of attribute 0x0300/0x0001.
+
+Setting `state.sat` results in a _Move to saturation_ (0x0300/0x03) command, with parameters _saturation_ and _transTime_.  When no `state.transitiontime` is specified, the bridge provides the default value (0x0004).  Setting `state.sat` to 255 results in a _saturation_ parameter of 254.
+
+Setting `state.sat_inc` results in a _Step saturation_ (0x0300/0x05) command, with parameters _stepMode_, _stepSize_, and _transTime_.  The value of _stepMode_ is 0x01 for positive values and 0x03 for negative values.  Setting `state.sat_inc` to 0 results in a _Stop move step_ (0x0300/0x47) command.
 
 ### `state.xy`
-- `state.xy` is based on the values of 0x0300/0x0003 and 0x0300/0x0004: xy[0] = attr1 / 65535; xy[1] = attr2 / 65535;
+The value of `state.xy` is based on the values of 0x0300/0x0003 and 0x0300/0x0004: xy[0] = attr1 / 65535; xy[1] = attr2 / 65535;
 
 ### `state.colormode`
-- `state.colormode` matches the value of 0x0300/0x0008.
+The value of `state.colormode` matches the value of attribute 0x0300/0x0008.  This is a read-only attribute.
 
 ### `state.alert`
 
 Setting `state.alert` to `select` results in two _Trigger effect_ (0x0003/0x40) commands.  The first with parameters _effectIdentifier_ `Breathe` (0x01) and _effectVariant_ `Default` (0x00).  The second with `Finish effect` (0xFE) and, again, `Default` (0x00).  The second command is sent immediately (30ms) after the first.  Setting `state.alert` to `lselect` results in only the first command, which causes the light to breathe for 15s.  Setting `state.alert` to `none` results in only the seconds command.
 
 Apparently the innr PL 110 / UC 110 control boxes don't like the _Finish effect_ command (too soon after the _Breathe_): they hang on `select`, but not on `lselect`.
-
