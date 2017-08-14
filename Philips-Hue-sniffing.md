@@ -90,3 +90,5 @@ Loads of traffic - will take some time to sort out in full.
 
 Indeed, setting `config.sensitivity` on the ZLLPresence sensor sends a _Write attributes_ (0x02) command to 0x0406/0x030.  Value 0x00 for low, 0x01 for medium and 0x02 for high.  0x0000/0x0032 (type 0x10) is `config.usertest`. 0x0000/0x0033 (type 0x10) is `config.ledindication`.
 
+This leads to the following mapping of API attributes to ZCL attributes:
+
