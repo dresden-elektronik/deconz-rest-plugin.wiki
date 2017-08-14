@@ -27,7 +27,7 @@ Setting `state.on` to `true` results in an _On_ (0x0006/0x01) command, without a
 
 Setting `state.on` to `false` without specifying `state.transitiontime` results in an _Off with Effect_ (0x0006/0x40) command, with parameters _effectIdentifier_ set to `Delayed all off` (0x00) and _effectVariant_ to 0x00.
 
-Setting `state.on` to `false` while specifying `state.transitiontime` in a _Move to Level (with On/Off)_ (__0x0008__/0x04) command, with parameters for the level (0x00) and the transition time.  Event specifying the default transition time (4), results in this command.
+Setting `state.on` to `false` while specifying `state.transitiontime` in a _Move to Level (with On/Off)_ (__0x0008__/0x04) command, with parameters for the level (0x00) and the transition time.  Even specifying the default transition time (4), results in this command.
 
 Note: this behaviour was also observed through the bug in the older OSRAM firmware, where the light would only turn off when specifying a transition time of 0.
 
@@ -63,3 +63,10 @@ Setting `state.hue_inc` results in an _Enhanced step hue_ (0x0300/0x42) command,
 
 ### `state.colormode`
 - `state.colormode` matches the value of 0x0300/0x0008.
+
+### `state.alert`
+
+Setting `state.alert` to `select` results in two _Trigger effect_ (0x0003/0x40) commands.  The first with parameters _effectIdentifier_ `Breathe` (0x01) and _effectVariant_ `Default` (0x00).  The second with `Finish effect` (0xFE) and, again, `Default` (0x00).  The second command is sent immediately (30ms) after the first.  Setting `state.alert` to `lselect` results in only the first command, which causes the light to breathe for 15s.  Setting `state.alert` to `none` results in only the seconds command.
+
+Apparently the innr PL 110 / UC 110 control boxes don't like the _Finish effect_ command (too soon after the _Breathe_): they hang on `select`, but not on `lselect`.
+
