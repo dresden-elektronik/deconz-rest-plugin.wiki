@@ -3,7 +3,7 @@ For now, this page is just my scrap notes sniffing the Hue bridge.
 I'm testing using a 2nd gen Hue bridge on `swversion` 1707040932 with a LCT003 Hue color spot (extended color light) on `swversion` 5.50.1.19085.
 
 ## Add a light to the Hue bridge
-Recover the network key from the .. package.
+Recover the network key from the _Transport Key_ APS frame.
 
 ## Light Polling
 The Hue bridge continuously sends a series of _Read attribute_ (0x00) commands to the light: one for the _On/Off_ cluster, one for the _Level Control_ cluster and one for the _Color Control_ cluster.  Here's the relevant packages:
