@@ -78,3 +78,15 @@ The value of `state.colormode` matches the value of attribute 0x0300/0x0008.  Th
 Setting `state.alert` to `select` results in two _Trigger effect_ (0x0003/0x40) commands.  The first with parameters _effectIdentifier_ `Breathe` (0x01) and _effectVariant_ `Default` (0x00).  The second with `Finish effect` (0xFE) and, again, `Default` (0x00).  The second command is sent immediately (30ms) after the first.  Setting `state.alert` to `lselect` results in only the first command, which causes the light to breathe for 15s.  Setting `state.alert` to `none` results in only the seconds command.
 
 Apparently the innr PL 110 / UC 110 control boxes don't like the _Finish effect_ command (too soon after the _Breathe_): they hang on `select`, but not on `lselect`.
+
+## Add Hue Motion Sensor
+Loads of traffic - will take some time to sort out in full.
+
+- I see several _ZDO: BindReq_ requests from the bridge to the motion sensor for the usual clusters: 0x0400, 0x0402, 0x0406, 0x0001; but also for: 0x0000.
+- I see several _ZCL: Configure reporting_ requests, from the bridge to the motion sensor, for the usual attributes: 0x0400/0x0000, 0x0402/0x0000, 0x0406/0x0000, 0x0001/0x0021; but also for: 0x0000/0x0033, 0x0000/0x0032, 0x0406/0x0030.
+- I see several _ZCL: Report attribute_ commands from the motion sensor to the bridge: for attributes: 0x0406/0x0000, 0x0402/0x0000, 0x0400/0x0000, 0x0001/0x0021, but also for: 0x0000/0x0033, 0x0406/0x0030.  More or less consistent with the reporting configuration - maybe I just missed the 0x0000/0x0032 in the capture.
+- I see several _ZCL: Read attribute response_ commands: for 0x0000/0x0030, 0x0000/0x0033, 0x0000/0x0032, 0x0406/0x0030, 0x0406/0x0031.  I suspect the 0x0406/0x0030 and 0x0406/0x0031 to be `config.sensitivity` and `config.sensitivitymax` - both have value 0x02.
+- I see two _ZCL: Identify_ commands with _identifyTime_ of 0x000F - the sensor blinks after joining the network.
+
+Indeed, setting `config.sensitivity` on the ZLLPresence sensor sends a _Write attributes_ (0x02) command to 0x0406/0x030.  Value 0x00 for low, 0x01 for medium and 0x02 for high.  0x0000/0x0032 (type 0x10) is `config.usertest`. 0x0000/0x0033 (type 0x10) is `config.ledindication`.
+
