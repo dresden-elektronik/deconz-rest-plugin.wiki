@@ -113,3 +113,6 @@ Attribute               |    | Cluster | Attribute | Data Type
 `config.tholddaylight`  | RW | --      | --        | uint16
 
 *) not supported by the Hue bridge.
+
+### `config.alert`
+Setting `config.alert` to `select` results in an _Identify_ (0x0003/0x00) command with an _identifyTime_ parameter with value 0x0002.  Setting `state.alert` to `lselect` results in the same command, but now with an _identifyTime_ of 0x000F.
