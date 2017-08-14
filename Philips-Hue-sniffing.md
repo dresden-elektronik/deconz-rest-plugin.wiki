@@ -92,3 +92,24 @@ Indeed, setting `config.sensitivity` on the ZLLPresence sensor sends a _Write at
 
 This leads to the following mapping of API attributes to ZCL attributes:
 
+Attribute               |    | Cluster | Attribute | Data Type
+----------------------- | -- | --------| ----------| ----------
+`state.presence`        | R  | 0x0406  | 0x0000    | 8-bit bitmap (0x18)
+`state.lightlevel`      | R  | 0x0400  | 0x0000    | uint16 (0x21)
+`state.dark`            | R  | --      | --        | bool
+`state.daylight`        | R  | --      | --        | bool
+`state.temperature`     | R  | 0x0402  | 0x0000    | int16 (0x29)
+`state.lastupdated`     | R  | --      | --        | string
+`config.on`             | RW | --      | --        | bool
+`config.battery`        | R  | 0x0001  | 0x0021    | uint8 (0x20)
+`config.reachable`      | R  | --      | --        | bool
+`config.alert`          | W  | 0x0003  | --        | string
+`config.duration`*      | RW | 0x0406  | 0x0003    | uint16 (0x21)
+`config.ledindication`  | RW | 0x0000  | 0x0033    | bool (0x10)
+`config.usertest`       | RW | 0x0000  | 0x0032    | bool (0x10)
+`config.sensitivity`    | RW | 0x0406  | 0x0030    | uint8 (0x20)
+`config.sensitivitymax` | R  | 0x0406  | 0x0031    | uint8 (0x20)
+`config.tholddark`      | RW | --      | --        | uint16
+`config.tholddaylight`  | RW | --      | --        | uint16
+
+*) not supported by the Hue bridge.
