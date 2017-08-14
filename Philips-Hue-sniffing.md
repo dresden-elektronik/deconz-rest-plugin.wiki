@@ -79,7 +79,7 @@ Setting `state.alert` to `select` results in two _Trigger effect_ (0x0003/0x40) 
 
 Apparently the innr PL 110 / UC 110 control boxes don't like the _Finish effect_ command (too soon after the _Breathe_): they hang on `select`, but not on `lselect`.
 
-## Add Hue Motion Sensor
+## Hue Motion Sensor
 Loads of traffic - will take some time to sort out in full.
 
 - I see several _ZDO: BindReq_ requests from the bridge to the motion sensor for the usual clusters: 0x0400, 0x0402, 0x0406, 0x0001; but also for: 0x0000.
