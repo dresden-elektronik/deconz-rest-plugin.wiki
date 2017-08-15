@@ -106,7 +106,7 @@ Attribute               |    | Cluster | Attribute | Data Type
 `config.alert`          | W  | 0x0003  | --        | string
 `config.ledindication`  | RW | 0x0000  | 0x0033    | bool (0x10)
 `config.usertest`       | RW | 0x0000  | 0x0032    | bool (0x10)
-`config.duration`*      | RW | 0x0406  | 0x0003    | uint16 (0x21)
+`config.duration`*      | RW | 0x0406  | 0x0010    | uint16 (0x21)
 `config.sensitivity`    | RW | 0x0406  | 0x0030    | uint8 (0x20)
 `config.sensitivitymax` | R  | 0x0406  | 0x0031    | uint8 (0x20)
 `config.tholddark`      | RW | --      | --        | uint16
