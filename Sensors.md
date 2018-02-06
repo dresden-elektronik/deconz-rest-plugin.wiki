@@ -80,4 +80,17 @@ The Hue API uses three sensor resources for a Hue motion sensor, one for each ZH
 
 # Hue Tap
 
+|Event Code                  |Button     |
+|----------------------------|-----------|
+|34 (E_GP_LEVEL_CONTROL_STOP)| 1 (Large) |
+|16                          | 2 (Left)  |
+|17                          | 3 (Bottom)|
+|18                          | 4 (Right) |
+
+The Hue tap switches use a different protocol, ZigBee Green Power. They broadcast a ZGP command, that needs to be picked up by a ZGP sink and translated into a regular ZigBee command. Button 1 is meant to be mapped to Off and buttons 2 to 4 to Scene recall. The buttonevent values you see in the API are actually the ZGP command codes. Both the Hue bridge and deCONZ gateway act as ZGP sink, but neither sends out ZigBee commands on receiving a ZGP command.
+
+To use the tab in a mesh network, ZGP proxies need to forward the ZGP command to the ZGP sink (by unicast). Hue lights can act as ZGP proxy, IKEA and OSRAM lights cannot (look for the green power endpoint in the deCONZ GUI). However, ZGP proxies need to be configured, which deCONZ currently doesn’t see, meaning Hue tap switches only work when in direct range of the gateway.
+
+[Source](https://github.com/dresden-elektronik/deconz-rest-plugin/pull/396#issuecomment-363517377)
+
 # CLIP sensors
