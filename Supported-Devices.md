@@ -55,7 +55,6 @@ Each sensor reports one or multiple values, the column *Measured values* lists t
 | Busch-Jaeger              | Control element, 1 gang |
 | Busch-Jaeger              | Control element, 2 gang |
 | Busch-Jaeger              | Control element, 4 gang |
-| Busch-Jaeger              | Control element, 4 gang |
 | Busch-Jaeger              | Transmitter 1-channel |
 | Busch-Jaeger              | Transmitter 2-channel |
 | Busch-Jaeger              | Transmitter 4-channel |
