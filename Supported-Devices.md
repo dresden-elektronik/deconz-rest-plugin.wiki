@@ -21,6 +21,7 @@ Each sensor reports one or multiple values, the column *Measured values* lists t
 `W` Water<br>
 `S` Smoke<br>
 `B` Battery
+
 |   | Attribute              | Unit   | Resource Type
 | - | ---------------------- | ------ | --------------
 | A | `state.alarm`          |        | ZHAAlarm
