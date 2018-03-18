@@ -112,12 +112,10 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 |   | Attribute           | Unit | Resource Type
 | - | ------------------- | ---- | --------------
 | C | `state.consumption` | Wh   | ZHAConsumption
-| p | `state.power`       | W    | ZHAConsumption*
+| p | `state.power`       | W    | ZHAConsumption
 | P | `state.power`       | W    | ZHAPower
 | v | `state.voltage`     | V    | ZHAPower
 | c | `state.current`     | 0.1A | ZHAPower
-
-*) Note that `state.power` for the ZHAConsumption sensors is not yet working.
 
 ### Supported Smart Switches
 
