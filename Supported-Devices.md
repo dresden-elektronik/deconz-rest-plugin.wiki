@@ -21,7 +21,22 @@ Each sensor reports one or multiple values, the column *Measured values* lists t
 `W` Water<br>
 `S` Smoke<br>
 `B` Battery
-
+|   | Attribute              | Unit   | Resource Type
+| - | ---------------------- | ------ | --------------
+| A | `state.alarm`          |        | ZHAAlarm
+| b | `config.battery`       | %      | battery-powered sensor
+| C | `state.carbonmonoxide` |        | ZHACarbonMonoxide
+| F | `state.fire`           |        | ZHAFire
+| H | `state.humidity`       | 0.01%  | ZHAHumidity
+| L | `state.lightlevel`<br>`state.lux`<br>`state.dark`<br>`state.daylight` | <br>lux<br><br> | ZHALightLevel
+| M | `state.presence`       |        | ZHAPresence
+| O | `state.open`           |        | ZHAOpenClose
+| P | `state.pressure`       | hPa    | ZHAPressure
+| T | `state.temperature`    | 0.01˚C | ZHATemperature
+| t | `config.temperature`   | 0.01˚C | Xiaomi sensors
+| W | `state.water`          |        | ZHAWater
+| p | `state.tampered`       |        | IAS Zone sensors
+| l | `state.lowbattery`     |        | IAS Zone sensors
 
 | Vendor        | Name                      | Measured values  |
 | ------------- |:--------------------------| :-------------|
@@ -41,10 +56,10 @@ Each sensor reports one or multiple values, the column *Measured values* lists t
 | Xiaomi | Aqara motion sensor |L T M B |
 | Xiaomi | Aqara weather sensor | T H A B |
 | Xiaomi | Aqara door/window sensor | C T B |
-| Xiaomi | Aqara water leakage sensor | T W B |
 | Xiaomi | Mi motion sensor | M |
 | Xiaomi | Mi door/window sensor | C |
 | Xiaomi | Mi temperature/humidity sensor | T H B |
+| Xiaomi | Mi water leakage sensor | T W B |
 
 
 
@@ -78,7 +93,7 @@ Each sensor reports one or multiple values, the column *Measured values* lists t
 
 ## Smart Plugs
 
-Plugs (or in wall switches/dimmers) are exposed as light for On/Off and for dimming.  Smart metering is supported by one or two additional sensor resources:
+Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimming control.  Smart metering is supported by one or two additional sensor resources:
 
 |   | Attribute           | Unit | Resource Type
 | - | ------------------- | ---- | --------------
@@ -93,12 +108,11 @@ Plugs (or in wall switches/dimmers) are exposed as light for On/Off and for dimm
 | Vendor  | Name             | Measured Values
 |---------| ---------------- | ---------------
 | Bitron  | 902010/25        | Cp
-| Heiman  | Smart Plug       | Cp, Pva
-| OSRAM*  | Plug - Lightify  | P
-| OSRAM*  | Plug - Smart+    | P
+| Heiman  | SmartPlug        | Cp, Pva
+| OSRAM*  | Lightify Plug    | P
+| OSRAM*  | Smart+ Plug      | P
 | ubisys**| Dimmer D1        | Cp Pva
 | Xiaomi  | Smart Plug       | C, P
 
 *) The OSRAM plugs report 40W when switched on and 0W when switched off, regardless of the attached load.<br>
 **) I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.
-
