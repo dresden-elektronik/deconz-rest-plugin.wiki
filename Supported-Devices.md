@@ -38,10 +38,10 @@ Each sensor reports one or multiple values, the column *Measured values* lists t
 | Heiman        | HS1SA smoke sensor| S |
 | IKEA          | TRÅDFRI motion sensor | M |
 | Philips | Hue motion sensor | L T M B |
-| Xiaomi | Aquara motion sensor |L T M B |
-| Xiaomi | Aquara temperature/humidity sensor | T H A B |
-| Xiaomi | Aquara door/window sensor | C T B |
-| Xiaomi | Aquara water leakage sensor | T W B |
+| Xiaomi | Aqara motion sensor |L T M B |
+| Xiaomi | Aqara weather sensor | T H A B |
+| Xiaomi | Aqara door/window sensor | C T B |
+| Xiaomi | Aqara water leakage sensor | T W B |
 | Xiaomi | Mi motion sensor | M |
 | Xiaomi | Mi door/window sensor | C |
 | Xiaomi | Mi temperature/humidity sensor | T H B |
@@ -63,15 +63,36 @@ Each sensor reports one or multiple values, the column *Measured values* lists t
 | GIRA                      | Hand-held transmitter |
 | GIRA                      | Wall transmitter 3-gang |
 | IKEA                      | TRÅDFRI remote control |
+| IKEA                      | TRÅDFRI dimmer |
 | JUNG                      | Hand-held transmitter |
 | JUNG                      | Transmitter module 4-gang |
-| Philips                   | Hue Dimming Switch |
+| Philips                   | Hue Dimmer Switch |
 | Philips                   | Hue Tap |
-| Xiaomi                    | Aquara smart wireless switch |
-| Xiaomi                    | Aquara wall switch (single key) |
-| Xiaomi                    | Aquara wall switch (double key) |
-| Xiaomi                    | Aquara remote wall switch (single key) |
-| Xiaomi                    | Aquara remote wall switch (double key) |
+| Xiaomi                    | Aqara smart wireless switch |
+| Xiaomi                    | Aqara wall switch (single key) |
+| Xiaomi                    | Aqara wall switch (double key) |
+| Xiaomi                    | Aqara remote wall switch (single key) |
+| Xiaomi                    | Aqara remote wall switch (double key) |
 | Xiaomi                    | Mi wireless switch |
 | Xiaomi                    | Mi smart home cube |
+
+## Smart Plugs
+
+Plugs (or in wall switches/dimmers) are exposed as light for On/Off and dimming.  Smart metering is supported by one or two additional sensor resources:
+
+| key | Measured Value | Unit | Resource
+| --- | -------------- | ---- | --------
+| C   | Consumption    | Wh   | ZHAConsumption
+| p   | Power          | W    | ZHAConsumption
+| P   | Power          | W    | ZHAPower
+| v   | Voltage        | V    | ZHAPower
+| c   | Current        | 0.1A | ZHAPower
+
+| Vendor  | Name             | Measured Values
+|---------| :--------------- | :--------------
+| Bitron  | 902010/25        | C P*
+| Heiman  | Smart Plug       | C P V A
+| OSRAM   | Plug - Lightify  | P*
+| OSRAM   | Plug - Smart+    | P*
+| Xiaomi  | Smart Plug       | C P
 
