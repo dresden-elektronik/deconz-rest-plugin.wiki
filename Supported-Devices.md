@@ -1,33 +1,33 @@
-
 # Supported Devices
 
-This page provides an overview of devices which are supported by the deCONZ REST-API.
+This page provides an overview of devices which are supported by the deCONZ REST API.
 
 **Note** Not all devices listed here are also visible in the Phoscon App yet.
 
 ## Sensors
 
-**Measured values legend**
-
-Each sensor reports one or multiple values, the column *Measured values* lists the ones which are supported by the REST API.
+### Measured Values Legend
+Sensors are supported through one or more `/sensors` resources.  The column *Measured values* lists for each sensor which attributes the REST API supports on which resource type.
 
 |   | Attribute              | Unit   | Resource Type
 | - | ---------------------- | ------ | --------------
 | A | `state.alarm`          | bool   | ZHAAlarm
-| b | `config.battery`       | %      | battery-powered sensor
+| b | `config.battery`       | %      | (any battery-powered sensor)
 | C | `state.carbonmonoxide` | bool   | ZHACarbonMonoxide
 | d | `state.dark`           | bool   | ZHAPresence
 | F | `state.fire`           | bool   | ZHAFire
 | H | `state.humidity`       | 0.01%  | ZHAHumidity
 | L | `state.lightlevel`<br>`state.lux`<br>`state.dark`<br>`state.daylight` | <br>lux<br>bool<br>bool | ZHALightLevel
-| l | `state.lowbattery`     | bool   | IAS Zone sensors
+| l | `state.lowbattery`     | bool   | (any IAS Zone sensor)
 | M | `state.presence`       | bool   | ZHAPresence
 | O | `state.open`           | bool   | ZHAOpenClose
 | P | `state.pressure`       | hPa    | ZHAPressure
 | T | `state.temperature`    | 0.01˚C | ZHATemperature
-| t | `config.temperature`   | 0.01˚C | Xiaomi sensors
-| p | `state.tampered`       | bool   | IAS Zone sensors
+| t | `config.temperature`   | 0.01˚C | (any Xiaomi sensor)
+| p | `state.tampered`       | bool   | (any IAS Zone sensor)
 | W | `state.water`          | bool   | ZHAWater
+
+### Supported Sensors
 
 | Vendor  | Name                              | Measured Values
 | ------- | --------------------------------- | ---------------
