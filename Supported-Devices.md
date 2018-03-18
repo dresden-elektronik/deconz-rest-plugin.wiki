@@ -24,20 +24,20 @@ Each sensor reports one or multiple values, the column *Measured values* lists t
 
 |   | Attribute              | Unit   | Resource Type
 | - | ---------------------- | ------ | --------------
-| A | `state.alarm`          |        | ZHAAlarm
+| A | `state.alarm`          | bool   | ZHAAlarm
 | b | `config.battery`       | %      | battery-powered sensor
-| C | `state.carbonmonoxide` |        | ZHACarbonMonoxide
-| F | `state.fire`           |        | ZHAFire
+| C | `state.carbonmonoxide` | bool   | ZHACarbonMonoxide
+| F | `state.fire`           | bool   | ZHAFire
 | H | `state.humidity`       | 0.01%  | ZHAHumidity
-| L | `state.lightlevel`<br>`state.lux`<br>`state.dark`<br>`state.daylight` | <br>lux<br><br> | ZHALightLevel
-| M | `state.presence`       |        | ZHAPresence
-| O | `state.open`           |        | ZHAOpenClose
+| L | `state.lightlevel`<br>`state.lux`<br>`state.dark`<br>`state.daylight` | <br>lux<br>bool<br>bool | ZHALightLevel
+| M | `state.presence`       | bool   | ZHAPresence
+| O | `state.open`           | bool   | ZHAOpenClose
 | P | `state.pressure`       | hPa    | ZHAPressure
 | T | `state.temperature`    | 0.01˚C | ZHATemperature
 | t | `config.temperature`   | 0.01˚C | Xiaomi sensors
-| W | `state.water`          |        | ZHAWater
-| p | `state.tampered`       |        | IAS Zone sensors
-| l | `state.lowbattery`     |        | IAS Zone sensors
+| W | `state.water`          | bool   | ZHAWater
+| p | `state.tampered`       | bool   | IAS Zone sensors
+| l | `state.lowbattery`     | bool   | IAS Zone sensors
 
 | Vendor        | Name                      | Measured values  |
 | ------------- |:--------------------------| :-------------|
