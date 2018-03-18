@@ -12,6 +12,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
   | Attribute              | Unit   | Resource Type
 - | ---------------------- | ------ | --------------
 A | `state.alarm`          | bool   | ZHAAlarm
+
 | b | `config.battery`       | %      | (any battery-powered sensor)
 | C | `state.carbonmonoxide` | bool   | ZHACarbonMonoxide
 | d | `state.dark`           | bool   | ZHAPresence
