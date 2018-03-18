@@ -89,16 +89,16 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | IKEA                      | TRÅDFRI dimmer                        | 2, 2, 2, 2
 | JUNG                      | Hand-held transmitter                 |
 | JUNG                      | Transmitter module 4-gang             |
-| Philips                   | Hue Dimmer Switch                     | 0123, 0123, 0123, 0123
+| Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123
 | Philips                   | Hue Tap                               | *
 | ubisys                    | Control Unit C1                       | 123, 123, 123, 123
 | ubisys                    | Dimmer D1                             | 123, 123
 | Xiaomi                    | Aqara smart wireless switch WXKG11LM  | 2456
 | Xiaomi                    | Aqara smart wireless switch WXKG12LM  | 12347
 | Xiaomi                    | Aqara wall switch (single key)        | 2
-| Xiaomi                    | Aqara wall switch (double key)        | 2, 2
-| Xiaomi                    | Aqara remote wall switch (single key) | 2, 2, 2
-| Xiaomi                    | Aqara remote wall switch (double key) | 2, 2, 2
+| Xiaomi                    | Aqara wall switch (double key)<br>Left, Right, Both | <br>2, 2, 2
+| Xiaomi                    | Aqara remote wall switch (single key) | 2
+| Xiaomi                    | Aqara remote wall switch (double key)<br>Left, Right, Both| <br>2, 2, 2
 | Xiaomi                    | Mi wireless switch                    | 02456
 | Xiaomi                    | Mi smart home cube                    | *
 
