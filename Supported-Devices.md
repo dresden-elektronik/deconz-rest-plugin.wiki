@@ -78,7 +78,7 @@ Each sensor reports one or multiple values, the column *Measured values* lists t
 
 ## Smart Plugs
 
-Plugs (or in wall switches/dimmers) are exposed as light for On/Off and dimming.  Smart metering is supported by one or two additional sensor resources:
+Plugs (or in wall switches/dimmers) are exposed as light for On/Off and for dimming.  Smart metering is supported by one or two additional sensor resources:
 
 | key | Measured Value | Unit | Resource
 | --- | -------------- | ---- | --------
@@ -90,9 +90,9 @@ Plugs (or in wall switches/dimmers) are exposed as light for On/Off and dimming.
 
 | Vendor  | Name             | Measured Values
 |---------| :--------------- | :--------------
-| Bitron  | 902010/25        | C P*
-| Heiman  | Smart Plug       | C P V A
+| Bitron  | 902010/25        | Cp*
+| Heiman  | Smart Plug       | Cp*, Pva
 | OSRAM   | Plug - Lightify  | P*
 | OSRAM   | Plug - Smart+    | P*
-| Xiaomi  | Smart Plug       | C P
+| Xiaomi  | Smart Plug       | C, P
 
