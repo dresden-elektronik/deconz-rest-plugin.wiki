@@ -59,7 +59,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 Switches are supported as one or more `/sensors` resources of type ZHASwitch (or ZGPSwitch for ZigBee Green Power switches).  For most switches, the value of `state.buttonevent` indicates how the switch was operated (_x_ indicates the button):
 
 |   | Value | Action
-|   | ----- | -------
+| - | ----- | -------
 | 0 | x000  | Initial Press
 | 1 | x001  | Hold
 | 2 | x002  | Release (after press)
