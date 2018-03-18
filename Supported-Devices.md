@@ -56,6 +56,8 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 *) The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.
 
 ## Switches
+
+### Events Legend
 Switches are supported as one or more `/sensors` resources of type ZHASwitch (or ZGPSwitch for ZigBee Green Power switches).  For most switches, the value of `state.buttonevent` indicates how the switch was operated (_x_ indicates the button):
 
 |   | Value | Action
@@ -69,7 +71,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | 6 | x006  | Quadruple press
 | 7 | x007  | Shake
 
-## Supported Switches
+### Supported Switches
 
 | Vendor                    | Name                                  | Events 
 | ------------------------- | ------------------------------------- | ------
@@ -104,6 +106,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 
 ## Smart Plugs
 
+### Measured Values Legend
 Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimming control.  Smart metering is supported by one or two additional sensor resources:
 
 |   | Attribute           | Unit | Resource Type
@@ -115,6 +118,8 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | c | `state.current`     | 0.1A | ZHAPower
 
 *) Note that `state.power` for the ZHAConsumption sensors is not yet working.
+
+### Supported Smart Switches
 
 | Vendor  | Name             | Measured Values
 |---------| ---------------- | ---------------
