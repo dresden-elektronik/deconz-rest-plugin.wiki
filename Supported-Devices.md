@@ -125,7 +125,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Heiman  | SmartPlug        | Cp, Pva
 | OSRAM*  | Lightify Plug    | P
 | OSRAM*  | Smart+ Plug      | P
-| ubisys**| Dimmer D1        | Cp Pva
+| ubisys**| Dimmer D1        | Cp, Pva
 | Xiaomi  | Smart Plug       | C, P
 
 *) The OSRAM plugs report 40W when switched on and 0W when switched off, regardless of the attached load.<br>
