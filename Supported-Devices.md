@@ -9,60 +9,51 @@ This page provides an overview of devices which are supported by the deCONZ REST
 
 **Measured values legend**
 
-Each sensor reports one or multiple values, the column *Measured values* lists the ones which are supported by the REST-API.
-
-`M` Motion<br>
-`L` Light level<br>
-`T` Temperature<br>
-`H` Humidity<br>
-`A` Air pressure<br>
-`C` Contact<br>
-`G` Gas<br>
-`W` Water<br>
-`S` Smoke<br>
-`B` Battery
+Each sensor reports one or multiple values, the column *Measured values* lists the ones which are supported by the REST API.
 
 |   | Attribute              | Unit   | Resource Type
 | - | ---------------------- | ------ | --------------
 | A | `state.alarm`          | bool   | ZHAAlarm
 | b | `config.battery`       | %      | battery-powered sensor
 | C | `state.carbonmonoxide` | bool   | ZHACarbonMonoxide
+| d | `state.dark`           | bool   | ZHAPresence
 | F | `state.fire`           | bool   | ZHAFire
 | H | `state.humidity`       | 0.01%  | ZHAHumidity
 | L | `state.lightlevel`<br>`state.lux`<br>`state.dark`<br>`state.daylight` | <br>lux<br>bool<br>bool | ZHALightLevel
+| l | `state.lowbattery`     | bool   | IAS Zone sensors
 | M | `state.presence`       | bool   | ZHAPresence
 | O | `state.open`           | bool   | ZHAOpenClose
 | P | `state.pressure`       | hPa    | ZHAPressure
 | T | `state.temperature`    | 0.01˚C | ZHATemperature
 | t | `config.temperature`   | 0.01˚C | Xiaomi sensors
-| W | `state.water`          | bool   | ZHAWater
 | p | `state.tampered`       | bool   | IAS Zone sensors
-| l | `state.lowbattery`     | bool   | IAS Zone sensors
+| W | `state.water`          | bool   | ZHAWater
 
-| Vendor        | Name                      | Measured values  |
-| ------------- |:--------------------------| :-------------|
-| Climax        | IR-9ZBS motion sensor     | M B             |
-| Climax        | LMHT-1ZBS light sensor    | L T H M |
-| Climax        | LM-1ZBS light sensor      | L              |
-| Climax        | DC-15ZBS door/window sensor | C B |
-| Heiman        | HS1MS motion sensor | M |
-| Heiman        | HS1DS door/window sensor | C |
-| Heiman        | HS1HT temperature/humidity sensor| T H |
-| Heiman        | HS1CA carbon monoxide sensor| G |
-| Heiman        | HS1CG combustible gas sensor| G |
-| Heiman        | HS1WL water leakage sensor| W |
-| Heiman        | HS1SA smoke sensor| S |
-| IKEA          | TRÅDFRI motion sensor | M |
-| Philips | Hue motion sensor | L T M B |
-| Xiaomi | Aqara motion sensor |L T M B |
-| Xiaomi | Aqara weather sensor | T H A B |
-| Xiaomi | Aqara door/window sensor | C T B |
-| Xiaomi | Mi motion sensor | M |
-| Xiaomi | Mi door/window sensor | C |
-| Xiaomi | Mi temperature/humidity sensor | T H B |
-| Xiaomi | Mi water leakage sensor | T W B |
+| Vendor  | Name                              | Measured Values
+| ------- | --------------------------------- | ---------------
+| Climax  | IR-9ZBS motion sensor             | Mb
+| Climax  | LMHT-1ZBS light sensor            | L, T, H, M
+| Climax  | LM-1ZBS light sensor              | L
+| Climax  | DC-15ZBS door/window sensor       | C B
+| Heiman  | HS1MS motion sensor               | Mblp
+| Heiman  | HS1DS door/window sensor          | Cblp
+| Heiman  | HS1HT temperature/humidity sensor | Tb, Hb
+| Heiman  | HS1CA carbon monoxide sensor      | Cblp
+| Heiman  | HS1CG combustible gas sensor      | Fblp
+| Heiman  | HS1WL water leakage sensor        | Wblp
+| Heiman  | HS1SA smoke sensor                | Fblp
+| Heiman  | Siren*                            | Ablp
+| IKEA    | TRÅDFRI motion sensor             | Md
+| Philips | Hue motion sensor                 | Mb, Lb, Tb
+| Xiaomi  | Aqara motion sensor               | Mbt, Lbt
+| Xiaomi  | Aqara weather sensor              | Tb, Hb, Pb
+| Xiaomi  | Aqara door/window sensor          | Obt
+| Xiaomi  | Mi motion sensor                  | Mbt
+| Xiaomi  | Mi door/window sensor             | Obt
+| Xiaomi  | Mi temperature/humidity sensor    | Tb, Hb
+| Xiaomi  | Mi water leakage sensor           | Wbt
 
-
+*) The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.
 
 ## Switches
 
