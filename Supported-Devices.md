@@ -56,9 +56,20 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 *) The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.
 
 ## Switches
-Switches are supported as one or more `/sensors` resources of type ZHASwitch (or ZGPSwitch for ZigBee Green Power switches).  For most switches, the value of `state.buttonevent` indicates what event happended:
+Switches are supported as one or more `/sensors` resources of type ZHASwitch (or ZGPSwitch for ZigBee Green Power switches).  For most switches, the value of `state.buttonevent` indicates how the switch was operated (_x_ indicates the button):
+
 | Value | Meaning
 | ----- | -------
+| x000  | Initial Press
+| x001  | Hold
+| x002  | Release (after press)
+| x003  | Release (after hold)
+| x004  | Double press
+| x005  | Treble press
+| x006  | Quadruple press
+| x007  | Shake
+
+Note that `x` indicates the button.
 
 | Vendor                    | Name                      |
 | ------------------------- |:--------------------------|
