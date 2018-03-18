@@ -80,11 +80,11 @@ Each sensor reports one or multiple values, the column *Measured values* lists t
 
 Plugs (or in wall switches/dimmers) are exposed as light for On/Off and for dimming.  Smart metering is supported by one or two additional sensor resources:
 
-| key | Attribute | Unit | Resource Type
-| --- | -------------- | ---- | --------------
-| C   | `state.consumption`    | Wh   | ZHAConsumption
-| p   | Power          | W    | ZHAConsumption
-| P   | Power          | W    | ZHAPower
+|   | Attribute           | Unit | Resource Type
+| - | ------------------- | ---- | --------------
+| C | `state.consumption` | Wh   | ZHAConsumption
+| p | Power          | W    | ZHAConsumption
+| P | Power          | W    | ZHAPower
 | v   | Voltage        | V    | ZHAPower
 | c   | Current        | 0.1A | ZHAPower
 
