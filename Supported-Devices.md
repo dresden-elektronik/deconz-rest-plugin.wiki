@@ -9,10 +9,9 @@ This page provides an overview of devices which are supported by the deCONZ REST
 ### Measured Values Legend
 Sensors are supported through one or more `/sensors` resources.  The column *Measured Values* lists for each sensor which attributes the REST API supports on which resource type.
 
-  | Attribute              | Unit   | Resource Type
-- | ---------------------- | ------ | --------------
-A | `state.alarm`          | bool   | ZHAAlarm
-
+|   | Attribute              | Unit   | Resource Type
+| - | ---------------------- | ------ | --------------
+| A | `state.alarm`          | bool   | ZHAAlarm
 | b | `config.battery`       | %      | (any battery-powered sensor)
 | C | `state.carbonmonoxide` | bool   | ZHACarbonMonoxide
 | d | `state.dark`           | bool   | ZHAPresence
