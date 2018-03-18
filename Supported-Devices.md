@@ -7,11 +7,11 @@ This page provides an overview of devices which are supported by the deCONZ REST
 ## Sensors
 
 ### Measured Values Legend
-Sensors are supported through one or more `/sensors` resources.  The column *Measured values* lists for each sensor which attributes the REST API supports on which resource type.
+Sensors are supported through one or more `/sensors` resources.  The column *Measured Values* lists for each sensor which attributes the REST API supports on which resource type.
 
-|   | Attribute              | Unit   | Resource Type
-| - | ---------------------- | ------ | --------------
-| A | `state.alarm`          | bool   | ZHAAlarm
+  | Attribute              | Unit   | Resource Type
+- | ---------------------- | ------ | --------------
+A | `state.alarm`          | bool   | ZHAAlarm
 | b | `config.battery`       | %      | (any battery-powered sensor)
 | C | `state.carbonmonoxide` | bool   | ZHACarbonMonoxide
 | d | `state.dark`           | bool   | ZHAPresence
@@ -56,6 +56,9 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 *) The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.
 
 ## Switches
+Switches are supported as one or more `/sensors` resources of type ZHASwitch (or ZGPSwitch for ZigBee Green Power switches).  For most switches, the value of `state.buttonevent` indicates what event happended:
+| Value | Meaning
+| ----- | -------
 
 | Vendor                    | Name                      |
 | ------------------------- |:--------------------------|
