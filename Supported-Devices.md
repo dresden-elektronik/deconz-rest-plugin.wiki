@@ -58,44 +58,49 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 ## Switches
 Switches are supported as one or more `/sensors` resources of type ZHASwitch (or ZGPSwitch for ZigBee Green Power switches).  For most switches, the value of `state.buttonevent` indicates how the switch was operated (_x_ indicates the button):
 
-| Value | Meaning
-| ----- | -------
-| x000  | Initial Press
-| x001  | Hold
-| x002  | Release (after press)
-| x003  | Release (after hold)
-| x004  | Double press
-| x005  | Treble press
-| x006  | Quadruple press
-| x007  | Shake
+|   | Value | Action
+|   | ----- | -------
+| 0 | x000  | Initial Press
+| 1 | x001  | Hold
+| 2 | x002  | Release (after press)
+| 3 | x003  | Release (after hold)
+| 4 | x004  | Double press
+| 5 | x005  | Treble press
+| 6 | x006  | Quadruple press
+| 7 | x007  | Shake
 
-Note that `x` indicates the button.
+## Supported Switches
 
-| Vendor                    | Name                      |
-| ------------------------- |:--------------------------|
-| Busch-Jaeger              | Control element, 1 gang |
-| Busch-Jaeger              | Control element, 2 gang |
-| Busch-Jaeger              | Control element, 4 gang |
-| Busch-Jaeger              | Transmitter 1-channel |
-| Busch-Jaeger              | Transmitter 2-channel |
-| Busch-Jaeger              | Transmitter 4-channel |
-| dresden elektronik        | Scene Switch              |
-| dresden elektronik        | Lighting Switch              |
-| GIRA                      | Hand-held transmitter |
-| GIRA                      | Wall transmitter 3-gang |
-| IKEA                      | TRÅDFRI remote control |
-| IKEA                      | TRÅDFRI dimmer |
-| JUNG                      | Hand-held transmitter |
-| JUNG                      | Transmitter module 4-gang |
-| Philips                   | Hue Dimmer Switch |
-| Philips                   | Hue Tap |
-| Xiaomi                    | Aqara smart wireless switch |
-| Xiaomi                    | Aqara wall switch (single key) |
-| Xiaomi                    | Aqara wall switch (double key) |
-| Xiaomi                    | Aqara remote wall switch (single key) |
-| Xiaomi                    | Aqara remote wall switch (double key) |
-| Xiaomi                    | Mi wireless switch |
-| Xiaomi                    | Mi smart home cube |
+| Vendor                    | Name                                  | Events 
+| ------------------------- | ------------------------------------- | ------
+| Busch-Jaeger              | Control element, 1 gang               |
+| Busch-Jaeger              | Control element, 2 gang               |
+| Busch-Jaeger              | Control element, 4 gang               |
+| Busch-Jaeger              | Transmitter 1-channel                 |
+| Busch-Jaeger              | Transmitter 2-channel                 |
+| Busch-Jaeger              | Transmitter 4-channel                 |
+| dresden elektronik        | Scene Switch                          | 123, 123, 123, 123
+| dresden elektronik        | Lighting Switch                       | 123, 123, 2, 2, 2, 2
+| GIRA                      | Hand-held transmitter                 |
+| GIRA                      | Wall transmitter 3-gang               |
+| IKEA                      | TRÅDFRI remote control                | 12, 123, 123, 123, 123
+| IKEA                      | TRÅDFRI dimmer                        | 2, 2, 2, 2
+| JUNG                      | Hand-held transmitter                 |
+| JUNG                      | Transmitter module 4-gang             |
+| Philips                   | Hue Dimmer Switch                     | 0123, 0123, 0123, 0123
+| Philips                   | Hue Tap                               | *
+| ubisys                    | Control Unit C1                       | 123, 123, 123, 123
+| ubisys                    | Dimmer D1                             | 123, 123
+| Xiaomi                    | Aqara smart wireless switch WXKG11LM  | 2456
+| Xiaomi                    | Aqara smart wireless switch WXKG12LM  | 12347
+| Xiaomi                    | Aqara wall switch (single key)        | 2
+| Xiaomi                    | Aqara wall switch (double key)        | 2, 2
+| Xiaomi                    | Aqara remote wall switch (single key) | 2, 2, 2
+| Xiaomi                    | Aqara remote wall switch (double key) | 2, 2, 2
+| Xiaomi                    | Mi wireless switch                    | 02456
+| Xiaomi                    | Mi smart home cube                    | *
+
+*) These switches use different values for `state.buttonevent`.
 
 ## Smart Plugs
 
