@@ -83,19 +83,22 @@ Plugs (or in wall switches/dimmers) are exposed as light for On/Off and for dimm
 |   | Attribute           | Unit | Resource Type
 | - | ------------------- | ---- | --------------
 | C | `state.consumption` | Wh   | ZHAConsumption
-| p | Power          | W    | ZHAConsumption
-| P | Power          | W    | ZHAPower
-| v   | Voltage        | V    | ZHAPower
-| c   | Current        | 0.1A | ZHAPower
+| p | `state.power`       | W    | ZHAConsumption*
+| P | `state.power`       | W    | ZHAPower
+| v | `state.voltage`     | V    | ZHAPower
+| c | `state.current`     | 0.1A | ZHAPower
 
-Note that `state.power` for the ZHAConsumption sensors is not yet working.
+*) Note that `state.power` for the ZHAConsumption sensors is not yet working.
 
 | Vendor  | Name             | Measured Values
 |---------| ---------------- | ---------------
 | Bitron  | 902010/25        | Cp
 | Heiman  | Smart Plug       | Cp, Pva
-| OSRAM   | Plug - Lightify  | P
-| OSRAM   | Plug - Smart+    | P
-| ubisys  | Dimmer D1        | Cp Pva
+| OSRAM*  | Plug - Lightify  | P
+| OSRAM*  | Plug - Smart+    | P
+| ubisys**| Dimmer D1        | Cp Pva
 | Xiaomi  | Smart Plug       | C, P
+
+*) The OSRAM plugs report 40W when switched on and 0W when switched off, regardless of the attached load.<br>
+**) I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.
 
