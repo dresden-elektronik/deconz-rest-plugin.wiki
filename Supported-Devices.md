@@ -44,6 +44,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Heiman  | HS1SA smoke sensor                | Fblp
 | Heiman  | Siren*                            | Ablp
 | IKEA    | TRÅDFRI motion sensor             | Md
+| Keen Home | Vent+                           | Tb, Pb
 | Philips | Hue motion sensor                 | Mb, Lb, Tb
 | Xiaomi  | Aqara motion sensor               | Mbt, Lbt
 | Xiaomi  | Aqara weather sensor              | Tb, Hb, Pb
@@ -54,6 +55,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Xiaomi  | Mi water leakage sensor           | Wbt
 
 *) The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.
++) The Keen Home Vent is exposed as a light for controlling the level, and as a ZHATemperature and a ZHAPressure sensor.
 
 ## Switches
 
