@@ -107,7 +107,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 
 *) These switches use different values for `state.buttonevent`.
 
-## Smart Plugs
+## Smart Plugs / In-Wall Switches
 
 ### Measured Values Legend
 Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimming control.  Smart metering is supported by one or two additional sensor resources:
@@ -120,7 +120,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | v | `state.voltage`     | V    | ZHAPower
 | c | `state.current`     | 0.1A | ZHAPower
 
-### Supported Smart Switches
+### Supported Smart Plugs / Switches
 
 | Vendor  | Name             | Measured Values
 |---------| ---------------- | ---------------
