@@ -70,7 +70,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | 2 | x002  | Release (after press)
 | 3 | x003  | Release (after hold)
 | 4 | x004  | Double press
-| 5 | x005  | Treble press
+| 5 | x005  | Triple press
 | 6 | x006  | Quadruple press
 | 7 | x007  | Shake
 
@@ -101,7 +101,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Aqara wall switch (single key)        | 2
 | Xiaomi                    | Aqara wall switch (double key)<br>Left, Right, Both | <br>2, 2, 2
 | Xiaomi                    | Aqara remote wall switch (single key) | 2
-| Xiaomi                    | Aqara remote wall switch (double key)<br>Left, Right, Both| <br>2, 2, 2
+| Xiaomi                    | Aqara remote wall switch (double key)<br>Left, Right, Both| <br>24, 24, 24
 | Xiaomi                    | Mi wireless switch                    | 02456
 | Xiaomi                    | Mi smart home cube                    | *
 
@@ -128,8 +128,12 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Heiman  | SmartPlug        | Cp, Pva
 | OSRAM*  | Lightify Plug    | P
 | OSRAM*  | Smart+ Plug      | P
+| ubisys  | Control Unit C4  | Cp, Pva
 | ubisys**| Dimmer D1        | Cp, Pva
+| ubisys  | Switch S2        | Cp, Pva
 | Xiaomi  | Smart Plug       | C, P
+| Xiaomi+ | Wall Switch      | C, P
 
 *) The OSRAM plugs report 40W when switched on and 0W when switched off, regardless of the attached load.<br>
 **) I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.
++) Work in progress, currently works for model `lumi.ctrl_ln2`.
