@@ -96,6 +96,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Philips                   | Hue Tap                               | *
 | ubisys                    | Control Unit C1                       | 123, 123, 123, 123
 | ubisys                    | Dimmer D1                             | 123, 123
+| Xiaomi                    | Aqara smart cube                      | * (see [issue 138](https://github.com/dresden-elektronik/deconz-rest-plugin/issues/138))
 | Xiaomi                    | Aqara smart wireless switch WXKG11LM  | 2456
 | Xiaomi                    | Aqara smart wireless switch WXKG12LM  | 12347
 | Xiaomi                    | Aqara wall switch (single key)        | 2
@@ -103,9 +104,9 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Aqara remote wall switch (single key) | 2
 | Xiaomi                    | Aqara remote wall switch (double key)<br>Left, Right, Both| <br>24, 24, 24
 | Xiaomi                    | Mi wireless switch                    | 02456
-| Xiaomi                    | Mi smart home cube                    | *
+| Xiaomi                    | Mi smart home cube                    | * (see [issue 138](https://github.com/dresden-elektronik/deconz-rest-plugin/issues/138))
 
-*) These switches use different values for `state.buttonevent`, see https://github.com/dresden-elektronik/deconz-rest-plugin/issues/138.
+*) These switches use different values for `state.buttonevent`.
 
 ## Smart Plugs / In-Wall Switches
 
