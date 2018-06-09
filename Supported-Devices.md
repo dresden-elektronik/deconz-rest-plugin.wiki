@@ -44,7 +44,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Heiman  | HS1SA smoke sensor                | Fblp
 | Heiman  | Siren*                            | Ablp
 | IKEA    | TRÅDFRI motion sensor             | Md
-| Keen Home | Vent*.                          | Tb, Pb
+| Keen Home | Vent*                           | Tb, Pb
 | Philips | Hue motion sensor                 | Mb, Lb, Tb
 | Xiaomi  | Aqara motion sensor               | Mbt, Lbt
 | Xiaomi  | Aqara weather sensor              | Tb, Hb, Pb
@@ -73,6 +73,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | 5 | x005  | Triple press
 | 6 | x006  | Quadruple press
 | 7 | x007  | Shake
+| 8 | x008  | Drop
 
 ### Supported Switches
 
@@ -127,6 +128,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 |---------| ---------------- | ---------------
 | Bitron  | 902010/25        | Cp
 | Heiman  | SmartPlug        | Cp, Pva
+| innr    | SP 120           | C, Pva
 | OSRAM*  | Lightify Plug    | P
 | OSRAM*  | Smart+ Plug      | P
 | ubisys  | Control Unit C4  | Cp, Pva
