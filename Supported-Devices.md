@@ -105,7 +105,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Mi wireless switch                    | 02456
 | Xiaomi                    | Mi smart home cube                    | *
 
-*) These switches use different values for `state.buttonevent`.
+*) These switches use different values for `state.buttonevent`, see https://github.com/dresden-elektronik/deconz-rest-plugin/issues/138.
 
 ## Smart Plugs / In-Wall Switches
 
