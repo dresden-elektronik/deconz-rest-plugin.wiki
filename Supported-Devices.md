@@ -87,8 +87,8 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Busch-Jaeger              | Transmitter 4-channel                 |
 | dresden elektronik        | Scene Switch                          | 123, 123, 123, 123
 | dresden elektronik        | Lighting Switch                       | 123, 123, 2, 2, 2, 2
-| GIRA                      | Hand-held transmitter                 |
-| GIRA                      | Wall transmitter 3-gang               |
+| GIRA                      | Hand-held transmitter<br>Off, On, 1, 2, 3, 4, 5, 6 | <br>123, 123, 2, 2, 2, 2, 2
+| GIRA                      | Wall transmitter 3-gang<br>Off, On, 1, 2, 3, 4     | <br>123, 123, 2, 2, 2, 2
 | IKEA                      | TRÅDFRI remote control<br>On/Off, Up, Down, Left, Right | <br>12, 123, 123, 123, 123
 | IKEA                      | TRÅDFRI dimmer                        | 2, 2, 2, 2
 | JUNG                      | Hand-held transmitter                 |
