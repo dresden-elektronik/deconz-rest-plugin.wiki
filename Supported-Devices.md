@@ -46,6 +46,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | IKEA    | TRÅDFRI motion sensor             | Md
 | Keen Home | Vent*                           | Tb, Pb
 | Philips | Hue motion sensor                 | Mb, Lb, Tb
+| Trust   | ZPIR-8000                         | Mbl
 | Xiaomi  | Aqara motion sensor               | Mbt, Lbt
 | Xiaomi  | Aqara weather sensor              | Tb, Hb, Pb
 | Xiaomi  | Aqara door/window sensor          | Obt
@@ -97,6 +98,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Philips                   | Hue Tap                               | *
 | ubisys                    | Control Unit C1                       | 123, 123, 123, 123
 | ubisys                    | Dimmer D1                             | 123, 123
+| Trust                     | ZYCT-202<br>On, Up, Down, Off         | 2, 13, 13, 2
 | Xiaomi                    | Aqara smart cube                      | * (see [issue 138](https://github.com/dresden-elektronik/deconz-rest-plugin/issues/138))
 | Xiaomi                    | Aqara smart wireless switch WXKG11LM  | 2456
 | Xiaomi                    | Aqara smart wireless switch WXKG12LM  | 12347
