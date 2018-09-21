@@ -4,7 +4,7 @@ This page provides guideline to get new devices integrated and supported in the 
 
 ## Check Supported Devices
 
-The first step should be checking if the device is already supported or in in investigation. The [Supported Devices](Support-Devices) Wiki page provides information on already integrated devices and links to GitHub issues for ongoing device integration.
+The first step should be checking if the device is already supported or in in investigation. The [Supported Devices](Supported-Devices) Wiki page provides information on already integrated devices and links to GitHub issues for ongoing device integration.
 
 If the the device is listed and links to GitHub issues are present please use the *existing* issues for requests, comments and discussion. 
 
