@@ -46,9 +46,9 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Heiman  | HS1CG combustible gas sensor      | Fblp
 | Heiman  | HS1WL water leakage sensor        | Wblp
 | Heiman  | HS1SA smoke sensor                | Fblp
-| Heiman  | Siren*                            | Ablp
+| Heiman  | Siren <sup>1</sup>                | Ablp
 | IKEA    | TRÅDFRI motion sensor             | Md
-| Keen Home | Vent*                           | Tb, Pb
+| Keen Home | Vent <sup>2</sup>               | Tb, Pb
 | Philips | Hue motion sensor                 | Mb, Lb, Tb
 | Trust   | ZPIR-8000                         | Mbl
 | Xiaomi  | Aqara motion sensor               | Mbt, Lbt
@@ -59,9 +59,8 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Xiaomi  | Mi temperature/humidity sensor    | Tb, Hb
 | Xiaomi  | Mi water leakage sensor           | Wbt
 
-*) The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.
-
-*) The Keen Home Vent is exposed as a light for controlling the level, and as a ZHATemperature and a ZHAPressure sensor.
+<sup>1&thinsp;</sup> The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.<br>
+<sup>2&thinsp;</sup> The Keen Home Vent is exposed as a light for controlling the level, and as a ZHATemperature and a ZHAPressure sensor.
 
 ## Switches
 
@@ -82,38 +81,38 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 
 ### Supported Switches
 
-| Vendor                    | Name                                  | Events 
-| ------------------------- | ------------------------------------- | ------
-| Busch-Jaeger              | Control element, 1 gang               |
-| Busch-Jaeger              | Control element, 2 gang               |
-| Busch-Jaeger              | Control element, 4 gang               |
-| Busch-Jaeger              | Transmitter 1-channel                 |
-| Busch-Jaeger              | Transmitter 2-channel                 |
-| Busch-Jaeger              | Transmitter 4-channel                 |
-| dresden elektronik        | Scene Switch                          | 123, 123, 123, 123
-| dresden elektronik        | Lighting Switch                       | 123, 123, 2, 2, 2, 2
-| GIRA                      | Hand-held transmitter<br>Off, On, 1, 2, 3, 4, 5, 6 | <br>123, 123, 2, 2, 2, 2, 2
-| GIRA                      | Wall transmitter 3-gang<br>Off, On, 1, 2, 3, 4     | <br>123, 123, 2, 2, 2, 2
-| IKEA                      | TRÅDFRI remote control<br>On/Off, Up, Down, Left, Right | <br>12, 123, 123, 123, 123
-| IKEA                      | TRÅDFRI dimmer                        | 2, 2, 2, 2
-| JUNG                      | Hand-held transmitter                 |
-| JUNG                      | Transmitter module 4-gang             |
-| Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123
-| Philips                   | Hue Tap                               | *
-| ubisys                    | Control Unit C1                       | 123, 123, 123, 123
-| ubisys                    | Dimmer D1                             | 123, 123
-| Trust                     | ZYCT-202<br>On, Up, Down, Off         | 2, 13, 13, 2
-| Xiaomi                    | Aqara smart cube                      | * (see [issue 138](https://github.com/dresden-elektronik/deconz-rest-plugin/issues/138))
-| Xiaomi                    | Aqara smart wireless switch WXKG11LM  | 2456
-| Xiaomi                    | Aqara smart wireless switch WXKG12LM  | 12347
-| Xiaomi                    | Aqara wall switch (single key)        | 2
-| Xiaomi                    | Aqara wall switch (double key)<br>Left, Right, Both | <br>2, 2, 2
-| Xiaomi                    | Aqara remote wall switch (single key) | 2
-| Xiaomi                    | Aqara remote wall switch (double key)<br>Left, Right, Both| <br>24, 24, 24
-| Xiaomi                    | Mi wireless switch                    | 02456
-| Xiaomi                    | Mi smart home cube                    | * (see [issue 138](https://github.com/dresden-elektronik/deconz-rest-plugin/issues/138))
+| Vendor                    | Name                                  | Events | Issues
+| ------------------------- | ------------------------------------- | -------|----------------
+| Busch-Jaeger              | Control element, 1 gang               | |
+| Busch-Jaeger              | Control element, 2 gang               | |
+| Busch-Jaeger              | Control element, 4 gang               | |
+| Busch-Jaeger              | Transmitter 1-channel                 | |
+| Busch-Jaeger              | Transmitter 2-channel                 | |
+| Busch-Jaeger              | Transmitter 4-channel                 | |
+| dresden elektronik        | Scene Switch                          | 123, 123, 123, 123 |
+| dresden elektronik        | Lighting Switch                       | 123, 123, 2, 2, 2, 2 |
+| GIRA                      | Hand-held transmitter<br>Off, On, 1, 2, 3, 4, 5, 6 | <br>123, 123, 2, 2, 2, 2, 2 |
+| GIRA                      | Wall transmitter 3-gang<br>Off, On, 1, 2, 3, 4     | <br>123, 123, 2, 2, 2, 2 |
+| IKEA                      | TRÅDFRI remote control<br>On/Off, Up, Down, Left, Right | <br>12, 123, 123, 123,  123  |
+| IKEA                      | TRÅDFRI dimmer                        | 2, 2, 2, 2  |
+| JUNG                      | Hand-held transmitter                 | |
+| JUNG                      | Transmitter module 4-gang             | |
+| Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123 |
+| Philips                   | Hue Tap                               | custom <sup>1</sup> |
+| ubisys                    | Control Unit C1                       | 123, 123, 123, 123 |
+| ubisys                    | Dimmer D1                             | 123, 123 |
+| Trust                     | ZYCT-202<br>On, Up, Down, Off         | 2, 13, 13, 2 |
+| Xiaomi                    | Aqara smart cube                      | custom <sup>1</sup>  | [138](../issues/138)
+| Xiaomi                    | Aqara smart wireless switch WXKG11LM  | 2456 |
+| Xiaomi                    | Aqara smart wireless switch WXKG12LM  | 12347 |
+| Xiaomi                    | Aqara wall switch (single key)        | 2 |
+| Xiaomi                    | Aqara wall switch (double key)<br>Left, Right, Both | <br>2, 2, 2 |
+| Xiaomi                    | Aqara remote wall switch (single key) | 2 |
+| Xiaomi                    | Aqara remote wall switch (double key)<br>Left, Right, Both| <br>24, 24, 24 |
+| Xiaomi                    | Mi wireless switch                    | 02456 |
+| Xiaomi                    | Mi smart home cube                    | custom <sup>1</sup> | [138](../issues/138)
 
-*) These switches use different values for `state.buttonevent`.
+<sup>1&thinsp;</sup>  These switches use custom values for `state.buttonevent` please refer to the related GitHub issue pages for more information.
 
 ### Unsupported Switches
 
@@ -138,23 +137,23 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 
 ### Supported Smart Plugs / In-Wall Switches
 
-| Vendor  | Name                  | Measured Values | Issues
-|---------| ----------------------| ----------------|---------------------
-| Bitron  | 902010/25             | Cp              |
-| Heiman  | SmartPlug             | Cp, Pva         |
-| innr    | SP 120                | C, Pva          |
-| IKEA    | Trådfri Smart Plug    |                 | [779](../issues/779)
-| OSRAM*  | Lightify Plug         | P               |
-| OSRAM*  | Smart+ Plug           | P               |
-| ubisys  | Control Unit C4       | Cp, Pva         |
-| ubisys**| Dimmer D1             | Cp, Pva         |
-| ubisys  | Switch S2             | Cp, Pva         |
-| Xiaomi  | Smart Plug            | C, P            |
-| Xiaomi+ | Wall Switch           | C, P            |
+| Vendor                 | Name                  | Measured Values | Issues
+|------------------------| ----------------------| ----------------|---------------------
+| Bitron                 | 902010/25             | Cp              |
+| Heiman                 | SmartPlug             | Cp, Pva         |
+| innr                   | SP 120                | C, Pva          |
+| IKEA                   | Trådfri Smart Plug    |                 | [779](../issues/779)
+| OSRAM <sup>1</sup>     | Lightify Plug         | P               |
+| OSRAM <sup>1</sup>     | Smart+ Plug           | P               |
+| ubisys                 | Control Unit C4       | Cp, Pva         |
+| ubisys <sup>2</sup>    | Dimmer D1             | Cp, Pva         |
+| ubisys                 | Switch S2             | Cp, Pva         |
+| Xiaomi                 | Smart Plug            | C, P            |
+| Xiaomi <sup>3</sup>    | Wall Switch           | C, P            |
 
-*) The OSRAM plugs report 40W when switched on and 0W when switched off, regardless of the attached load.<br>
-**) I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.<br>
-+) Work in progress, currently works for model `lumi.ctrl_ln2`.
+<sup>1&thinsp;</sup> The OSRAM plugs report 40W when switched on and 0W when switched off, regardless of the attached load.<br>
+<sup>2&thinsp;</sup> I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.<br>
+<sup>3&thinsp;</sup> Work in progress, currently works for model `lumi.ctrl_ln2`.
 
 ### Unsupported Smart Plugs / In-Wall Switches
 
