@@ -154,4 +154,4 @@ The following smart plugs and switches are **proposed** for integration, for det
 
 | Vendor          | Name                       | Issues
 |-----------------|----------------------------|-----------------------
-| Orvibo          | In-wall switch (R11W2Z)    | [794](../../issues/794)
+| Orvibo          | In-wall switch (R11W2Z)    | [794](../issues/794)
