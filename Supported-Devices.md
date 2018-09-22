@@ -1,8 +1,12 @@
-# Supported Devices
-
 This page provides an overview of devices which are supported by the deCONZ REST API.  If you would like support for another ZigBee device, please see [Request Device Support](Request-Device-Support).
 
-**Note** Not all devices listed here are also visible in the Phoscon App yet.
+**Note** Some devices listed here are only visible in the REST-API but not shown in the Phoscon App yet.
+
+##### Sections
+
+  * [Supported Sensors](#supported-sensors)
+  * [Supported Switches](#supported-switches)
+  * [Supported Smart Plugs / In-Wall Switches](#supported-smart-plugs--in-wall-switches)
 
 ## Sensors
 
@@ -124,7 +128,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | v | `state.voltage`     | V    | ZHAPower
 | c | `state.current`     | 0.1A | ZHAPower
 
-### Supported Smart Plugs / Switches
+### Supported Smart Plugs / In-Wall Switches
 
 | Vendor  | Name                  | Measured Values | Issues
 |---------| ----------------------| ----------------|---------------------
@@ -144,7 +148,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 **) I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.<br>
 +) Work in progress, currently works for model `lumi.ctrl_ln2`.
 
-# Unsupported Smart Plugs / Switches
+### Unsupported Smart Plugs / Switches
 
 The following smart plugs and switches are **proposed** for integration, for details please refer to the related GitHub issues.
 
