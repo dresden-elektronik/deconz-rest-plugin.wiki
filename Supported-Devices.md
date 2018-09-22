@@ -142,3 +142,11 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 *) The OSRAM plugs report 40W when switched on and 0W when switched off, regardless of the attached load.<br>
 **) I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.<br>
 +) Work in progress, currently works for model `lumi.ctrl_ln2`.
+
+# Unsupported Smart Plugs / Switches
+
+The following smart plugs and switches are **proposed** for integration, for details please refer to the related GitHub issues.
+
+| Vendor          | Name                       | Issues
+|-----------------|----------------------------|-----------------------
+| Orvibo          | In-wall switch (R11W2Z)    | [794](../../issues/794)
