@@ -126,18 +126,19 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 
 ### Supported Smart Plugs / Switches
 
-| Vendor  | Name             | Measured Values
-|---------| ---------------- | ---------------
-| Bitron  | 902010/25        | Cp
-| Heiman  | SmartPlug        | Cp, Pva
-| innr    | SP 120           | C, Pva
-| OSRAM*  | Lightify Plug    | P
-| OSRAM*  | Smart+ Plug      | P
-| ubisys  | Control Unit C4  | Cp, Pva
-| ubisys**| Dimmer D1        | Cp, Pva
-| ubisys  | Switch S2        | Cp, Pva
-| Xiaomi  | Smart Plug       | C, P
-| Xiaomi+ | Wall Switch      | C, P
+| Vendor  | Name                  | Measured Values | Issues
+|---------| ----------------------| ----------------|---------------------
+| Bitron  | 902010/25             | Cp              |
+| Heiman  | SmartPlug             | Cp, Pva         |
+| innr    | SP 120                | C, Pva          |
+| IKEA    | Trådfri Smart Plug    |                 | [779](../../issues/779)
+| OSRAM*  | Lightify Plug         | P               |
+| OSRAM*  | Smart+ Plug           | P               |
+| ubisys  | Control Unit C4       | Cp, Pva         |
+| ubisys**| Dimmer D1             | Cp, Pva         |
+| ubisys  | Switch S2             | Cp, Pva         |
+| Xiaomi  | Smart Plug            | C, P            |
+| Xiaomi+ | Wall Switch           | C, P            |
 
 *) The OSRAM plugs report 40W when switched on and 0W when switched off, regardless of the attached load.<br>
 **) I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.<br>
