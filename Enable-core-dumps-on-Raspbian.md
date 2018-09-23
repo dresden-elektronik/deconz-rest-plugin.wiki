@@ -8,8 +8,8 @@ root       soft        core        unlimited
 *          hard        core        unlimited
 *	   soft        core        unlimited
 +++
-```
 '
+```
 
 #### 2. Edit `/etc/systemd/system.conf`
 Change the line
