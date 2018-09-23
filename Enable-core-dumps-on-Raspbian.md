@@ -1,4 +1,4 @@
-In the rare case that deCONZ crashes, a core dump file will help in analysing the cause.  Unfortunately, core dumps are disabled on Raspbian by default.  This page explains how to enable them.
+In the rare case that deCONZ crashes, a core dump file will help in analysing the cause.  Unfortunately, Raspbian has disabled core dumps by default.  This page explains how to enable them.
 
 #### 1. Create `/etc/security/limits.d/core.conf`
 ```
