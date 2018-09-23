@@ -2,13 +2,14 @@ In the rare case that deCONZ crashes, a core dump file will help in analysing th
 
 #### 1. Create `/etc/security/limits.d/core.conf`
 ```
-$ sudo cat > /etc/security/limits.d/core.conf <<+++
+$ sudo -c 'cat > /etc/security/limits.d/core.conf <<+++
 root       hard        core        unlimited
 root       soft        core        unlimited
 *          hard        core        unlimited
 *	   soft        core        unlimited
 +++
 ```
+'
 
 #### 2. Edit `/etc/systemd/system.conf`
 Change the line
