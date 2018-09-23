@@ -159,6 +159,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 
 The following smart plugs and switches are *proposed* for integration, for details please refer to the related GitHub issues.
 
-| Vendor          | Name                       | Issues
-|-----------------|----------------------------|-----------------------
-| Orvibo          | In-wall switch (R11W2Z)    | [794](../issues/794)
+| Vendor          | Name                           | Issues
+|-----------------|--------------------------------|-----------------------
+| Orvibo          | In-wall switch (R11W2Z)        | [794](../issues/794)
+| Centralite      | 3-Series Smart Outlet (3200)   | [432](../issues/432)
