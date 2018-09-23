@@ -64,10 +64,12 @@ $ sudo systemctl status deconz-gui
            └─17859 /usr/bin/dbus-daemon --fork --print-pid 5 --print-address 7 --session
 [...]
 ```
+
 Notice the Main PID, `17835` in this example.  Send an abort (signal 6) to the deCONZ service using the main PID:
 ```
 $ sudo kill -6 17835
 ```
+
 Check that the service stops and that a core dump file is created:
 ```
 $ sudo systemctl status deconz-gui
@@ -88,6 +90,7 @@ drwxrwxrwt  2 root root      4096 Sep 23 16:30 ./
 drwxr-xr-x 45 root root      4096 Apr 25 19:18 ../
 -rw-------  1 pi   pi   121974784 Sep 23 16:30 core-deCONZ-sig6-user1000-group1000-pid17835-time1537713059
 ```
+
 Before sending or attaching a core dump file, please compress it:
 ```
 $ gzip /var/lib/coredumps/core-deCONZ-sig6-user1000-group1000-pid17835-time1537713059 
