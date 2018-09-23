@@ -4,3 +4,4 @@ Welcome to the deconz-rest-plugin wiki!
 - [Request Device Support](Request-Device-Support)
 - [Supported Devices](Supported-Devices)
 - [Hue API Compatibility](Hue-API-Compatibility)
+- [Enable core dumps on Raspbian](Enable-core-dumps-on-Raspbian)
