@@ -23,7 +23,7 @@ DefaultLimitCORE=infinity
 
 #### 3. Create `/etc/sysctl.d/core.conf`
 ```
-$ sudo cat > /etc/sysctl.d/core.conf <<+++
+# cat > /etc/sysctl.d/core.conf <<+++
 kernel.core_pattern = /var/lib/coredumps/core-%e-sig%s-user%u-group%g-pid%p-time%t
 kernel.core_uses_pid = 1
 fs.suid_dumpable = 2
