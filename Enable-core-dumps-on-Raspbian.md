@@ -26,12 +26,14 @@ $ sudo systemctl status deconz-gui
            ├─17835 /usr/bin/deCONZ --http-port=80 --dbg-info=2 --dbg-aps=2 --dbg-error=1
            ├─17858 dbus-launch --autolaunch 36338e1dca924dbd9a2413fc1346afd5 --binary-syntax --close-stderr
            └─17859 /usr/bin/dbus-daemon --fork --print-pid 5 --print-address 7 --session
-
-...
+[...]
 ```
-Send an abort to the deCONZ main PID and check that a core dump is created:
+Notice the Main PID, `17835` in this example.  Send an abort (signal 6) to the deCONZ service using the main PID:
 ```
 $ sudo kill -6 17835
+```
+Check that the service stops and that a core dump file is created:
+```
 $ sudo systemctl status deconz-gui
 ● deconz-gui.service - deCONZ: ZigBee gateway -- GUI/REST API
    Loaded: loaded (/lib/systemd/system/deconz-gui.service; enabled; vendor preset: enabled)
