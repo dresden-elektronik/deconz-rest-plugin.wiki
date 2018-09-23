@@ -31,15 +31,15 @@ fs.suid_dumpable = 2
 ```
 #### 4. Create `/var/lib/coredumps`
 ```
-$ mkdir /var/lib/coredumps
-$ chmod 1777 /var/lib/coredumps
-$ ls -ld /var/lib/coredumps
+# mkdir /var/lib/coredumps
+# chmod 1777 /var/lib/coredumps
+# ls -ld /var/lib/coredumps
 drwxrwxrwt 2 root root 4096 Sep 23 15:39 /var/lib/coredumps/
 ```
 
 #### 5. Reboot
 ```
-$ sudo shutdown -r now
+# shutdown -r now
 ```
 
 #### 6. Check `ulimit`
