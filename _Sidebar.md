@@ -5,3 +5,5 @@
 [Supported Devices](Supported-Devices)
 
 [Hue API Compatibility](Hue-API-Compatibility)
+
+[Enable core dumps on Raspbian](Enable-core-dumps-on-Raspbian)
