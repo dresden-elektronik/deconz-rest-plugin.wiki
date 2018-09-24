@@ -1,4 +1,4 @@
-The backup includes Groups <<< and what else? >>>
+The backup includes deCONZ and Phoscon App specific data for groups, lights, scenes, ZigBee network settings and other data like deCONZ GUI node positions and names.
 
 Two scenarios:
 1. Move ConBee / RaspBee to a new gateway / Raspberry Pi
@@ -6,10 +6,11 @@ Two scenarios:
 
 # Backup
 
-1. Open Phoscon web app
+1. Open Phoscon App
 2. Open the Menu and go to Gateway > Settings
 
 # Restore
 
-1. Open Phoscon web app
-2. <<< Now what? Phoscon shows the light pairing wizard on my new Pi. I can‘t go to Settings to restore the backup... >>>
+1. Open Phoscon App
+2. If it is a new installation and the commissioning.html page is shown, replace it with index.html in the browser URL bar.
+2. Open the Menu and go to Gateway > Settings 
