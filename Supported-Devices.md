@@ -168,8 +168,8 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 
 The following smart plugs and switches are *proposed* for integration, for details please refer to the related GitHub issues.
 
-| Vendor          | Name                           | Issues
-|-----------------|--------------------------------|-----------------------
-| Orvibo          | In-wall switch (R11W2Z)        | [794](../issues/794)
-| Centralite      | 3-Series Smart Outlet (3200)   | [432](../issues/432)
-| Smartenit       | ZBMLC30                        | [792](../issues/792)
+| Vendor          | Name                                         | Issues
+|-----------------|----------------------------------------------|-----------------------
+| Orvibo          | In-wall switch (R11W2Z)                      | [794](../issues/794)
+| Centralite      | 3-Series Smart Outlet (3200)                 | [432](../issues/432)
+| Smartenit       | Metering Dual-Load 30A Controller (ZBMLC30)  | [792](../issues/792)
