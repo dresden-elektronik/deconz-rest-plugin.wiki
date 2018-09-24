@@ -62,6 +62,15 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 <sup>1&thinsp;</sup> The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.<br>
 <sup>2&thinsp;</sup> The Keen Home Vent is exposed as a light for controlling the level, and as a ZHATemperature and a ZHAPressure sensor.
 
+### Unsupported Sensors
+
+The following sensors are *proposed* for integration, for details please refer to the related GitHub issues.
+
+| Vendor          | Name                               | Issues
+|-----------------|------------------------------------|-----------------------
+| NYCE            | Ceiling Motion Sensor (NCZ-3043)   | [548](../issues/548)
+
+
 ## Switches
 
 ### Events Legend
