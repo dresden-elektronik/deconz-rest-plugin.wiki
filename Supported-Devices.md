@@ -6,7 +6,7 @@ This page provides an overview of devices which are supported by the deCONZ REST
 
   * [Supported Sensors](#supported-sensors)
   * [Supported Switches](#supported-switches)
-  * [Supported Smart Plugs / In-Wall Switches](#supported-smart-plugs--in-wall-switches)
+  * [Supported Smart Plugs / In-Wall Switches / Power Meters](#supported-smart-plugs--in-wall-switches--power-meters)
 
 ## Sensors
 
@@ -122,7 +122,7 @@ The following switches are *proposed* for integration, for details please refer 
 |-----------------|----------------------------|-----------------------
 | IKEA            | Trådfri on/off switch      | [779](../issues/779)
 
-## Smart Plugs / In-Wall Switches
+## Smart Plugs / In-Wall Switches / Power Meters
 
 ### Measured Values Legend
 Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimming control.  Smart metering is supported by one or two additional sensor resources:
@@ -135,7 +135,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | v | `state.voltage`     | V    | ZHAPower
 | c | `state.current`     | 0.1A | ZHAPower
 
-### Supported Smart Plugs / In-Wall Switches
+### Supported Smart Plugs / In-Wall Switches / Power Meters
 
 | Vendor                 | Name                  | Measured Values | Issues
 |------------------------| ----------------------| ----------------|---------------------
@@ -155,7 +155,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 <sup>2&thinsp;</sup> I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.<br>
 <sup>3&thinsp;</sup> Work in progress, currently works for model `lumi.ctrl_ln2`.
 
-### Unsupported Smart Plugs / In-Wall Switches
+### Unsupported Smart Plugs / In-Wall Switches / Power Meters
 
 The following smart plugs and switches are *proposed* for integration, for details please refer to the related GitHub issues.
 
@@ -163,3 +163,4 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |-----------------|--------------------------------|-----------------------
 | Orvibo          | In-wall switch (R11W2Z)        | [794](../issues/794)
 | Centralite      | 3-Series Smart Outlet (3200)   | [432](../issues/432)
+| Smartenit       | ZBMLC30                        | [792](../issues/792)
