@@ -30,34 +30,36 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | t | `config.temperature`   | 0.01˚C | (any Xiaomi sensor)
 | p | `state.tampered`       | bool   | (any IAS Zone sensor)
 | W | `state.water`          | bool   | ZHAWater
+| V | `state.vibration`      | bool   | ZHAVibration
 
 ### Supported Sensors
 
-| Vendor  | Name                              | Measured Values
-| ------- | --------------------------------- | ---------------
-| Climax  | IR-9ZBS motion sensor             | Mb
-| Climax  | LMHT-1ZBS light sensor            | L, T, H, M
-| Climax  | LM-1ZBS light sensor              | L
-| Climax  | DC-15ZBS door/window sensor       | C B
-| Heiman  | HS1MS motion sensor               | Mblp
-| Heiman  | HS1DS door/window sensor          | Cblp
-| Heiman  | HS1HT temperature/humidity sensor | Tb, Hb
-| Heiman  | HS1CA carbon monoxide sensor      | Cblp
-| Heiman  | HS1CG combustible gas sensor      | Fblp
-| Heiman  | HS1WL water leakage sensor        | Wblp
-| Heiman  | HS1SA smoke sensor                | Fblp
-| Heiman  | Siren <sup>1</sup>                | Ablp
-| IKEA    | TRÅDFRI motion sensor             | Md
-| Keen Home | Vent <sup>2</sup>               | Tb, Pb
-| Philips | Hue motion sensor                 | Mb, Lb, Tb
-| Trust   | ZPIR-8000                         | Mbl
-| Xiaomi  | Aqara motion sensor               | Mbt, Lbt
-| Xiaomi  | Aqara weather sensor              | Tb, Hb, Pb
-| Xiaomi  | Aqara door/window sensor          | Obt
-| Xiaomi  | Mi motion sensor                  | Mbt
-| Xiaomi  | Mi door/window sensor             | Obt
-| Xiaomi  | Mi temperature/humidity sensor    | Tb, Hb
-| Xiaomi  | Mi water leakage sensor           | Wbt
+| Vendor  | Name                              | Measured Values    | Issues
+| ------- | --------------------------------- | -------------------|-----------
+| Climax  | IR-9ZBS motion sensor             | Mb                 |
+| Climax  | LMHT-1ZBS light sensor            | L, T, H, M         |
+| Climax  | LM-1ZBS light sensor              | L                  |
+| Climax  | DC-15ZBS door/window sensor       | C B                |
+| Heiman  | HS1MS motion sensor               | Mblp               |
+| Heiman  | HS1DS door/window sensor          | Cblp               |
+| Heiman  | HS1HT temperature/humidity sensor | Tb, Hb             |
+| Heiman  | HS1CA carbon monoxide sensor      | Cblp               |
+| Heiman  | HS1CG combustible gas sensor      | Fblp               |
+| Heiman  | HS1WL water leakage sensor        | Wblp               |
+| Heiman  | HS1SA smoke sensor                | Fblp               |
+| Heiman  | Siren <sup>1</sup>                | Ablp               |
+| IKEA    | TRÅDFRI motion sensor             | Md                 |
+| Keen Home | Vent <sup>2</sup>               | Tb, Pb             |
+| Philips | Hue motion sensor                 | Mb, Lb, Tb         |
+| Trust   | ZPIR-8000                         | Mbl                |
+| Xiaomi  | Aqara motion sensor               | Mbt, Lbt           |
+| Xiaomi  | Aqara weather sensor              | Tb, Hb, Pb         |
+| Xiaomi  | Aqara door/window sensor          | Obt                |
+| Xiaomi  | Aqara vibration sensor            | Vbt                | [748](../issues/748)
+| Xiaomi  | Mi motion sensor                  | Mbt                |
+| Xiaomi  | Mi door/window sensor             | Obt                |
+| Xiaomi  | Mi temperature/humidity sensor    | Tb, Hb             |
+| Xiaomi  | Mi water leakage sensor           | Wbt                |
 
 <sup>1&thinsp;</sup> The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.<br>
 <sup>2&thinsp;</sup> The Keen Home Vent is exposed as a light for controlling the level, and as a ZHATemperature and a ZHAPressure sensor.
