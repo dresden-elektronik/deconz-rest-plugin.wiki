@@ -132,6 +132,7 @@ The following switches are *proposed* for integration, for details please refer 
 | Vendor          | Name                       | Issues
 |-----------------|----------------------------|-----------------------
 | IKEA            | Trådfri on/off switch      | [779](../issues/779)
+| Innr            | Remote Contro (RC 110)     | [635](../issues/635)
 
 ## Smart Plugs / In-Wall Switches / Power Meters
 
