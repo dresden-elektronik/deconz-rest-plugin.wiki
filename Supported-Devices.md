@@ -153,6 +153,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 |------------------------| ----------------------| ----------------|---------------------
 | Bitron                 | 902010/25             | Cp              |
 | Bitron                 | 902010/26             |                 |
+| Climax                 | PSM-29ZBS             | Cp              |
 | Heiman                 | SmartPlug             | Cp, Pva         |
 | innr                   | SP 120                | C, Pva          |
 | IKEA                   | Trådfri Smart Plug    |                 | [779](../issues/779)
