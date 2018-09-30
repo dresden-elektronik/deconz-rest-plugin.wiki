@@ -177,4 +177,5 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |-----------------|----------------------------------------------|-----------------------
 | Orvibo          | In-wall switch (R11W2Z)                      | [794](../issues/794)
 | Centralite      | 3-Series Smart Outlet (3200)                 | [432](../issues/432)
+| Salus           | Smart Plug (SP600)                           | [812](../issues/812)
 | Smartenit       | Metering Dual-Load 30A Controller (ZBMLC30)  | [792](../issues/792)
