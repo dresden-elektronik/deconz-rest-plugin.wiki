@@ -1,4 +1,4 @@
-## Intoduction
+## Introduction
 
 This page provides guideline to get new devices integrated and supported in the deCONZ REST-API.
 
