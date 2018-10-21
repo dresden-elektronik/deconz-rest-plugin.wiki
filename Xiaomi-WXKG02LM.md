@@ -1,4 +1,4 @@
-Xiaomi Aqara double key wireless rocker switch.
+Xiaomi Aqara double key wireless battery powered rocker switch.
 
 Model: WXKG02LM
 
@@ -7,14 +7,20 @@ Model: WXKG02LM
 1. Start sensor search in Phoscon App
 2. Press and hold both buttons for more than 5 seconds until LED blinks
 
-## Developer
+## REST-API
+
+    GET /sensors/<id>
 
 ```json
 {
     "manufacturername": "LUMI",
     "modelid": "lumi.sensor_86sw2",
-    "state": {
-        "buttonevent": 1002
+    "type": "ZHASwitch",
+    "uniqueid": "00:15:8d:00:01:2a:34:44-01-0006",
+    "state":
+    {
+        "buttonevent": 1002,
+        "lastupdated": "2017-11-04T19:14:12"
     }
 }
 ```
