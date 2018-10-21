@@ -117,7 +117,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Aqara smart wireless switch WXKG11LM  | 2456 |
 | Xiaomi                    | Aqara smart wireless switch WXKG12LM  | 12347 |
 | Xiaomi                    | Aqara wall switch (single key)        | 2 |
-| Xiaomi                    | Aqara wall switch (double key)<br>Left, Right, Both | <br>2, 2, 2 |
+| Xiaomi                    | Aqara wall switch (double key) | [WXKG02LM](../Xiaomi-WXKG02LM) |
 | Xiaomi                    | Aqara remote wall switch (single key) | 2 |
 | Xiaomi                    | Aqara remote wall switch (double key)<br>Left, Right, Both| <br>24, 24, 24 |
 | Xiaomi                    | Mi wireless switch                    | 02456 |
