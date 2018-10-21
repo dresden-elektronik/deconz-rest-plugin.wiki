@@ -27,8 +27,8 @@ Model: WXKG02LM
 
 ### Button events
 
-| Event | Name                     |
-|-------|--------------------------|
-| 1002  | Button one short press   |
-| 2002  | Button two short press   |
-| 3002  | Both buttons short press |
+| Event | Button  | Action       |
+|-------|---------|--------------|
+| 1002  | One     | short press  |
+| 2002  | Two     | short press  |
+| 3002  | Both    | short press  |
