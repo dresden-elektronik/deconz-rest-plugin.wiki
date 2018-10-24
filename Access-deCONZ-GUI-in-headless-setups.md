@@ -1,0 +1,23 @@
+Basically, you have 2 options running binaries usually requiring a Xserver while your Raspi is running headless: X-Forwarding and VNC. Which one you might want to chose depends on your preference and what you plan to do.
+
+**1. VNC**
+
+You can follow this guide to configure your Pi to serve a virtual desktop via VNC
+([Remote access via VNC](https://www.raspberrypi.org/documentation/remote-access/vnc/)).
+One of the benefits is that you get a desktop which might be more user friendly.
+
+**2. X-Forwarding**
+
+This options gives you a more or less regular ssh connection. However, if you run programs which give you a GUI, the connecting host is responsible for providing the Xserver and serving the graphics part (e.g. via Xming or MobaXServer).
+
+In /etc/ssh/sshd_config, make sure the following line is **uncommented** and the parameter set to 'yes':
+
+`X11Forwarding yes`
+
+Then, restart the SSH service:
+
+`sudo systemctl enable ssh`
+
+From now on, when you need to have an app run in GUI-mode, just connect with one of the tools mentioned above and enjoy.
+
+**One remark though in case a SSH connection is established with a different user than the one designated for running deCONZ.** Copy the .Xauthority file in the user home dir establishing the SSH connection over to the deconz' user home (e.g. `sudo cp /home/pi/.Xauthority /home/deconz/.Xauthority`) and ensure you can 'su' to the deconz user to have it run.
