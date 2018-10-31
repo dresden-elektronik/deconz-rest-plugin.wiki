@@ -62,7 +62,7 @@ Model id: lumi.sensor_motion.aq2
 * Attribute reports are forwarded fine
 * After power off the parent, the sensor tries to relay through parent and didn't start to look for another parent
 * Instead of reporting the sensor moved over to poll the parent via mac data requests
-* 2 hours passed, no change in behavior, no attempt to recover
+* 6 hours passed, no change in behavior, no attempt to recover
 
 #### Xiaomi square multi sensor (WSDCGQ11LM)
 
