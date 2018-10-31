@@ -30,7 +30,7 @@ Model id: lumi.sensor_motion.aq2
 * **Doesn't** poll after Occupancy sensing and Illuminance measurement cluster reports
 * None of the attribute reports have APS ACK enabled
 * None of the attribute reports have ZCL default response enabled
-
+* When button is pressed once, it polls once and does attribute reports every 5 seconds without polling (setup / test mode)
 
 ##### Parent loss
 * When parent (coordinator) is not reachable on activation Occupancy sensing and Illuminance measurement reports are repeated 23x and then 4x
