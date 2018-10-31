@@ -23,7 +23,7 @@ NWK transaction expired after 8 seconds. (might be standard which says 7680 mill
 
 Xiaom motion sensor (RTCGQ11LM) as child test:
 * Gateway firmware 0x262d0500
-* Hourly report 0xff01 is relayed to gateway (no motion activation in between).
+* Hourly report 0xff01 is relayed to gateway (no motion activation in between).  
   Therefore child wasn't removed after one hour sleeping.
 * NWK Route Record is send to gateway prior to relay
 * Test NVRAM child table is kept after light power cycle OK
