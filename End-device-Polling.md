@@ -21,10 +21,9 @@ NWK transaction expired after 8 seconds. (might be standard which says 7680 mill
 
 ## End-devices
 
-#### Xiaomi motion sensor 
+#### Xiaomi motion sensor (RTCGQ11LM)
 
-Version: 3000-0001
-
+Version: 3000-0001  
 Model id: lumi.sensor_motion.aq2
 
 * Polls once per hour ~500 ms after manufacturer specific special basic cluster attribute (0xff01) report
@@ -37,6 +36,12 @@ Model id: lumi.sensor_motion.aq2
 * When parent (coordinator) is not reachable on activation Occupancy sensing and Illuminance measurement reports are repeated 23x and then 4x
 * No further action to rejoin to another parent is taken for the next 4 activations (with one minute offset)
 * The fifth activation causes recovery to search for a new parent
+
+#### Xiaomi square multi sensor (WSDCGQ11LM)
+
+Version: ?  
+Model id: lumi.weather
+
 
 #### Ikea Tradfri remote control
 
