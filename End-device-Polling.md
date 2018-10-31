@@ -39,9 +39,13 @@ Model id: lumi.sensor_motion.aq2
 
 #### Xiaomi square multi sensor (WSDCGQ11LM)
 
-Version: ?  
+Version: 3000-0001  
 Model id: lumi.weather
 
+##### Parent loss
+* When parent (router / FLS-PP lp) is not reachable on sensor measurement reports these are repeated 4x
+* No further action to rejoin to another parent is taken for the next 4 sensor measurement reports (with 3 minutes offset)
+* The fifth activation causes recovery to search for a new parent
 
 #### Ikea Tradfri remote control
 
