@@ -31,7 +31,7 @@ Model id: lumi.sensor_motion.aq2
 * **Doesn't** poll after Occupancy sensing and Illuminance measurement cluster reports
 * None of the attribute reports have APS ACK enabled
 * None of the attribute reports have ZCL default response enabled
-* WHen parent is not reachable Occupancy sensing and Illuminance measurement reports are each repeated 4x
+* When parent is not reachable Occupancy sensing and Illuminance measurement reports are each repeated 4–23x
 
 
 #### Ikea Tradfri remote control
