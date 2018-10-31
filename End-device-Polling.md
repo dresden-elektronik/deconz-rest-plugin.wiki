@@ -15,9 +15,14 @@ Drops frame to end device silently after ~3-7 seconds, no NWK transaction expire
 NWK transaction expired after 20 seconds.
 
 
-#### Ikea E27 W opal 1000lm, FW 1.2.214
+#### Ikea E27 W opal 1000lm, FW: 1.2.214, Datecode: 20170302
 
 NWK transaction expired after 8 seconds. (might be standard which says 7680 milliseconds)
+
+Issue nwkUpdateId:
+* The local nwkUpdateId is not updated after a power-cycle, if it is 1 and there is a newer network with nwkUpdateId 2 it will stay 1.
+* End-devices which try to rejoin the network and already know nwkUpdateId 2 will ignore the Ikea light as parent candidate.
+
 
 #### Ikea GU10 WS 400lm, FW: 1.2.221, Datecode: 20180410
 
