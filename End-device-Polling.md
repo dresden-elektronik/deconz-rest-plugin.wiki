@@ -34,8 +34,9 @@ Model id: lumi.sensor_motion.aq2
 
 
 ##### Parent loss
-* When parent (coordinator) is not reachable on activation Occupancy sensing and Illuminance measurement reports are repeated 4–23x
-* No further action to rejoin to another parent is taken
+* When parent (coordinator) is not reachable on activation Occupancy sensing and Illuminance measurement reports are repeated 23x and then 4x
+* No further action to rejoin to another parent is taken for the next 4 activations (with one minute offset)
+* The fifth activation causes recovery to search for a new parent
 
 #### Ikea Tradfri remote control
 
