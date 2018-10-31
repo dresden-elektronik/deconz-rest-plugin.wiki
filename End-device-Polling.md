@@ -2,9 +2,11 @@ This page contains observations of sniffed ZigBee traffic in regard of end-devic
 
 ## Routers
 
-#### Innr lights
+#### Innr light RB 162
 
 Drops frame to end device silently, no NWK transaction expired message.
+
+* Did raise the nwkUpdateId to 22 albeit no such command was ever send (nwkUpdateId of the network is 20).
 
 #### Philips hue LCT007, firmware 5.50.1.19085, 20160810
 
