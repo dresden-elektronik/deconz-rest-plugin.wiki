@@ -48,10 +48,17 @@ Model id: lumi.sensor_motion.aq2
 * None of the attribute reports have ZCL default response enabled
 * When button is pressed once, it polls once and does attribute reports every 5 seconds without polling (setup / test mode)
 
-##### Parent loss
+##### Parent loss I
 * When parent (coordinator) is not reachable on activation Occupancy sensing and Illuminance measurement reports are repeated 23x and then 4x
 * No further action to rejoin to another parent is taken for the next 4 activations (with one minute offset)
 * The fifth activation causes recovery to search for a new parent
+
+##### Parent loss II
+* Sensor was forced to pick Philips hue E27 bulb as parent
+* Attribute reports are forwarded fine
+* After power off the parent, the sensor tries to relay through parent and didn't start to look for another parent
+* Instead of reporting the sensor moved over to poll the parent via mac data requests
+* 2 hours passed, no change in behavior, no attempt to recover
 
 #### Xiaomi square multi sensor (WSDCGQ11LM)
 
