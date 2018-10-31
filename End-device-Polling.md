@@ -4,6 +4,9 @@ This page contains observations of sniffed ZigBee traffic in regard of end-devic
 
 #### Innr light RB 162
 
+SW Build Id: 1060210012  
+Date code: 20150831-198
+
 Drops frame to end device silently, no NWK transaction expired message.
 
 * Did raise the nwkUpdateId to 22 albeit no such command was ever send (nwkUpdateId of the network is 20).
