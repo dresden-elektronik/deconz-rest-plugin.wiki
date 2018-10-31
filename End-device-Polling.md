@@ -24,6 +24,7 @@ NWK transaction expired after 8 seconds. (might be standard which says 7680 mill
 #### Xiaomi motion sensor 
 
 Version: 3000-0001
+
 Model id: lumi.sensor_motion.aq2
 
 * Polls once per hour ~500 ms after manufacturer specific special basic cluster attribute (0xff01) report
