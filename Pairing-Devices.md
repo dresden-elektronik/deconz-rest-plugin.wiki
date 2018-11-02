@@ -51,6 +51,7 @@ This means that each device needs to be whitelisted explicitly, requiring a code
 
 To support new devices, we need the information mentioned above.  This is easiest provided through screenshots of the deCONZ GUI, see [Request Device Support](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Request-Device-Support).
 
+As with step 2, Reading the device config, there's a critical time for battery-powered devices to receive the information mentioned above.  Especially for `/sensors` resources, the reading of the _Model Identifier_ in the _Basic_ cluster proves to be challenging.  You can force-read this from the deCONZ GUI, by selecting _Read Attributes_ in the _Cluster Info_ panel.
 
 ## 4. Configuring the device
 
