@@ -1,5 +1,5 @@
 Pairing devices to deCONZ typically involves the following steps:
-1. Joining the ZigBee network formed by the RaspBee or ConBee;
+1. Joining the ZigBee network;
 2. Reading the device configuration;
 2. Creating the REST API resources to expose the device;
 3. Configuring the device;
