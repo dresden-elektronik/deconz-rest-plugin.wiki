@@ -18,7 +18,7 @@ After the device has joined the network, the corresponding node becomes visible 
 
 If no new node becomes visible in the deCONZ GUI, power down all you ZigBee routers (except the coordinator), and move the device close to coordinator.  If you cannot move the device, use a USB extension cable to move the ConBee, or use a USB power bank to move the Raspberry Pi with the RaspBee.
 
-If you run deCONZ on a headless server, you can still run the deCONZ GUI over VNC or SSH, see [Access deCONZ GUI in headless setup](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Access-deCONZ-GUI-in-headless-setups)
+You can still run the deCONZ GUI over VNC or SSH, when you run deCONZ on a headless server, see [Access deCONZ GUI in headless setup](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Access-deCONZ-GUI-in-headless-setups).
 
 ## 2. Reading the device configuration
 
