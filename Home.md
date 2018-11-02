@@ -1,5 +1,6 @@
 Welcome to the deconz-rest-plugin wiki!
 
+- [Pairing Devices](Pairing-Devices)
 - [Backup & Restore](Backup-&-Restore)
 - [Request Device Support](Request-Device-Support)
 - [Supported Devices](Supported-Devices)
