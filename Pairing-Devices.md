@@ -1,7 +1,7 @@
 Pairing devices to deCONZ typically involves the following steps:
 1. Joining the ZigBee network;
 2. Reading the device config;
-3. Creating the REST API resources to expose the device;
+3. Creating the REST API resources;
 4. Configuring the device;
 5. Setting up the device in the application(s): Phoscon, the old web app, or a plugin for homebridge, Home Assistant, Domotic, ...
 
@@ -23,13 +23,34 @@ If no new node becomes visible in the deCONZ GUI, power down all you ZigBee rout
 You can still run the deCONZ GUI over VNC or SSH, when you run deCONZ on a headless server, see [Access deCONZ GUI in headless setup](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Access-deCONZ-GUI-in-headless-setups).
 
 ## 2. Reading the device config
-After the device has joined the network, the deCONZ core programme reads the device capabilities: its IEEE and NWK address, the Node Descriptor (with the list of endpoints), the Simple descriptor per endpoint.  You can force reading these in the deCONZ GUI, from the dropdown under the left of the two grey circles in the node.  The IEEE and NWK address appear in the deCONZ GUI in the node; the Node Descriptor can be viewed in the _Node Info_ panel.  When the _Simple Descriptors_ are read, a list of endpoints and clusters per endpoint appear in the deCONZ GUI under the dropdown of the right of the two grey circles.
+After the device has joined the network, the deCONZ core programme reads the device capabilities: its MAC (or IEEE) address and its network (or NWK) address, the Node Descriptor (with the list of endpoints), the Simple Descriptor per endpoint.  You can force-read these in the deCONZ GUI, from the dropdown under the left of the two grey circles in the node.  The IEEE and NWK address appear in the deCONZ GUI in the node; the Node Descriptor can be viewed in the _Node Info_ panel.  When the Simple Descriptors are read, a list of endpoints and device type and clusters per endpoint appear in the deCONZ GUI under the dropdown of the right of the two grey circles.  Server clusters are blue; client clusters are grey.
 
-If the endpoints and clusters don't appear, seem incomplete or incorrect, make sure you run a recent version of deCONZ.  A lot of improvements in this area were introduced in version 2.05.42.
+If the endpoints and clusters don't appear, seem incomplete or incorrect, make sure you run a recent version of deCONZ.  A lot of improvements for reading the config were introduced in version 2.05.42.
 
 For battery-powered end devices, there's a critical time window in which the config needs to be read.  Typically they have an extended polling window after joining a new network, where their radio remains on.  After that, they become unresponsive.  You might need to trigger the device (pressing a button on switch, moving the magnet of a door sensor, waiving in front of a motion sensor, briefly pressing the reset button) to make sure it remains awake.
 
 ## 3. Creating the REST API resources
+The REST API plugin exposes the device as one or more `/lights` and/or `/sensors` resources.  Historically, all mains-powered routers were lights and all battery-powered end devices were sensors, but, today, this distinction no longer applies.  You can best see `/sensors` as input-only resources (where the `state` attributes are read-only), and `/lights` as output (and input) resources (where the `state` attributes can be written).  The `uniqueid` attribute provides the link between the device and the resource: it contains the MAC address, followed by the endpoint, followed by, for `/sensors` resources, the cluster.
+
+The REST API plugin only creates resources when:
+- It knows that the network is open, so you need to open it through the REST API (or through an app using the REST API, e.g. by searching for new devices from Phoscon), instead of from the deCONZ GUI;
+- It has received the data needed to decide to create a resource.
+
+The REST API plugin creates a `/lights` resource per endpoint based on:
+- _Receiver On When Idle_ is set in the _Node Descriptor;
+- The Device Type from the Simple Descriptor;
+- The presence of a server _OnOff_ cluster and, optionally server _Level Control_ and _Color Control_ clusters.
+Effectively, the REST API plugin will create the appropriate `/lights` resources for standard ZHA, ZLL, and ZigBee 3.0 lights, plug-in units, and wired in-wall switches and dimmers.  Other devices (windows covering, vents, door locks, ...), and devices with non-standard device types or descriptors will have to be whitelisted explicitly, requiring a code change to the REST API plugin to support new devices.
+
+The REST API plugin creates a `/sensors` resource per endpoint/cluster based on:
+- The MAC address prefix (which indicates the manufacturer);
+- The _Manufacturer ID_ from the Node Descriptor;
+- The _Model Indentifier_ from the _Basic_ cluster;
+- The presence of a relevant client or server cluster.
+This means that each device needs to be whitelisted explicitly, requiring a code change to the REST API plugin to support new devices.  Especially Xiaomi have a tendency to change the _Model Identifier_, causing newer versions of already supported devices not to be supported.
+
+To support new devices, we need the information mentioned above.  This is easiest provided through screenshots of the deCONZ GUI, see [Request Device Support](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Request-Device-Support).
+
 
 ## 4. Configuring the device
 
