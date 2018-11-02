@@ -54,5 +54,11 @@ To support new devices, we need the information mentioned above.  This is easies
 As with step 2, Reading the device config, there's a critical time for battery-powered devices to receive the information mentioned above.  Especially for `/sensors` resources, the reading of the _Model Identifier_ in the _Basic_ cluster proves to be challenging.  You can force-read this from the deCONZ GUI, by selecting _Read Attributes_ in the _Cluster Info_ panel.
 
 ## 4. Configuring the device
+There's three ways for deCONZ to get input from devices:
+1. The REST API plugin polls the device: it sends a request to the device to read its attributes and the device responds with the attribute values.  For ZLL lights, this is the only way (the ZLL standard explicitly excludes attribute reporting for lights).  For end-devices that poll very infrequently, this is very challenging, as the device is unreachable most of the time;
+2. The device sends a report with the attribute values, at regular intervals, or when something has changed.  Some devices (e.g. Xiaomi) send reports to the coordinator (NWK address 0x0000) out-of-the-box; other devices need to be told where to send the reports to and under what conditions to send a report;
+3. The device sends a command to associated lights to turn on, off, dim, or recall a scene.  Some devices by default send a command to all lights (using a broadcast), other devices need to be told where to send the command.  For most devices the commands are fixed (maybe influenced by a setting on the device), pro-devices (e.g. ubisys) allow the commands to be configured on the device.  The REST API plugin eavesdrops on these commands, and reverse-engineers the event that caused the command.
+
+
 
 ## 5. Setting up the device in your applications
