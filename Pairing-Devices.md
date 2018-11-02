@@ -1,9 +1,11 @@
 Pairing devices to deCONZ typically involves the following steps:
 1. Joining the ZigBee network;
-2. Reading the device configuration;
-2. Creating the REST API resources to expose the device;
-3. Configuring the device;
-4. Setting up the device in your applications (Phoscon, old web app, plugin for homebridge, Home Assistant, Domotic, ...).
+2. Reading the device config;
+3. Creating the REST API resources to expose the device;
+4. Configuring the device;
+5. Setting up the device in the application(s): Phoscon, the old web app, or a plugin for homebridge, Home Assistant, Domotic, ...
+
+Steps 1 and 2 are done by the deCONZ core programme; steps 3 and 4 are done by the deCONZ REST API plugin; step 5 is done by the application.
 
 ## 1. Joining the ZigBee network
 How a device connects to the ZigBee network depends on the type of device:
@@ -20,10 +22,15 @@ If no new node becomes visible in the deCONZ GUI, power down all you ZigBee rout
 
 You can still run the deCONZ GUI over VNC or SSH, when you run deCONZ on a headless server, see [Access deCONZ GUI in headless setup](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Access-deCONZ-GUI-in-headless-setups).
 
-## 2. Reading the device configuration
+## 2. Reading the device config
+After the device has joined the network, the deCONZ core programme reads the device capabilities: its IEEE and NWK address, the Node Descriptor (with the list of endpoints), the Simple descriptor per endpoint.  You can force reading these in the deCONZ GUI, from the dropdown under the left of the two grey circles in the node.  The IEEE and NWK address appear in the deCONZ GUI in the node; the Node Descriptor can be viewed in the _Node Info_ panel.  When the _Simple Descriptors_ are read, a list of endpoints and clusters per endpoint appear in the deCONZ GUI under the dropdown of the right of the two grey circles.
 
-## 2. Creating the REST API resources
+If the endpoints and clusters don't appear, seem incomplete or incorrect, make sure you run a recent version of deCONZ.  A lot of improvements in this area were introduced in version 2.05.42.
 
-## 3. Configuring the device
+For battery-powered end devices, there's a critical time window in which the config needs to be read.  Typically they have an extended polling window after joining a new network, where their radio remains on.  After that, they become unresponsive.  You might need to trigger the device (pressing a button on switch, moving the magnet of a door sensor, waiving in front of a motion sensor, briefly pressing the reset button) to make sure it remains awake.
 
-## 4. Setting up the device in your applications
+## 3. Creating the REST API resources
+
+## 4. Configuring the device
+
+## 5. Setting up the device in your applications
