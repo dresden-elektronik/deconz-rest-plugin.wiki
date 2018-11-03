@@ -115,7 +115,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Trust                     | ZYCT-202<br>On, Up, Down, Off         | 2, 13, 13, 2 |
 | Xiaomi                    | Aqara smart cube                      | custom <sup>1</sup>  | [138](../issues/138)
 | Xiaomi                    | Aqara smart wireless switch           | [WXKG11LM 2016](../wiki/Xiaomi-WXKG11LM-2016) |
-| Xiaomi                    | Aqara smart wireless switch           | [WXKG11LM 2018](../wiki/Xiaomi-WXKG11LM-2018) |
+| Xiaomi                    | Aqara smart wireless switch           | [WXKG11LM 2018](../wiki/Xiaomi-WXKG11LM-2018) | [917](../issues/917)
 | Xiaomi                    | Aqara smart wireless switch           | [WXKG12LM](../wiki/Xiaomi-WXKG12LM) |
 | Xiaomi                    | Aqara wall switch (single key)        | 2 |
 | Xiaomi                    | Aqara wall switch (double key) | [WXKG02LM](../wiki/Xiaomi-WXKG02LM) |
