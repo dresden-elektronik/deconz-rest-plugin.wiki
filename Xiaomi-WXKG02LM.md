@@ -21,6 +21,13 @@ Model: WXKG02LM
     {
         "buttonevent": 1002,
         "lastupdated": "2017-11-04T19:14:12"
+    },
+    "config":
+    {
+        "battery": 100,
+        "on": true,
+        "reachable": true,
+        "temperature": 2300
     }
 }
 ```
