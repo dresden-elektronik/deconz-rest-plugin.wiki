@@ -68,9 +68,10 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 
 The following sensors are *proposed* for integration, for details please refer to the related GitHub issues.
 
-| Vendor          | Name                               | Issues
-|-----------------|------------------------------------|-----------------------
-| NYCE            | Ceiling Motion Sensor (NCZ-3043)   | [548](../issues/548)
+| Vendor          | Name                                   | Issues
+|-----------------|----------------------------------------|-----------------------
+| NYCE            | Ceiling Motion Sensor (NCZ-3043)       | [548](../issues/548)
+| OSRAM           | Smart+ Motion Sensor (Motion-Sensor-A) | [881](../issues/881)
 
 
 ## Switches
