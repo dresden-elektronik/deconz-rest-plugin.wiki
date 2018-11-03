@@ -131,10 +131,11 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 
 The following switches are *proposed* for integration, for details please refer to the related GitHub issues.
 
-| Vendor          | Name                       | Issues
-|-----------------|----------------------------|-----------------------
-| IKEA            | Trådfri on/off switch      | [779](../issues/779)
-| Innr            | Remote Control (RC 110)    | [635](../issues/635)
+| Vendor          | Name                                  | Issues
+|-----------------|---------------------------------------|-----------------------
+| IKEA            | Trådfri on/off switch                 | [779](../issues/779)
+| Innr            | Remote Control (RC 110)               | [635](../issues/635)
+| Xiaomi          | Aqara single button switch (WXKG03LM) | [915](../issues/915)
 
 ## Smart Plugs / In-Wall Switches / Power Meters
 
