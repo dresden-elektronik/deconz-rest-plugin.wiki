@@ -10,7 +10,7 @@ As this question came up recently, this one should come in handy for some people
 `wget https://www.dresden-elektronik.de/rpi/gcfflasher/gcfflasher-latest.deb`<br>
 `sudo dpkg -i gcfflasher-latest.deb`<br>
 `sudo apt update`<br>
-`sudo apt install –f`
+`sudo apt -f install`
 
 4. Flash deCONZ firmware. Change the filename according to your download in step 3. That's also included in the official manual btw ;)<br>
 `sudo GCFFlasher -f deCONZ_Rpi_0x26240500.bin.GCF`
