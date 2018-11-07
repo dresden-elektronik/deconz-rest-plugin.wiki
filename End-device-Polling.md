@@ -12,6 +12,8 @@ Drops frame to end device silently, no NWK transaction expired message.
 * Did raise the nwkUpdateId to 22 albeit no such command was ever send (nwkUpdateId of the network is 20).
 * Pressing `L` in deCONZ sends a Mgmt_Leave_req with rejoin enabled to the light, however the innr light doesn't rejoin after leave, network needed to be opened again and the light to be power-cycled.
  
+A rxOnWhenIdle child (Climax power plug) did a rejoin to the innr light, while it works the rejoin response also assigned a new nwk address which is different from other router devices and might cause new establishment of routes and updating various tables.
+
 #### Philips hue LCT007, firmware 5.50.1.19085, 20160810
 
 Drops frame to end device silently after ~3-7 seconds, no NWK transaction expired message.
