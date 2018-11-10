@@ -149,7 +149,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | p | `state.power`       | W    | ZHAConsumption
 | P | `state.power`       | W    | ZHAPower
 | v | `state.voltage`     | V    | ZHAPower
-| c | `state.current`     | 0.1A | ZHAPower
+| c | `state.current`     | mA   | ZHAPower
 
 ### Supported Smart Plugs / In-Wall Switches / Power Meters
 
