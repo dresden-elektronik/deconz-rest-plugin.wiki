@@ -14,6 +14,8 @@ Drops frame to end device silently, no NWK transaction expired message.
  
 A rxOnWhenIdle child (Climax power plug) did a rejoin to the innr light, while it works the rejoin response also assigned a new nwk address which is different from other router devices and might cause new establishment of routes and updating various tables.
 
+Further observation the Climax power plug stays connected to the innr light (8 days now) and does send reports towards the gateway which are correctly relayed from the innr light to the gateway. But the plug is not reachable since Route Requests from the gateway won't be answered by the innr light with correct Route Reply but only Route Request broadcasts as if the light doesn't know the plug anymore.
+
 #### Philips hue LCT007, firmware 5.50.1.19085, 20160810
 
 Drops frame to end device silently after ~3-7 seconds, no NWK transaction expired message.
