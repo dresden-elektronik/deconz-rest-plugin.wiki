@@ -49,6 +49,9 @@ Side effects when Add to Group command (group id 0x0055) is send:
 * The group is added correctly and status is success (0x00) in the Add to Group Response
 * After Add to Group the light sends a On/Off cluster Report where `on` = true (in one test the lights was also optically turnen on, in another only the attribute was true but light stayed of visually).
 * The light also groupcasts a Read Attribute command for On/Off attribute to the related group (0x0055)
+* Sending a On Command does nothing, the light stayed off likely since internally it already has the state On
+* Sending a Off followed by an On corrects the internal state and light works again
+
 
 ## End-devices
 
