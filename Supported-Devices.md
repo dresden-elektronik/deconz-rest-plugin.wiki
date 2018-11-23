@@ -2,10 +2,22 @@ This page provides an overview of devices which are supported by the deCONZ REST
 
 **Note** Some devices listed here are only visible in the REST-API but not shown in the Phoscon App yet.
 
-##### Sections
+## Resources
+
+The deCONZ REST API plugin knows two sorts of resources for ZigBee devices:
+- `/lights` resources to control a device function from the gateway.  These "input/output" resources have read/write `state` attributes and no `config` attributes;
+- `/sensors` resources for device functions that control other devices (directly or through the gateway), or provide input to the gateway.  These "input-only" resources have read-only `state` attributes and read/write `config` attributes.
+
+Because of this setup, all device functions (clusters in ZigBee speak) that are controlled by the gateway are exposed as `/lights` resources: lights, smart plugs and wired switches (used to smartify traditional devices), window covering devices, warning devices (sirens), door locks (once they'll be supported), etc.  Device clusters that only provide input to the gateway are exposed as `/sensors` resources: sensors, wireless switches (used to control smart devices).
+
+The API might expose multiple resources for a single device: a `/lights` resource per supported ZigBee endpoint, combining the _On/Off_, _Level Control_, and _Color Control_ clusters, and a `/sensors` resource per supported ZigBee cluster per endpoint.  The `uniqueid` attribute of the resource is made up of the device's mac address, the ZigBee endpoint, and, for `/sensors` resources, the cluster id.
+
+This might be confusing at first, especially for some wired switches that are used a) to let the gateway control traditional devices, as well as b) to control smart devices through the gateway.  For a), a `/lights` resource is provided; for b) a `/sensors` resource.
+
+#### Sections
 
   * [Supported Sensors](#supported-sensors)
-  * [Supported Switches](#supported-switches)
+  * [Supported Wireless Switches](#supported-wireless-switches)
   * [Supported Smart Plugs / In-Wall Switches / Power Meters](#supported-smart-plugs--in-wall-switches--power-meters)
 
 ## Sensors
@@ -74,7 +86,7 @@ The following sensors are *proposed* for integration, for details please refer t
 | OSRAM           | Smart+ Motion Sensor (Motion-Sensor-A) | [881](../issues/881)
 
 
-## Switches
+## Wireless Switches
 
 ### Events Legend
 Switches are supported as one or more `/sensors` resources of type ZHASwitch (or ZGPSwitch for ZigBee Green Power switches).  For most switches, the value of `state.buttonevent` indicates how the switch was operated (_x_ indicates the button):
@@ -91,7 +103,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | 7 | x007  | Shake
 | 8 | x008  | Drop
 
-### Supported Switches
+### Supported Wireless Switches
 
 | Vendor                    | Name                                  | Events | Issues
 | ------------------------- | ------------------------------------- | -------|----------------
