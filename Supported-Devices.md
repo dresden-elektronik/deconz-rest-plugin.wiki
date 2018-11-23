@@ -12,7 +12,7 @@ Because of this setup, all device functions (clusters in ZigBee speak) that are 
 
 The API might expose multiple resources for a single device: a `/lights` resource per supported ZigBee endpoint, combining the _On/Off_, _Level Control_, and _Color Control_ clusters, and a `/sensors` resource per supported ZigBee cluster per endpoint.  The `uniqueid` attribute of the resource is made up of the device's mac address, the ZigBee endpoint, and, for `/sensors` resources, the cluster id.
 
-This might be confusing at first, especially for some wired switches that are used a) to let the gateway control traditional devices, as well as b) to control smart devices through the gateway.  For a), a `/lights` resource is provided; for b) a `/sensors` resource.
+This might be confusing at first, especially for some wired switches that are used a) to let the gateway control traditional devices, as well as b) to control smart devices (directly or through the gateway).  For a), a `/lights` resource is provided; for b) a `/sensors` resource.
 
 #### Sections
 
