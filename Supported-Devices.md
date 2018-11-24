@@ -84,6 +84,7 @@ The following sensors are *proposed* for integration, for details please refer t
 |-----------------|----------------------------------------|-----------------------
 | NYCE            | Ceiling Motion Sensor (NCZ-3043)       | [548](../issues/548)
 | OSRAM           | Smart+ Motion Sensor (Motion-Sensor-A) | [881](../issues/881)
+| Samsung         | Water Leak Sensor                      | [946](../issues/946)
 
 
 ## Wireless Switches
