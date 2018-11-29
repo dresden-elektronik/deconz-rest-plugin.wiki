@@ -2,6 +2,12 @@ This page provides an overview of devices which are supported by the deCONZ REST
 
 **Note** Some devices listed here are only visible in the REST-API but not shown in the Phoscon App yet.
 
+#### Sections
+
+  * [Supported Sensors](#supported-sensors)
+  * [Supported Wireless Switches](#supported-wireless-switches)
+  * [Supported Smart Plugs / In-Wall Switches / Power Meters](#supported-smart-plugs--in-wall-switches--power-meters)
+
 ## Resources
 
 The deCONZ REST API plugin knows two sorts of resources for ZigBee devices:
@@ -13,12 +19,6 @@ Because of this setup, all device functions (clusters in ZigBee speak) that are 
 The API might expose multiple resources for a single device: a `/lights` resource per supported ZigBee endpoint, combining the _On/Off_, _Level Control_, and _Color Control_ clusters, and a `/sensors` resource per supported ZigBee cluster per endpoint.  The `uniqueid` attribute of the resource is made up of the device's mac address, the ZigBee endpoint, and, for `/sensors` resources, the cluster id.
 
 This might be confusing at first, especially for some wired switches that are used a) to let the gateway control traditional devices, as well as b) to control smart devices (directly or through the gateway).  For a), a `/lights` resource is provided; for b) a `/sensors` resource.
-
-#### Sections
-
-  * [Supported Sensors](#supported-sensors)
-  * [Supported Wireless Switches](#supported-wireless-switches)
-  * [Supported Smart Plugs / In-Wall Switches / Power Meters](#supported-smart-plugs--in-wall-switches--power-meters)
 
 ## Sensors
 
@@ -46,32 +46,33 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 
 ### Supported Sensors
 
-| Vendor  | Name                              | Measured Values    | Issues
-| ------- | --------------------------------- | -------------------|-----------
-| Climax  | IR-9ZBS motion sensor             | Mb                 |
-| Climax  | LMHT-1ZBS light sensor            | L, T, H, M         |
-| Climax  | LM-1ZBS light sensor              | L                  |
-| Climax  | DC-15ZBS door/window sensor       | C B                |
-| Heiman  | HS1MS motion sensor               | Mblp               |
-| Heiman  | HS1DS door/window sensor          | Cblp               |
-| Heiman  | HS1HT temperature/humidity sensor | Tb, Hb             |
-| Heiman  | HS1CA carbon monoxide sensor      | Cblp               |
-| Heiman  | HS1CG combustible gas sensor      | Fblp               |
-| Heiman  | HS1WL water leakage sensor        | Wblp               |
-| Heiman  | HS1SA smoke sensor                | Fblp               |
-| Heiman  | Siren <sup>1</sup>                | Ablp               |
-| IKEA    | TRÅDFRI motion sensor             | Md                 |
-| Keen Home | Vent <sup>2</sup>               | Tb, Pb             |
-| Philips | Hue motion sensor                 | Mb, Lb, Tb         |
-| Trust   | ZPIR-8000                         | Mbl                |
-| Xiaomi  | Aqara motion sensor               | Mbt, Lbt           |
-| Xiaomi  | Aqara weather sensor              | Tb, Hb, Pb         |
-| Xiaomi  | Aqara door/window sensor          | Obt                |
-| Xiaomi  | Aqara vibration sensor            | Vbt                | [748](../issues/748)
-| Xiaomi  | Mi motion sensor                  | Mbt                |
-| Xiaomi  | Mi door/window sensor             | Obt                |
-| Xiaomi  | Mi temperature/humidity sensor    | Tb, Hb             |
-| Xiaomi  | Mi water leakage sensor           | Wbt                |
+| Vendor  | Name                                | Measured Values    | Issues
+| ------- | ----------------------------------- | -------------------|-----------
+| Climax  | IR-9ZBS motion sensor               | Mb                 |
+| Climax  | LMHT-1ZBS light sensor              | L, T, H, M         |
+| Climax  | LM-1ZBS light sensor                | L                  |
+| Climax  | DC-15ZBS door/window sensor         | C B                |
+| Heiman  | HS1MS motion sensor                 | Mblp               |
+| Heiman  | HS1DS door/window sensor            | Cblp               |
+| Heiman  | HS1HT temperature/humidity sensor   | Tb, Hb             |
+| Heiman  | HS1CA carbon monoxide sensor        | Cblp               |
+| Heiman  | HS1CG combustible gas sensor        | Fblp               |
+| Heiman  | HS1WL water leakage sensor          | Wblp               |
+| Heiman  | HS1SA smoke sensor                  | Fblp               |
+| Heiman  | Siren <sup>1</sup>                  | Ablp               |
+| IKEA    | TRÅDFRI motion sensor               | Md                 |
+| Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
+| Philips | Hue motion sensor                   | Mb, Lb, Tb         |
+| Trust   | ZPIR-8000                           | Mbl                |
+| Visonic | MCT-340 E motion/temperature sensor | MT                 | [978](../issues/978)
+| Xiaomi  | Aqara motion sensor                 | Mbt, Lbt           |
+| Xiaomi  | Aqara weather sensor                | Tb, Hb, Pb         |
+| Xiaomi  | Aqara door/window sensor            | Obt                |
+| Xiaomi  | Aqara vibration sensor              | Vbt                | [748](../issues/748)
+| Xiaomi  | Mi motion sensor                    | Mbt                |
+| Xiaomi  | Mi door/window sensor               | Obt                |
+| Xiaomi  | Mi temperature/humidity sensor      | Tb, Hb             |
+| Xiaomi  | Mi water leakage sensor             | Wbt                |
 
 <sup>1&thinsp;</sup> The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.<br>
 <sup>2&thinsp;</sup> The Keen Home Vent is exposed as a light for controlling the level, and as a ZHATemperature and a ZHAPressure sensor.
