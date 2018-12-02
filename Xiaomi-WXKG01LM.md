@@ -5,7 +5,7 @@ Model: WXKG01LM
 ## Joining
 
 1. Start sensor search in Phoscon App
-2. Press and hold the small button on the side for more than 5 seconds until LED blinks
+2. With a needle, press and hold the small button in the hole located on the back of the button for around 5 seconds until LED blinks
 
 ## REST-API
 
