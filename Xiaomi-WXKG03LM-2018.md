@@ -36,6 +36,7 @@ Model: WXKG03LM
 
 ### Button events
 
-| Event | Button  | Action       |
-|-------|---------|--------------|
-| 1002  | One     | short press  |
+| Event | Button  | Action        |
+|-------|---------|---------------|
+| 1002  | One     | single press  |
+| 1004  | One     | double press  |
