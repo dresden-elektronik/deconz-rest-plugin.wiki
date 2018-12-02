@@ -34,9 +34,9 @@ Model: WXKG11LM (Rev.2, 2018)
 
 ### Button events
 
-| Event | Button  | Action              |
-|-------|---------|---------------------|
-| 1002  | One     | single short press  |
-| 1004  | One     | double short press  |
-| 1001  | One     | hold                |
-| 1003  | One     | hold release        |
+| Event | Button  | Action        |
+|-------|---------|---------------|
+| 1002  | One     | single press  |
+| 1004  | One     | double press  |
+| 1001  | One     | hold          |
+| 1003  | One     | hold release  |
