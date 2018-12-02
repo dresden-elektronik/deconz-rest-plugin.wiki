@@ -151,7 +151,7 @@ The following switches are *proposed* for integration, for details please refer 
 |-----------------|---------------------------------------|-----------------------
 | IKEA            | Trådfri on/off switch                 | [853](../issues/853) [779](../issues/779)
 | Innr            | Remote Control (RC 110)               | [635](../issues/635)
-| Xiaomi          | Aqara single button switch (WXKG03LM) | [915](../issues/915)
+| OSRAM           | 4x Button Remote Control              |
 
 ## Smart Plugs / In-Wall Switches / Power Meters
 
