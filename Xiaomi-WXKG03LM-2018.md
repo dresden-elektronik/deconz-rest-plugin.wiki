@@ -18,7 +18,7 @@ Model: WXKG03LM
     "manufacturername": "LUMI",
     "modelid": "lumi.remote.b186acn01",
     "type": "ZHASwitch",
-    "uniqueid": "00:15:8d:00:01:2a:34:44-01-0006",
+    "uniqueid": "00:15:8d:00:01:2a:34:44-01-0012",
     "state":
     {
         "buttonevent": 1002,
