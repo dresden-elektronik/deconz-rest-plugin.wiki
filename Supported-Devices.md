@@ -131,7 +131,6 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Aqara smart cube                      | custom <sup>1</sup>  | [138](../issues/138)
 | Xiaomi                    | Aqara smart wireless switch           | [WXKG11LM 2016](../wiki/Xiaomi-WXKG11LM-2016) |
 | Xiaomi                    | Mi (round) smart wireless switch      | [WXKG01LM](../wiki/Xiaomi-WXKG01LM) |
-
 | Xiaomi                    | Aqara smart wireless switch           | [WXKG11LM 2018](../wiki/Xiaomi-WXKG11LM-2018) | [917](../issues/917)
 | Xiaomi                    | Aqara smart wireless switch           | [WXKG12LM](../wiki/Xiaomi-WXKG12LM) |
 | Xiaomi                    | Aqara wall switch (single key)        | [WXKG03LM 2016](../wiki/Xiaomi-WXKG03LM-2016) |
