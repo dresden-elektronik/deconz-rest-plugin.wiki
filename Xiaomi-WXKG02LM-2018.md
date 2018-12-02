@@ -36,8 +36,11 @@ Model: WXKG02LM (Rev.2, 2018)
 
 ### Button events
 
-| Event | Button  | Action       |
-|-------|---------|--------------|
-| 1002  | One     | short press  |
-| 2002  | Two     | short press  |
-| 3002  | Both    | short press  |
+| Event | Button  | Action        |
+|-------|---------|---------------|
+| 1002  | One     | single press  |
+| 1004  | One     | double press  |
+| 2002  | Two     | single press  |
+| 2004  | Two     | double press  |
+| 3002  | Both    | single press  |
+| 3004  | Both    | double press ?  |
