@@ -7,7 +7,16 @@ Model: WXKG02LM (Rev.2, 2018)
 ## Joining
 
 1. Start sensor search in Phoscon App
-2. Press and hold both buttons for more than 5 seconds until LED blinks
+2. Press and hold left button for more than 10 seconds until LED blinks
+3. Press left button 5 times quickly
+
+## Device Reset
+
+Pressing any button for more than 10 seconds does reset the switch to factory new state.
+
+## Troubleshooting
+
+If the switch loses connection press the left button 5 times quickly. If that doesn't work repeat Joining procedure.
 
 ## REST-API
 
