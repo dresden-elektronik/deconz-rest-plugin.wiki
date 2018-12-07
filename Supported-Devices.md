@@ -137,8 +137,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Aqara wall switch (single key)        | [WXKG03LM 2018](../wiki/Xiaomi-WXKG03LM-2018) | [811](../issues/811) [915](../issues/915)
 | Xiaomi                    | Aqara wall switch (double key) | [WXKG02LM 2016](../wiki/Xiaomi-WXKG02LM-2016) | 
 | Xiaomi                    | Aqara wall switch (double key) | [WXKG02LM 2018](../wiki/Xiaomi-WXKG02LM-2018) | [811](../issues/811)
-| Xiaomi                    | Aqara remote wall switch (single key) | 2 |
-| Xiaomi                    | Aqara remote wall switch (double key)<br>Left, Right, Both| <br>24, 24, 24 |
+| Xiaomi                    | Aqara wall switch (single key) | [QBKG11LM](../wiki/Xiaomi-Aqara-QBKG11LM) | 
 | Xiaomi                    | Mi wireless switch                    | 02456 |
 | Xiaomi                    | Mi smart home cube                    | custom <sup>1</sup> | [138](../issues/138)
 
