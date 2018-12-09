@@ -1,7 +1,5 @@
 Xiaomi Aqara wired single rocker switch.
 
-# Unsupported / in development
-
 Model: QBKG11LM
 
 ## Joining
