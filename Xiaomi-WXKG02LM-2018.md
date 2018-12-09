@@ -1,7 +1,5 @@
 Xiaomi Aqara double key wireless battery powered rocker switch.
 
-# Unsupported / in development
-
 Model: WXKG02LM (Rev.2, 2018)
 
 ## Joining
