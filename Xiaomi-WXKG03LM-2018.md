@@ -1,8 +1,6 @@
 Xiaomi Aqara single key wireless battery powered rocker switch.
 
-# Unsupported / in development
-
-Model: WXKG03LM
+Model: WXKG03LM  
 
 ## Joining
 
