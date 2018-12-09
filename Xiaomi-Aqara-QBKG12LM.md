@@ -1,7 +1,5 @@
 Xiaomi Aqara wired double rocker switch.
 
-# Unsupported / in development
-
 Model: QBKG12LM
 
 ## Joining
