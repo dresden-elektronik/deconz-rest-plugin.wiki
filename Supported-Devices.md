@@ -104,6 +104,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | 6 | x006  | Quadruple press
 | 7 | x007  | Shake
 | 8 | x008  | Drop
+| 9 | x009  | Tilt
 
 ### Supported Wireless Switches
 
