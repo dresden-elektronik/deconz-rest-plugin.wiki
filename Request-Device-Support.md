@@ -19,7 +19,7 @@ If the new device is not listed under *Supported Devices* or no GitHub issue exi
 
 ![Screenshot of nodes basic cluster](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/dev_integration_0.png?raw=true)
 
-Other clusters of interest might also be useful useful.
+Other clusters of interest might also be useful.
 
 Screenshot of the *Node Info Panel*
 
