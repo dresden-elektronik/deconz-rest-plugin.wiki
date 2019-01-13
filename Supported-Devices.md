@@ -182,9 +182,10 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Heiman                 | SmartPlug             | Cp, Pva         |
 | innr                   | SP 120                | C, Pva          |
 | IKEA                   | Trådfri Smart Plug    |                 | [779](../issues/779)
-| ubisys                 | Control Unit C4       | Cp, Pva         |
-| ubisys <sup>1</sup>    | Dimmer D1             | Cp, Pva         |
-| ubisys                 | Switch S2             | Cp, Pva         |
+| ubisys                 | Control Unit C4, C4-R | Cp, Pva         |
+| ubisys                 | Dimmer D1, D1-R <sup>1</sup> | Cp, Pva         |
+| ubisys                 | Switch S1, S1-R       | Cp, Pva         |
+| ubisys                 | Switch S2, S2-R       | Cp, Pva         |
 | Xiaomi                 | Smart Plug            | C, P            |
 | Xiaomi <sup>2</sup>    | Wall Switch           | C, P            |
 
