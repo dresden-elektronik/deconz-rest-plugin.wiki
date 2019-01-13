@@ -120,6 +120,9 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | dresden elektronik        | Lighting Switch                       | 123, 123, 2, 2, 2, 2 |
 | GIRA                      | Hand-held transmitter<br>Off, On, 1, 2, 3, 4, 5, 6 | <br>123, 123, 2, 2, 2, 2, 2 |
 | GIRA                      | Wall transmitter 3-gang<br>Off, On, 1, 2, 3, 4     | <br>123, 123, 2, 2, 2, 2 |
+| iCasa                     | Pulse 2<br>Off, On                    | <br>123, 123
+| iCasa                     | Pulse 4S<br>Off, On, S1, S2           | <br>123, 123, 2, 2
+| iCasa                     | Pulse 8S<br>Off, On, S1, S2, S3, S4, S5, S6 | <br>123, 123, 2, 2, 2, 2, 2, 2
 | IKEA                      | TRÅDFRI remote control<br>On/Off, Up, Down, Left, Right | <br>12, 123, 123, 123,  123  |
 | IKEA                      | TRÅDFRI dimmer                        | 2, 2, 2, 2  |
 | JUNG                      | Hand-held transmitter                 | |
