@@ -129,8 +129,10 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | JUNG                      | Transmitter module 4-gang             | |
 | Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123 |
 | Philips                   | Hue Tap                               | custom <sup>1</sup> |
-| ubisys                    | Control Unit C1                       | 123, 123, 123, 123 |
-| ubisys                    | Dimmer D1                             | 123, 123 |
+| ubisys                    | Control Unit C1, C1-R                 | 123, 123, 123, 123 |
+| ubisys                    | Dimmer D1, D1-R                       | 123, 123 |
+| ubisys                    | Switch S1                             | 123
+| ubisys                    | Switch S1-R, S2, S2-R                 | 123, 123
 | Trust                     | ZYCT-202<br>On, Up, Down, Off         | 2, 13, 13, 2 |
 | Xiaomi                    | Aqara smart cube                      | custom <sup>1</sup>  | [138](../issues/138)
 | Xiaomi                    | Mi round smart wireless switch<br>[WXKG01LM](../wiki/Xiaomi-WXKG01LM) | 02456 |
