@@ -105,6 +105,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | 7 | x007  | Shake
 | 8 | x008  | Drop
 | 9 | x009  | Tilt
+| 10 | x010 | Many press
 
 ### Supported Wireless Switches
 
@@ -135,7 +136,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | ubisys                    | Switch S1-R, S2, S2-R                 | 123, 123
 | Trust                     | ZYCT-202<br>On, Up, Down, Off         | 2, 13, 13, 2 |
 | Xiaomi                    | Aqara smart cube                      | custom <sup>1</sup>  | [138](../issues/138)
-| Xiaomi                    | Mi round smart wireless switch<br>[WXKG01LM](../wiki/Xiaomi-WXKG01LM) | 02456 |
+| Xiaomi                    | Mi round smart wireless switch<br>[WXKG01LM](../wiki/Xiaomi-WXKG01LM) | 0123456 10 |
 | Xiaomi                    | Aqara smart wireless switch<br>[WXKG11LM 2016](../wiki/Xiaomi-WXKG11LM-2016) | 2456 |
 | Xiaomi                    | Aqara smart wireless switch<br>[WXKG11LM 2018](../wiki/Xiaomi-WXKG11LM-2018) | 1234 | [917](../issues/917)
 | Xiaomi                    | Aqara smart wireless switch<br>[WXKG12LM](../wiki/Xiaomi-WXKG12LM) | 12347 |
