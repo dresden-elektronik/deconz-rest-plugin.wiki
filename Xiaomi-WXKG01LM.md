@@ -17,6 +17,7 @@ Model: WXKG01LM
     "modelid": "lumi.sensor_switch",
     "type": "ZHASwitch",
     "uniqueid": "00:15:8d:00:01:64:48:bf-01-0006",
+    "swversion": "20150424",
     "state":
     {
         "buttonevent": 1000,
@@ -26,8 +27,7 @@ Model: WXKG01LM
     {
         "battery": 100,
         "on": true,
-        "reachable": true,
-        "temperature": 0
+        "reachable": true
     }
 }
 ```
@@ -37,7 +37,10 @@ Model: WXKG01LM
 | Event | Button  | Action                |
 |-------|---------|-----------------------|
 | 1000  | One     | single short press    |
+| 1001  | One     | single hold           |
 | 1002  | One     | single short release  |
+| 1003  | One     | single hold release   |
 | 1004  | One     | double short press    |
 | 1005  | One     | triple short press    |
 | 1006  | One     | quad short press      |
+| 1010  | One     | five+ short press     |
