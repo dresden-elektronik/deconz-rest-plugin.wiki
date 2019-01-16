@@ -36,7 +36,7 @@ Model: WXKG01LM
 
 | Event | Button  | Action                |
 |-------|---------|-----------------------|
-| 1000  | One     | single short press    |
+| 1000  | One     | initial press         |
 | 1001  | One     | single hold           |
 | 1002  | One     | single short release  |
 | 1003  | One     | single hold release   |
