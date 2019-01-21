@@ -48,6 +48,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 
 | Vendor  | Name                                | Measured Values    | Issues
 | ------- | ----------------------------------- | -------------------|-----------
+| BOSCH   | Pro-Grade ISW-ZPR1-WP13 motion sensor  | MTblp           | [669](../issues/669)
 | Climax  | IR-9ZBS motion sensor               | Mb                 |
 | Climax  | LMHT-1ZBS light sensor              | L, T, H, M         |
 | Climax  | LM-1ZBS light sensor                | L                  |
@@ -63,7 +64,8 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | IKEA    | TRÅDFRI motion sensor               | Md                 |
 | Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
 | Philips | Hue motion sensor                   | Mb, Lb, Tb         |
-| Trust   | ZPIR-8000                           | Mbl                |
+| Trust   | ZPIR-8000 motion sensor             | Mbl                |
+| Trust   | ZCTS-808 door/window sensor         | Obl                |
 | Visonic | MCT-340 E motion/temperature sensor | MT                 | [978](../issues/978)
 | Xiaomi  | Aqara motion sensor                 | Mbt, Lbt           |
 | Xiaomi  | Aqara weather sensor                | Tb, Hb, Pb         |
