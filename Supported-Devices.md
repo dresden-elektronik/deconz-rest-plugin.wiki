@@ -62,6 +62,8 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Heiman  | HS1SA smoke sensor                  | Fblp               |
 | Heiman  | Siren <sup>1</sup>                  | Ablp               |
 | IKEA    | TRÅDFRI motion sensor               | Md                 |
+| NYCE    | NCZ-3043-HA Ceiling motion Sensor   | MTHbl              | [548](../issues/548)
+| NYCE    | NCZ-3011-HA Contact sensor          | Obl                |
 | Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
 | Philips | Hue motion sensor                   | Mb, Lb, Tb         |
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
@@ -85,7 +87,6 @@ The following sensors are *proposed* for integration, for details please refer t
 
 | Vendor          | Name                                   | Issues
 |-----------------|----------------------------------------|-----------------------
-| NYCE            | Ceiling Motion Sensor (NCZ-3043)       | [548](../issues/548)
 | OSRAM           | Smart+ Motion Sensor (Motion-Sensor-A) | [881](../issues/881)
 | Samsung         | Water Leak Sensor                      | [946](../issues/946)
 
