@@ -53,6 +53,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Climax  | LMHT-1ZBS light sensor              | L, T, H, M         |
 | Climax  | LM-1ZBS light sensor                | L                  |
 | Climax  | DC-15ZBS door/window sensor         | C B                |
+| Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
 | Heiman  | HS1MS motion sensor                 | Mblp               |
 | Heiman  | HS1DS door/window sensor            | Cblp               |
 | Heiman  | HS1HT temperature/humidity sensor   | Tb, Hb             |
@@ -64,6 +65,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | IKEA    | TRÅDFRI motion sensor               | Md                 |
 | NYCE    | NCZ-3043-HA Ceiling motion Sensor   | MTHbl              | [548](../issues/548)
 | NYCE    | NCZ-3011-HA Contact sensor          | Obl                |
+| OSRAM   | Smart+ motion sensor                | MTblp              | [881](../issues/881)
 | Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
 | Philips | Hue motion sensor                   | Mb, Lb, Tb         |
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
@@ -87,7 +89,6 @@ The following sensors are *proposed* for integration, for details please refer t
 
 | Vendor          | Name                                   | Issues
 |-----------------|----------------------------------------|-----------------------
-| OSRAM           | Smart+ Motion Sensor (Motion-Sensor-A) | [881](../issues/881)
 | Samsung         | Water Leak Sensor                      | [946](../issues/946)
 
 
