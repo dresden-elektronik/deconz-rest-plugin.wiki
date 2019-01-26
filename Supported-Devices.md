@@ -130,7 +130,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | iCasa                     | Pulse 8S<br>Off, On, S1, S2, S3, S4, S5, S6 | <br>123, 123, 2, 2, 2, 2, 2, 2
 | IKEA                      | TRÅDFRI remote control<br>On/Off, Up, Down, Left, Right | <br>12, 123, 123, 123,  123  |
 | IKEA                      | TRÅDFRI dimmer                        | 2, 2, 2, 2  |
-| IKEA                      | TRÅDFRI on/off switch                 | 123, 123    |
+| IKEA                      | TRÅDFRI on/off switch                 | 123, 123    | [853](../issues/853) [779](../issues/779)
 | JUNG                      | Hand-held transmitter                 | |
 | JUNG                      | Transmitter module 4-gang             | |
 | Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123 |
@@ -161,7 +161,6 @@ The following switches are *proposed* for integration, for details please refer 
 
 | Vendor          | Name                                  | Issues
 |-----------------|---------------------------------------|-----------------------
-| IKEA            | Trådfri on/off switch                 | [853](../issues/853) [779](../issues/779)
 | Innr            | Remote Control (RC 110)               | [635](../issues/635)
 | OSRAM           | 4x Button Remote Control              |
 
