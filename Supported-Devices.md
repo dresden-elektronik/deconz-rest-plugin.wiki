@@ -48,6 +48,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 
 | Vendor  | Name                                | Measured Values    | Issues
 | ------- | ----------------------------------- | -------------------|-----------
+| Bitron  | AV2010/21B door/window sensor       | Cl                 | [1100](../issues/1100)
 | BOSCH   | Pro-Grade ISW-ZPR1-WP13 motion sensor  | MTblp           | [669](../issues/669)
 | Climax  | IR-9ZBS motion sensor               | Mb                 |
 | Climax  | LMHT-1ZBS light sensor              | L, T, H, M         |
