@@ -56,7 +56,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Climax  | DC-15ZBS door/window sensor         | Ol                 |
 | Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
 | Heiman  | HS1MS motion sensor                 | Mblp               |
-| Heiman  | HS1DS door/window sensor            | Cblp               |
+| Heiman  | HS1DS door/window sensor            | Oblp               |
 | Heiman  | HS1HT temperature/humidity sensor   | Tb, Hb             |
 | Heiman  | HS1CA carbon monoxide sensor        | Cblp               |
 | Heiman  | HS1CG combustible gas sensor        | Fblp               |
