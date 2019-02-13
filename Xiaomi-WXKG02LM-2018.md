@@ -45,9 +45,12 @@ If the switch loses connection press the left button 5 times quickly. If that do
 
 | Event | Button  | Action        |
 |-------|---------|---------------|
+| 1001  | One     | hold          |
 | 1002  | One     | single press  |
 | 1004  | One     | double press  |
+| 2001  | Two     | hold          |
 | 2002  | Two     | single press  |
 | 2004  | Two     | double press  |
+| 3001  | Both    | hold          |
 | 3002  | Both    | single press  |
-| 3004  | Both    | double press ?  |
+| 3004  | Both    | double press  |
