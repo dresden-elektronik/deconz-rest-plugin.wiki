@@ -39,6 +39,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | O | `state.open`           | bool   | ZHAOpenClose
 | P | `state.pressure`       | hPa    | ZHAPressure
 | T | `state.temperature`    | 0.01˚C | ZHATemperature
+| T* | `state.temperature`   | 0.01°C | ZHAThermostat
 | t | `config.temperature`   | 0.01˚C | (any Xiaomi sensor)
 | p | `state.tampered`       | bool   | (any IAS Zone sensor)
 | W | `state.water`          | bool   | ZHAWater
@@ -57,6 +58,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Climax  | LM-1ZBS light sensor                | L                  |
 | Climax  | DC-15ZBS door/window sensor         | Ol                 |
 | Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
+| Eurotronic | Spirit Zigbee smart thermostat   | T*                 | [1098](../issues/1098)
 | Heiman  | HS1MS motion sensor                 | Mblp               |
 | Heiman  | HS1DS door/window sensor            | Oblp               |
 | Heiman  | HS1HT temperature/humidity sensor   | Tb, Hb             |
