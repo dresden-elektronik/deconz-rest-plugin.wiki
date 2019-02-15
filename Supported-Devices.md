@@ -165,7 +165,7 @@ The following switches are *proposed* for integration, for details please refer 
 | Vendor          | Name                                  | Issues
 |-----------------|---------------------------------------|-----------------------
 | Innr            | Remote Control (RC 110)               | [635](../issues/635)
-| OSRAM           | 4x Button Remote Control              |
+| OSRAM           | 4x Button Remote Control              | [374](../issues/374)
 
 ## Smart Plugs / In-Wall Switches / Power Meters
 
