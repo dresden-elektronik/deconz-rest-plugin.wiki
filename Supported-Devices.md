@@ -39,7 +39,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | O | `state.open`           | bool   | ZHAOpenClose
 | P | `state.pressure`       | hPa    | ZHAPressure
 | T | `state.temperature`    | 0.01˚C | ZHATemperature
-| T* | `state.temperature`   | 0.01°C | ZHAThermostat
+| T* | `state.temperature`<br>`state.on`<br>`config.heatsetpoint` | 0.01°C | ZHAThermostat
 | t | `config.temperature`   | 0.01˚C | (any Xiaomi sensor)
 | p | `state.tampered`       | bool   | (any IAS Zone sensor)
 | W | `state.water`          | bool   | ZHAWater
