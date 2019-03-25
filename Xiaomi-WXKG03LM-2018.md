@@ -1,11 +1,11 @@
 Xiaomi Aqara single key wireless battery powered rocker switch.
 
-Model: WXKG03LM  
+Model: WXKG03LM Rev. 2  
 
 ## Joining
 
 1. Start sensor search in Phoscon App
-2. Press and hold both buttons for more than 5 seconds until LED blinks
+2. Press and hold both button for more than 5 seconds until LED blinks
 
 ## REST-API
 
@@ -36,5 +36,6 @@ Model: WXKG03LM
 
 | Event | Button  | Action        |
 |-------|---------|---------------|
+| 1001  | One     | hold          |
 | 1002  | One     | single press  |
 | 1004  | One     | double press  |
