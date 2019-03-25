@@ -151,9 +151,9 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Aqara smart wireless switch<br>[WXKG11LM 2018](../wiki/Xiaomi-WXKG11LM-2018) | 1234 | [917](../issues/917)
 | Xiaomi                    | Aqara smart wireless switch<br>[WXKG12LM](../wiki/Xiaomi-WXKG12LM) | 12347 |
 | Xiaomi                    | Aqara wall switch (single rocker)<br>[WXKG03LM 2016](../wiki/Xiaomi-WXKG03LM-2016)  | 2 |
-| Xiaomi                    | Aqara wall switch (single rocker)<br>[WXKG03LM 2018](../wiki/Xiaomi-WXKG03LM-2018)  | 24 | [811](../issues/811) [915](../issues/915)
+| Xiaomi                    | Aqara wall switch (single rocker)<br>[WXKG03LM 2018](../wiki/Xiaomi-WXKG03LM-2018)  | 124 | [811](../issues/811) [915](../issues/915)
 | Xiaomi                    | Aqara wall switch (double rocker)<br>[WXKG02LM 2016](../wiki/Xiaomi-WXKG02LM-2016)<br>Left, Right, Both | <br><br>2, 2, 2
-| Xiaomi                    | Aqara wall switch (double rocker)<br>[WXKG02LM 2018](../wiki/Xiaomi-WXKG02LM-2018)<br>Left, Right, Both | <br><br>24, 24, 24| [811](../issues/811)
+| Xiaomi                    | Aqara wall switch (double rocker)<br>[WXKG02LM 2018](../wiki/Xiaomi-WXKG02LM-2018)<br>Left, Right, Both | <br><br>124, 124, 124| [811](../issues/811)
 | Xiaomi                    | Aqara wall switch (single rocker)<br>[QBKG11LM](../wiki/Xiaomi-Aqara-QBKG11LM) | 24|
 | Xiaomi                    | Aqara wall switch (double rocker)<br>[QBKG12LM](../wiki/Xiaomi-Aqara-QBKG12LM)<br>Left, Right, Both | <br><br>24, 24, 24|
 | Xiaomi                    | Mi smart home cube                    | custom <sup>1</sup> | [138](../issues/138)
