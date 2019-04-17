@@ -29,7 +29,7 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     ConBee  
     `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26320500.bin.GCF`
 
-    ConBee II
+    ConBee II  
     `sudo GCFFlasher_internal -d /dev/ttyACM0 -f deCONZ_Rpi_0x26480700.bin.GCF`
 
 5. [Optional] Update the deCONZ package as well.
