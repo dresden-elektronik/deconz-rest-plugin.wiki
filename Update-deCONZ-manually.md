@@ -1,7 +1,7 @@
 As this question came up recently, this one should come in handy for some people having trouble to update deCONZ and the firmware via Phoscon App.
 
 #### Requirements
-* RaspBee or ConBee
+* RaspBee, ConBee or ConBee II
 * Raspberry Pi
 * Raspbian Linux
 
@@ -19,18 +19,22 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
 
 2. Download latest deCONZ firmware. Check [https://www.dresden-elektronik.de/rpi/deconz-firmware](https://www.dresden-elektronik.de/rpi/deconz-firmware/?C=M;O=D) for the latest release.<br>Replace the filename accordingly.
 
-    `wget https://www.dresden-elektronik.de/rpi/deconz-firmware/deCONZ_Rpi_0x26320500.bin.GCF`
+    RaspBee and ConBee  
+    `wget https://www.dresden-elektronik.de/rpi/deconz-firmware/deCONZ_Rpi_0x26330500.bin.GCF`
+
+    ConBee II  
+    `wget https://www.dresden-elektronik.de/rpi/deconz-firmware/deCONZ_ConBeeII_0x26490700.bin.GCF`
 
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
     RaspBee  
-    `sudo GCFFlasher_internal -f deCONZ_Rpi_0x26320500.bin.GCF`
+    `sudo GCFFlasher_internal -f deCONZ_Rpi_0x26330500.bin.GCF`
 
     ConBee  
-    `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26320500.bin.GCF`
+    `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26330500.bin.GCF`
 
     ConBee II  
-    `sudo GCFFlasher_internal -d /dev/ttyACM0 -f deCONZ_Rpi_0x26480700.bin.GCF`
+    `sudo GCFFlasher_internal -d /dev/ttyACM0 -f deCONZ_Rpi_0x26490700.bin.GCF`
 
 5. [Optional] Update the deCONZ package as well.
 
