@@ -101,12 +101,10 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
 3. Open a command prompt in the `deCONZ/bin` folder
    In Windows Explorer <kbd>Shift</kbd>+<kbd>Right Click</kbd> in a free area of the `bin` folder and select "Open command window here" from the context menu.
 
-4. Download 
-
-5. List all available devices and their COM ports
+4. List all available devices and their COM ports
    `GCFFlasher -l`
 
-6. Update the firmware , use the COM port from previous command
+5. Update the firmware , use the COM port from previous command
 
     ConBee  
     `GCFFlasher -d COM9 -f ../firmware/deCONZ_Rpi_0x26330500.bin.GCF`
