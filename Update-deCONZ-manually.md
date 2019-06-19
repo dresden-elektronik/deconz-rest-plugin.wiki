@@ -1,23 +1,30 @@
 As this question came up recently, this one should come in handy for some people having trouble to update deCONZ and the firmware via Phoscon App.
 
-#### Requirements
-* RaspBee, ConBee or ConBee II
-* Raspberry Pi
-* Raspbian Linux
+* [Update in Docker](#update-in-docker)
+* [Update in Raspbian](#update-in-raspbian)
+* [Update in Ubuntu](#update-in-ubuntu)
+* [Update in Windows](#update-in-windows)
 
-### Update with Docker
-If you are using the deCONZ Docker image the steps in this guide won't work.  
+### Supported platforms
+* RaspBee, ConBee or ConBee II
+* Raspbian Jessie or Stretch
+* Ubuntu 16.04 LTS 64-Bit PC (AMD64)
+* Ubuntu 18.04 LTS 64-Bit PC (AMD64)
+* Windows 7 and 10
+
+## Update in Docker
+If you are using *marthoc's* deCONZ Docker image the steps in this guide won't work.  
 Please refer to the following guide, which describes how to update the firmware inside Docker.
 
 https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
 
-### Update within Raspbian
+## Update in Raspbian
 1. Login to your machine and stop the deCONZ service.
 
     `sudo systemctl stop deconz` (Headless version), or<br>
     `sudo systemctl stop deconz-gui` (GUI version)
 
-2. Download latest deCONZ firmware. Check [https://www.dresden-elektronik.de/rpi/deconz-firmware](https://www.dresden-elektronik.de/rpi/deconz-firmware/?C=M;O=D) for the latest release.<br>Replace the filename accordingly.
+2. Download latest deCONZ firmware. Check [https://www.dresden-elektronik.de/rpi/deconz-firmware](https://www.dresden-elektronik.de/rpi/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly.
 
     RaspBee and ConBee  
     `wget https://www.dresden-elektronik.de/rpi/deconz-firmware/deCONZ_Rpi_0x26330500.bin.GCF`
@@ -45,3 +52,64 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
 
     `sudo systemctl start deconz` (Headless version), or<br>
     `sudo systemctl start deconz-gui` (GUI version)
+
+## Update in Ubuntu
+1. Login to your machine and stop the deCONZ service.
+
+    `sudo systemctl stop deconz` (Headless version), or<br>
+    `sudo systemctl stop deconz-gui` (GUI version)
+
+2. Download latest deCONZ firmware. Check [https://www.dresden-elektronik.de/rpi/deconz-firmware](https://www.dresden-elektronik.de/rpi/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly.
+
+    ConBee  
+    `wget https://www.dresden-elektronik.de/rpi/deconz-firmware/deCONZ_Rpi_0x26330500.bin.GCF`
+
+    ConBee II  
+    `wget https://www.dresden-elektronik.de/rpi/deconz-firmware/deCONZ_ConBeeII_0x26490700.bin.GCF`
+
+4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
+
+    ConBee  
+    `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26330500.bin.GCF`
+    
+    ConBee II  
+    `sudo GCFFlasher_internal -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26490700.bin.GCF`
+
+6. Start deCONZ again.<br>
+
+    `sudo systemctl start deconz` (Headless version), or<br>
+    `sudo systemctl start deconz-gui` (GUI version)
+
+## Update in Windows
+
+1. Close deCONZ if it is running
+
+2. Open the deCONZ installation folder in Windows Explorer 
+
+   If deCONZ is installed in your user profile, like `C:\Users\bob\AppData\Local\deCONZ`, 
+   you can quickly open the folder with the command prompt:
+
+   * <kbd>Windows</kbd>+<kbd>R</kbd> 
+
+   * `%APPDATA%\..\local\deconz\bin`
+
+   * press enter
+
+   If the folder doesn't exist deCONZ is probably installed in: `C:\Program Files (x86)\deCONZ\bin`, 
+   navigate here in Windows Explorer.
+
+3. Open a command prompt in the `deCONZ/bin` folder
+   In Windows Explorer <kbd>Shift</kbd>+<kbd>Right Click</kbd> in a free area of the `bin` folder and select "Open command window here" from the context menu.
+
+4. Download 
+
+5. List all available devices and their COM ports
+   `GCFFlasher -l`
+
+6. Update the firmware , use the COM port from previous command
+
+    ConBee  
+    `GCFFlasher -d COM9 -f ../firmware/deCONZ_Rpi_0x26330500.bin.GCF`
+
+    ConBee II  
+    `GCFFlasher -d COM7 -f ../firmware/deCONZ_ConBeeII_0x26490700.bin.GCF`
