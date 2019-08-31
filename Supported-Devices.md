@@ -4,11 +4,11 @@ This page provides an overview of devices which are supported by the deCONZ REST
 
 #### Sections
 
-  * [Supported Lights](#supported-lights)
+  * [Supported Lights](#lights)
   * [Supported Sensors](#supported-sensors)
   * [Supported Wireless Switches](#supported-wireless-switches)
   * [Supported Smart Plugs / In-Wall Switches / Power Meters](#supported-smart-plugs--in-wall-switches--power-meters)
-  * [Others supported devices](#supported-others-supported-devices)
+  * [Others supported devices](#others-supported-devices)
 
 ## Resources
 
