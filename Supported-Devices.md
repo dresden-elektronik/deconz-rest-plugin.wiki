@@ -23,7 +23,7 @@ The API might expose multiple resources for a single device: a `/lights` resourc
 This might be confusing at first, especially for some wired switches that are used a) to let the gateway control traditional devices, as well as b) to control smart devices (directly or through the gateway).  For a), a `/lights` resource is provided; for b) a `/sensors` resource.
 
 ## Lights
-First, just for information, nearly all lights are supported out-of-the-box, since lights are most of the time supported by the generic implementation.
+First, just for information, nearly all lights are supported out-of-the-box, since lights are most of the time supported by the generic implementation.   
 Wired switches are reconized as light too.
 
 | Vendor  | Product            | Description  | Remark/Issues  
@@ -123,7 +123,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | NYCE    | NCZ-3011-HA Contact sensor          | Obl                |
 | OSRAM   | Smart+ motion sensor                | MTblp              | [881](../issues/881)
 | Orvibo  | SN10ZW motion sensor                |         
-| Orvibo  | Smoke sensor                       |           |
+| Orvibo  | SF20 Smoke sensor                       |           |
 | Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
 | Philips | Hue motion sensor                   | Mb, Lb, Tb         |
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
