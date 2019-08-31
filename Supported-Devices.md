@@ -106,9 +106,9 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Climax  | LM-1ZBS light sensor                | L                  |
 | Climax  | DC-15ZBS door/window sensor         | Ol                 |
 | Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
-| Develco  | smoke detector                 |           |
-| Develco  | magnetic sensor                |        
-| Develco  | window sensor                |        
+| Develco  | SMSZB-120 smoke detector           |           |
+| Develco  | ZHMS101 magnetic sensor            |        
+| Develco  | WISZB-120 window sensor            |        
 | Eurotronic | Spirit Zigbee smart thermostat   | T*                 | [1098](../issues/1098)
 | Heiman  | HS1MS motion sensor                 | Mblp               |
 | Heiman  | HS1DS door/window sensor            | Oblp               |
