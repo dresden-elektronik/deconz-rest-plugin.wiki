@@ -47,7 +47,7 @@ Wired switches are reconized as light too.
 |LEDVANCE SMART+ | Adjustable White MR16 Bulb |	Color temperature light |
 |LEDVANCE SMART+ | Adjustable White Surface Light Fixture | Color temperature light |
 |LEDVANCE SMART+ | Adjustable White 15" Flush Mount Fixture | Color temperature light |
-|Legrand Netatmo | Switch without neutral | Dimmable light  | Manual setting needed [883](../issues/883)
+|Legrand Netatmo | Switch without neutral | Dimmable light  | Manual setting needed, IMPORTANT read [883](../issues/883)
 |Müller Licht tint | Dimming Retro 470 lm E27 | Dimmable light |
 |Müller Licht tint | White 806 lm  E27 | Color temperature light |
 |Müller Licht tint | Dimming 806 lm E27 | Dimmable light |
