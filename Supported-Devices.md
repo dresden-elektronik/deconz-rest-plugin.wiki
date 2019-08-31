@@ -4,9 +4,11 @@ This page provides an overview of devices which are supported by the deCONZ REST
 
 #### Sections
 
+  * [Supported Lights](#supported-lights)
   * [Supported Sensors](#supported-sensors)
   * [Supported Wireless Switches](#supported-wireless-switches)
   * [Supported Smart Plugs / In-Wall Switches / Power Meters](#supported-smart-plugs--in-wall-switches--power-meters)
+  * [Others supported devices](#supported-others-supported-devices)
 
 ## Resources
 
@@ -19,6 +21,52 @@ Because of this setup, all device functions (clusters in ZigBee speak) that are 
 The API might expose multiple resources for a single device: a `/lights` resource per supported ZigBee endpoint, combining the _On/Off_, _Level Control_, and _Color Control_ clusters, and a `/sensors` resource per supported ZigBee cluster per endpoint.  The `uniqueid` attribute of the resource is made up of the device's mac address, the ZigBee endpoint, and, for `/sensors` resources, the cluster id.
 
 This might be confusing at first, especially for some wired switches that are used a) to let the gateway control traditional devices, as well as b) to control smart devices (directly or through the gateway).  For a), a `/lights` resource is provided; for b) a `/sensors` resource.
+
+## Lights
+First, just for information, nearly all lights are supported out-of-the-box, since lights are most of the time supported by the generic implementation.
+Wired switches are reconized as light too.
+
+| Vendor  | Product            | Description  | Remark/Issues  
+| - | ---------------------- | ------ | --------------
+|dresden elektronik | FLS-PP lp | Ballast for 12/24V RGBW LED Stripe |
+|dresden elektronik | FLS-CT lp | Ballast for 12/24V Color temperature LED Stripe |
+|dresden elektronik | FLS-A/AE lp | Ballast for 1–10V Lights |
+|dresden elektronik | FLS-H lp | Ballast for 12/24V Color temperature LED Stripe |
+|iCasa | ICZB-IW11D | Dimmable switch module|[1124](../issues/1124)
+|IKEA TRÅDFRI | Bulb E27 opal 1000lm | Dimmable light |
+|IKEA TRÅDFRI | Bulb E27 WS opal 980lm | Color temperature light |
+|IKEA TRÅDFRI | Bulb E27 CWS opal 980lm | Color light |
+|IKEA TRÅDFRI | Bulb E14 WS opal 400lm | Color temperature light |
+|IKEA TRÅDFRI | Bulb E12 W op/ch 400lm |  |
+|IKEA TRÅDFRI | Spot GU10 WS 400lm | Color temperature light |
+|Ksentry Electronics | KS-SM001 | Zigbee on/off controller|[1090](../issues/1090)
+|LEDVANCE SMART+ | Adjustable White BR30 Bulb | Color temperature light |
+|LEDVANCE SMART+ | Adjustable White RT 5/6 | Color temperature light |
+|LEDVANCE SMART+ | Adjustable White Edge-Lit Under Cabinet Light | Color temperature light |
+|LEDVANCE SMART+ | Adjustable White Convertible Under Cabinet Light | Color temperature light |
+|LEDVANCE SMART+ | Adjustable White MR16 Bulb |	Color temperature light |
+|LEDVANCE SMART+ | Adjustable White Surface Light Fixture | Color temperature light |
+|LEDVANCE SMART+ | Adjustable White 15" Flush Mount Fixture | Color temperature light |
+|Legrand Netatmo | Switch without neutral | Dimmable light  | Manual setting needed [883](../issues/883)
+|Müller Licht tint | Dimming Retro 470 lm E27 | Dimmable light |
+|Müller Licht tint | White 806 lm  E27 | Color temperature light |
+|Müller Licht tint | Dimming 806 lm E27 | Dimmable light |
+|Müller Licht tint | White+color 806 lm E27 | Color light |
+|Müller Licht tint | White candle 470 lm E14 | Color temperature light |
+|Müller Licht tint | White+color candle 470 lm E14 | Color light |
+|Müller Licht tint | White Retro 350 lm GU10 | Color temperature light |
+|Müller Licht tint | White 350 lm GU10 | Color temperature light |
+|Müller Licht tint |White+color 350 lm GU10 | Color light |
+|Orvibo |T10W1ZW In-wall Switch  | On/Off switch |
+|Orvibo |T10D1ZW Dimmable In-Wall Switch | Dimmable light |
+|Philips Hue | White GU10 Spot | Dimmable light |
+|Philips Hue | White and Ambiance GU10 Spot | Color temperature light |
+|Philips Hue | White and Color Ambiance GU10 | Color light |
+|Philips Hue | White E27 | Dimmable light |
+|Philips Hue | White and Ambiance E27 |	Color temperature light |
+|Philips Hue | White and Color Ambiance E27 | Color light |
+|Sengled | E1G-G8E | Led Strip |
+
 
 ## Sensors
 
@@ -58,6 +106,9 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Climax  | LM-1ZBS light sensor                | L                  |
 | Climax  | DC-15ZBS door/window sensor         | Ol                 |
 | Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
+| Develco  | smoke detector                 |           |
+| Develco  | magnetic sensor                |        
+| Develco  | window sensor                |        
 | Eurotronic | Spirit Zigbee smart thermostat   | T*                 | [1098](../issues/1098)
 | Heiman  | HS1MS motion sensor                 | Mblp               |
 | Heiman  | HS1DS door/window sensor            | Oblp               |
@@ -71,6 +122,8 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | NYCE    | NCZ-3043-HA Ceiling motion Sensor   | MTHbl              | [548](../issues/548)
 | NYCE    | NCZ-3011-HA Contact sensor          | Obl                |
 | OSRAM   | Smart+ motion sensor                | MTblp              | [881](../issues/881)
+| Orvibo  | SN10ZW motion sensor                |         
+| Orvibo  | Smoke sensor                       |           |
 | Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
 | Philips | Hue motion sensor                   | Mb, Lb, Tb         |
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
@@ -199,6 +252,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | ubisys                 | Switch S2, S2-R       | Cp, Pva         |
 | Xiaomi                 | Smart Plug            | C, P            |
 | Xiaomi <sup>2</sup>    | Wall Switch           | C, P            |
+| Legrand Netatmo        | Connected Outlet      |             |
 
 <sup>1&thinsp;</sup> I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.<br>
 <sup>2&thinsp;</sup> Work in progress, currently works for model `lumi.ctrl_ln2`.
@@ -213,3 +267,11 @@ The following smart plugs and switches are *proposed* for integration, for detai
 | Centralite      | 3-Series Smart Outlet (3200, also Samsung)   | [432](../issues/432) [819](../issues/819)
 | Salus           | Smart Plug (SP600)                           | [812](../issues/812)
 | Smartenit       | Metering Dual-Load 30A Controller (ZBMLC30)  | [792](../issues/792)
+
+## Others supported devices
+
+| Vendor  | Product            | Description  | Remark/Issues  
+| - | ---------------------- | --------- | -----------------
+|Eurotronic    | Spirit ZigBee    | Thermostat    | [1098](../issues/1098)
+|Keen Home     | Smart Vent    | Ventilation    | [269](../issues/269)
+|Ikea     | FYRTUR and KADRILJ  | Smart Blind  | [1121](../issues/1121)
