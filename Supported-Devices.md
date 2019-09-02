@@ -129,6 +129,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
 | Trust   | ZCTS-808 door/window sensor         | Obl                |
 | Visonic | MCT-340 E motion/temperature sensor | MT                 | [978](../issues/978)
+| Samjin  | GP-U999SJVLBEA motion/temperature sensor | MT            |
 | Xiaomi  | Aqara motion sensor                 | Mbt, Lbt           |
 | Xiaomi  | Aqara weather sensor                | Tb, Hb, Pb         |
 | Xiaomi  | Aqara door/window sensor            | Obt                |
