@@ -6,8 +6,8 @@ As this question came up recently, this one should come in handy for some people
 * [Update in Windows](#update-in-windows)
 
 ### Supported platforms
-* RaspBee, ConBee or ConBee II
-* Raspbian Jessie or Stretch
+* RaspBee, ConBee and ConBee II
+* Raspbian Jessie, Stretch and Buster
 * Ubuntu 16.04 LTS 64-Bit PC (AMD64)
 * Ubuntu 18.04 LTS 64-Bit PC (AMD64)
 * Windows 7 and 10
@@ -19,6 +19,13 @@ Please refer to the following guide, which describes how to update the firmware 
 https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
 
 ## Update in Raspbian
+
+**Important** On Raspberry Pi 4B with a RaspBee you need to update the WiringPi package manually to version 2.52, otherwise the update will fail.
+
+    cd /tmp
+    wget https://project-downloads.drogon.net/wiringpi-latest.deb
+    sudo dpkg -i wiringpi-latest.deb
+
 1. Login to your machine and stop the deCONZ service.
 
     `sudo systemctl stop deconz` (Headless version), or<br>
