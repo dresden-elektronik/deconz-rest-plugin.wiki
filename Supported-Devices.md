@@ -39,6 +39,7 @@ Wired switches are reconized as light too.
 |IKEA TRÅDFRI | Bulb E14 WS opal 400lm | Color temperature light |
 |IKEA TRÅDFRI | Bulb E12 W op/ch 400lm |  |
 |IKEA TRÅDFRI | Spot GU10 WS 400lm | Color temperature light |
+|IKEA TRÅDFRI | Led Power Supply (30W/10W) | Dimmable light | [466](../issues/466)
 |Ksentry Electronics | KS-SM001 | Zigbee on/off controller|[1090](../issues/1090)
 |LEDVANCE SMART+ | Adjustable White BR30 Bulb | Color temperature light |
 |LEDVANCE SMART+ | Adjustable White RT 5/6 | Color temperature light |
