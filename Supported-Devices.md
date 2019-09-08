@@ -246,6 +246,8 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Heiman                 | SmartPlug             | Cp, Pva         |
 | innr                   | SP 120                | C, Pva          |
 | IKEA                   | Trådfri Smart Plug    |                 | [779](../issues/779)
+| Legrand Netatmo        | Connected Outlet      |                 |
+| Lifecontrol            | MCLH-03               | Cp, Pva         | [1541](../issues/1541)
 | OSRAM                  | Smart+ Plug           |                 |
 | ubisys                 | Control Unit C4, C4-R | Cp, Pva         |
 | ubisys                 | Dimmer D1, D1-R <sup>1</sup> | Cp, Pva  |
@@ -253,7 +255,6 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | ubisys                 | Switch S2, S2-R       | Cp, Pva         |
 | Xiaomi                 | Smart Plug            | C, P            |
 | Xiaomi <sup>2</sup>    | Wall Switch           | C, P            |
-| Legrand Netatmo        | Connected Outlet      |             |
 
 <sup>1&thinsp;</sup> I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.<br>
 <sup>2&thinsp;</sup> Work in progress, currently works for model `lumi.ctrl_ln2`.
