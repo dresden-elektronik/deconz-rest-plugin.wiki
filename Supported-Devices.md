@@ -60,6 +60,7 @@ Wired switches are reconized as light too.
 |Müller Licht tint |White+color 350 lm GU10 | Color light |
 |Orvibo |T10W1ZW In-wall Switch  | On/Off switch |
 |Orvibo |T10D1ZW Dimmable In-Wall Switch | Dimmable light |
+|Osram |Smart+ Classic E27  Dimmable (8.5W, 810lm, 2700K) | Dimmable light |
 |Philips Hue | White GU10 Spot | Dimmable light |
 |Philips Hue | White and Ambiance GU10 Spot | Color temperature light |
 |Philips Hue | White and Color Ambiance GU10 | Color light |
