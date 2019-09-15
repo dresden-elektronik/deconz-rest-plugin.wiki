@@ -128,10 +128,11 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Orvibo  | SF20 Smoke sensor                       |           |
 | Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
 | Philips | Hue motion sensor                   | Mb, Lb, Tb         |
+| SmartThings | Water Leak Sensor               | TWb                | [946](../issues/946)
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
 | Trust   | ZCTS-808 door/window sensor         | Obl                |
 | Visonic | MCT-340 E motion/temperature sensor | MT                 | [978](../issues/978)
-| Samjin  | GP-U999SJVLBEA motion/temperature sensor | MT            |
+| SmartThings | GP-U999SJVLBEA motion/temperature sensor | MT            |
 | Xiaomi  | Aqara motion sensor                 | Mbt, Lbt           |
 | Xiaomi  | Aqara weather sensor                | Tb, Hb, Pb         |
 | Xiaomi  | Aqara door/window sensor            | Obt                |
@@ -150,7 +151,7 @@ The following sensors are *proposed* for integration, for details please refer t
 
 | Vendor          | Name                                   | Issues
 |-----------------|----------------------------------------|-----------------------
-| Samsung         | Water Leak Sensor                      | [946](../issues/946)
+|          |                    |
 
 
 ## Wireless Switches
