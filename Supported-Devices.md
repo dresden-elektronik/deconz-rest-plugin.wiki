@@ -201,6 +201,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | ubisys                    | Dimmer D1, D1-R                       | 123, 123 |
 | ubisys                    | Switch S1                             | 123
 | ubisys                    | Switch S1-R, S2, S2-R                 | 123, 123
+| SmartThings               | Button                                | 124 | [993](../issues/993)
 | Trust                     | ZYCT-202<br>On, Up, Down, Off         | 2, 13, 13, 2 |
 | Xiaomi                    | Aqara smart cube                      | custom <sup>1</sup>  | [138](../issues/138)
 | Xiaomi                    | Mi round smart wireless switch<br>[WXKG01LM](../wiki/Xiaomi-WXKG01LM) | 0123456 10 |
