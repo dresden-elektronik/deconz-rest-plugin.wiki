@@ -15,6 +15,6 @@ Is issued when the coordinator sends out a command but  no acknowledgement (ACK)
 ## 0xA7 No application ACK received
 Is similar to 0xE9 but works over a complete route.
 
-## 0xD0 no route to the receiver exists
+## 0xD0 No route to the receiver exists
 This appears usually when the receiver is powered off and is issued after a series of 0xE9 or 0xA7 codes.
 Note that routing is figured out and repaired automatically by all routing device.
