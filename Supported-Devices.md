@@ -68,6 +68,7 @@ Wired switches are reconized as light too.
 |Philips Hue | White and Ambiance E27 |	Color temperature light |
 |Philips Hue | White and Color Ambiance E27 | Color light |
 |Sengled | E1G-G8E | Led Strip |
+|Xiaomi| ZNLDP12LM | Color temperature light | [1057](../issues/1057)
 
 
 ## Sensors
