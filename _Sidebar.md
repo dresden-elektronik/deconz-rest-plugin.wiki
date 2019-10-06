@@ -1,4 +1,4 @@
-[Backup & Restore](Backup-&-Restor)
+[Backup & Restore](Backup-&-Restore)
 
 [Request Device Support](Request-Device-Support)
 
