@@ -31,7 +31,7 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `sudo systemctl stop deconz` (Headless version), or<br>
     `sudo systemctl stop deconz-gui` (GUI version)
 
-2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/?C=M;O=D) for the latest release and replace the filename accordingly.
+2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware?C=M;O=D) for the latest release and replace the filename accordingly.
 
     RaspBee and ConBee  
     `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26330500.bin.GCF`
