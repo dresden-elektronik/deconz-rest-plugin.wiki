@@ -31,13 +31,13 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `sudo systemctl stop deconz` (Headless version), or<br>
     `sudo systemctl stop deconz-gui` (GUI version)
 
-2. Download latest deCONZ firmware. Check [https://www.dresden-elektronik.de/rpi/deconz-firmware](https://www.dresden-elektronik.de/rpi/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly.
+2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/?C=M;O=D) for the latest release and replace the filename accordingly.
 
     RaspBee and ConBee  
-    `wget https://www.dresden-elektronik.de/rpi/deconz-firmware/deCONZ_Rpi_0x26330500.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26330500.bin.GCF`
 
     ConBee II  
-    `wget https://www.dresden-elektronik.de/rpi/deconz-firmware/deCONZ_ConBeeII_0x26490700.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26490700.bin.GCF`
 
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
@@ -52,7 +52,7 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
 
 5. [Optional] Update the deCONZ package as well.
 
-    `wget https://www.dresden-elektronik.de/rpi/deconz/beta/deconz-latest-beta.deb`<br>
+    `wget http://deconz.dresden-elektronik.de/raspbian/beta/deconz-latest-beta.deb`<br>
     `sudo dpkg -i deconz-latest-beta.deb`
 
 6. Have deCONZ up and running again.<br>
@@ -66,13 +66,13 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `sudo systemctl stop deconz` (Headless version), or<br>
     `sudo systemctl stop deconz-gui` (GUI version)
 
-2. Download latest deCONZ firmware. Check [https://www.dresden-elektronik.de/rpi/deconz-firmware](https://www.dresden-elektronik.de/rpi/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly.
+2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly.
 
     ConBee  
-    `wget https://www.dresden-elektronik.de/rpi/deconz-firmware/deCONZ_Rpi_0x26330500.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26330500.bin.GCF`
 
     ConBee II  
-    `wget https://www.dresden-elektronik.de/rpi/deconz-firmware/deCONZ_ConBeeII_0x26490700.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26490700.bin.GCF`
 
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
