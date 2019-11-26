@@ -105,11 +105,11 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Bitron  | 902010/22 motion sensor             | Mpl                |
 | Bitron  | 902010/24 smoke sensor              | Fpl                |
 | BOSCH   | Pro-Grade ISW-ZPR1-WP13 motion sensor  | MTblp           | [669](../issues/669)
+| Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
 | Climax  | IR-9ZBS motion sensor               | Mpl                 |
 | Climax  | LMHT-1ZBS light sensor              | L, T, H, M         |
 | Climax  | LM-1ZBS light sensor                | L                  |
 | Climax  | DC-15ZBS door/window sensor         | Ol                 |
-| Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
 | Develco  | SMSZB-120 smoke detector           |           |
 | Develco  | ZHMS101 magnetic sensor            |        
 | Develco  | WISZB-120 window sensor            |        
@@ -123,18 +123,18 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Heiman  | HS1SA smoke sensor                  | Fblp               |
 | Heiman  | Siren <sup>1</sup>                  | Ablp               |
 | IKEA    | TRÅDFRI motion sensor               | Md                 |
+| Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
 | NYCE    | NCZ-3043-HA Ceiling motion Sensor   | MTHbl              | [548](../issues/548)
 | NYCE    | NCZ-3011-HA Contact sensor          | Obl                |
-| OSRAM   | Smart+ motion sensor                | MTblp              | [881](../issues/881)
 | Orvibo  | SN10ZW motion sensor                |         
 | Orvibo  | SF20 Smoke sensor                       |           |
-| Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
+| OSRAM   | Smart+ motion sensor                | MTblp              | [881](../issues/881)
 | Philips | Hue motion sensor                   | Mb, Lb, Tb         |
+| SmartThings | GP-U999SJVLBEA motion/temperature sensor | MT            |
 | SmartThings | Water Leak Sensor               | TWb                | [946](../issues/946)
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
 | Trust   | ZCTS-808 door/window sensor         | Obl                |
 | Visonic | MCT-340 E motion/temperature sensor | MT                 | [978](../issues/978)
-| SmartThings | GP-U999SJVLBEA motion/temperature sensor | MT            |
 | Xiaomi  | Aqara motion sensor                 | Mbt, Lbt           |
 | Xiaomi  | Aqara weather sensor                | Tb, Hb, Pb         |
 | Xiaomi  | Aqara door/window sensor            | Obt                |
