@@ -255,6 +255,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Legrand Netatmo        | Connected Outlet      |                 |
 | Lifecontrol            | MCLH-03               | Cp, Pva         | [1541](../issues/1541)
 | OSRAM                  | Smart+ Plug           |                 |
+| Philips                | Hue Smart Plug LOM001 |                 |
 | ubisys                 | Control Unit C4, C4-R | Cp, Pva         |
 | ubisys                 | Dimmer D1, D1-R <sup>1</sup> | Cp, Pva  |
 | ubisys                 | Switch S1, S1-R       | Cp, Pva         |
