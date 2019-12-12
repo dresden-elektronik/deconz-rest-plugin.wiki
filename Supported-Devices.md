@@ -111,10 +111,10 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Climax  | LM-1ZBS light sensor                | L                  |
 | Climax  | DC-15ZBS door/window sensor         | Ol                 |
 | Develco  | SMSZB-120 smoke detector           | AbFlT              | [1534](../issues/1534)
-| Develco  | HESZB-120 heat sensor              | AbFlT              | [2100](../issues/2100)
-| Develco  | WISZB-120 window/door sensor       | blOTp              |
-| Develco  | FLSZB-110 water leakage sensor     | AblTW              | [1960](../issues/1960)
-| Develco  | MOSZB-130 motion sensor            | bdLlMTp            | [2011](../issues/2011)
+| Develco  | HESZB-120 heat sensor <sup>3</sup> | AbFlT              | [2100](../issues/2100)
+| Develco  | WISZB-120 window/door sensor <sup>3</sup> | blOTp              |
+| Develco  | FLSZB-110 water leakage sensor <sup>3</sup> | AblTW              | [1960](../issues/1960)
+| Develco  | MOSZB-130 motion sensor <sup>3</sup> | bdLlMTp            | [2011](../issues/2011)
 | Eurotronic | Spirit Zigbee smart thermostat   | T*                 | [1098](../issues/1098)
 | Heiman  | HS1MS motion sensor                 | Mblp               |
 | Heiman  | HS1DS door/window sensor            | Oblp               |
@@ -149,6 +149,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 
 <sup>1&thinsp;</sup> The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.<br>
 <sup>2&thinsp;</sup> The Keen Home Vent is exposed as a light for controlling the level, and as a ZHATemperature and a ZHAPressure sensor.
+<sup>3&thinsp;</sup> Work in progress, not fully tested yet.
 
 ### Unsupported Sensors
 
@@ -252,7 +253,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Bitron                 | 902010/25             | Cp              |
 | Bitron                 | 902010/26             |                 |
 | Climax                 | PSM-29ZBS             | Cp              |
-| Develco                | EMIZB-132             | Cp, Pva         |
+| Develco <sup>3</sup>   | EMIZB-132             | Cp, Pva         |
 | Heiman                 | SmartPlug             | Cp, Pva         |
 | innr                   | SP 120                | C, Pva          |
 | IKEA                   | Trådfri Smart Plug    |                 | [779](../issues/779)
@@ -269,6 +270,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 
 <sup>1&thinsp;</sup> I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.<br>
 <sup>2&thinsp;</sup> Work in progress, currently works for model `lumi.ctrl_ln2`.
+<sup>3&thinsp;</sup> Work in progress, not fully tested yet.
 
 ### Unsupported Smart Plugs / In-Wall Switches / Power Meters
 
