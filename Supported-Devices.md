@@ -106,13 +106,15 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Bitron  | 902010/24 smoke sensor              | Fpl                |
 | BOSCH   | Pro-Grade ISW-ZPR1-WP13 motion sensor  | MTblp           | [669](../issues/669)
 | Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
-| Climax  | IR-9ZBS motion sensor               | Mpl                 |
+| Climax  | IR-9ZBS motion sensor               | Mpl                |
 | Climax  | LMHT-1ZBS light sensor              | L, T, H, M         |
 | Climax  | LM-1ZBS light sensor                | L                  |
 | Climax  | DC-15ZBS door/window sensor         | Ol                 |
-| Develco  | SMSZB-120 smoke detector           |           |
-| Develco  | ZHMS101 magnetic sensor            |        
-| Develco  | WISZB-120 window sensor            |        
+| Develco  | SMSZB-120 smoke detector           | AbFlT              | [1534](../issues/1534)
+| Develco  | HESZB-120 heat sensor              | AbFlT              | [2100](../issues/2100)
+| Develco  | WISZB-120 window/door sensor       | blOTp              |
+| Develco  | FLSZB-110 water leakage sensor     | AblTW              | [1960](../issues/1960)
+| Develco  | MOSZB-130 motion sensor            | bdLlMTp            | [2011](../issues/2011)
 | Eurotronic | Spirit Zigbee smart thermostat   | T*                 | [1098](../issues/1098)
 | Heiman  | HS1MS motion sensor                 | Mblp               |
 | Heiman  | HS1DS door/window sensor            | Oblp               |
@@ -135,6 +137,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
 | Trust   | ZCTS-808 door/window sensor         | Obl                |
 | Visonic | MCT-340 E motion/temperature sensor | MT                 | [978](../issues/978)
+| Wattle  | ZHMS101 magnetic sensor             | blOTp              | [1667](../issues/1667)
 | Xiaomi  | Aqara motion sensor                 | Mbt, Lbt           |
 | Xiaomi  | Aqara weather sensor                | Tb, Hb, Pb         |
 | Xiaomi  | Aqara door/window sensor            | Obt                |
@@ -249,6 +252,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Bitron                 | 902010/25             | Cp              |
 | Bitron                 | 902010/26             |                 |
 | Climax                 | PSM-29ZBS             | Cp              |
+| Develco                | EMIZB-132             | Cp, Pva         |
 | Heiman                 | SmartPlug             | Cp, Pva         |
 | innr                   | SP 120                | C, Pva          |
 | IKEA                   | Trådfri Smart Plug    |                 | [779](../issues/779)
