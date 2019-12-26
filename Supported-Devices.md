@@ -48,7 +48,8 @@ Wired switches are reconized as light too.
 |LEDVANCE SMART+ | Adjustable White MR16 Bulb |	Color temperature light |
 |LEDVANCE SMART+ | Adjustable White Surface Light Fixture | Color temperature light |
 |LEDVANCE SMART+ | Adjustable White 15" Flush Mount Fixture | Color temperature light |
-|Legrand Netatmo | Switch without neutral | Dimmable light  | Manual setting needed, IMPORTANT read [883](../issues/883)
+|Legrand Netatmo | Switch without neutral (0 677 71)| Dimmable light  | Need the gateway to unlock all feature, read [883](../issues/883)
+|Legrand Netatmo | Micro module (0 648 88) | On/Off switch  |
 |Müller Licht tint | Dimming Retro 470 lm E27 | Dimmable light |
 |Müller Licht tint | White 806 lm  E27 | Color temperature light |
 |Müller Licht tint | Dimming 806 lm E27 | Dimmable light |
@@ -257,7 +258,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Heiman                 | SmartPlug             | Cp, Pva         |
 | innr                   | SP 120                | C, Pva          |
 | IKEA                   | Trådfri Smart Plug    |                 | [779](../issues/779)
-| Legrand Netatmo        | Connected Outlet      |                 |
+| Legrand Netatmo        | Inwall plug (0 677 25)|                 | Need the gateway to unlock all feature, read [883](../issues/883)
 | Lifecontrol            | MCLH-03               | Cp, Pva         | [1541](../issues/1541)
 | OSRAM                  | Smart+ Plug           |                 |
 | Philips                | Hue Smart Plug LOM001 |                 |
@@ -290,3 +291,4 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |Eurotronic    | Spirit ZigBee    | Thermostat    | [1098](../issues/1098)
 |Keen Home     | Smart Vent    | Ventilation    | [269](../issues/269)
 |Ikea     | FYRTUR and KADRILJ  | Smart Blind  | [1121](../issues/1121)
+|Legrand  | ( 0 677 26)  | Shutter switch | [883](../issues/883)
