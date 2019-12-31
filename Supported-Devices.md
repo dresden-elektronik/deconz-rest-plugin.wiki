@@ -200,7 +200,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | IKEA                      | TRÅDFRI remote control<br>On/Off, Up, Down, Left, Right | <br>12, 123, 123, 123,  123  |
 | IKEA                      | TRÅDFRI dimmer                        | 2, 2, 2, 2  |
 | IKEA                      | TRÅDFRI on/off switch                 | 123, 123    | [853](../issues/853) [779](../issues/779)
-| illuminize                | Zigbee 3.0 Schalt-Aktor Mini          | |
+| Iluminize                | Zigbee 3.0 Schalt-Aktor Mini          | |
 | JUNG                      | Hand-held transmitter                 | 123, 123, 2, 2, 2, 2, 2, 2 |
 | JUNG                      | Transmitter module 4-gang             | 123, 123, 2, 2, 2, 2, 2, 2 |
 | Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123 |
