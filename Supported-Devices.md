@@ -34,6 +34,7 @@ Wired switches are reconized as light too.
 |dresden elektronik | FLS-H lp | Ballast for 12/24V Color temperature LED Stripe |
 |iCasa | ICZB-IW11D | Dimmable switch module|[1124](../issues/1124)
 |IKEA TRÅDFRI | Bulb E27 opal 1000lm | Dimmable light |
+|IKEA TRÅDFRI | Bulb E27 WS clear 806lm | Color temperature light |
 |IKEA TRÅDFRI | Bulb E27 WS opal 980lm | Color temperature light |
 |IKEA TRÅDFRI | Bulb E27 CWS opal 980lm | Color light |
 |IKEA TRÅDFRI | Bulb E14 WS opal 400lm | Color temperature light |
