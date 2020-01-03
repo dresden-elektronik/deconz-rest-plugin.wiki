@@ -201,7 +201,6 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | IKEA                      | TRÅDFRI remote control<br>On/Off, Up, Down, Left, Right | <br>12, 123, 123, 123,  123  |
 | IKEA                      | TRÅDFRI dimmer                        | 2, 2, 2, 2  |
 | IKEA                      | TRÅDFRI on/off switch                 | 123, 123    | [853](../issues/853) [779](../issues/779)
-| Iluminize                | Zigbee 3.0 Schalt-Aktor Mini          | |
 | JUNG                      | Hand-held transmitter                 | 123, 123, 2, 2, 2, 2, 2, 2 |
 | JUNG                      | Transmitter module 4-gang             | 123, 123, 2, 2, 2, 2, 2, 2 |
 | Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123 |
@@ -260,6 +259,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Heiman                 | SmartPlug             | Cp, Pva         |
 | innr                   | SP 120                | C, Pva          |
 | IKEA                   | Trådfri Smart Plug    |                 | [779](../issues/779)
+| Iluminize                | Zigbee 3.0 Schalt-Aktor Mini          | |
 | Legrand Netatmo        | Inwall plug (0 677 25)|                 | Need the gateway to unlock all feature, read [883](../issues/883)
 | Lifecontrol            | MCLH-03               | Cp, Pva         | [1541](../issues/1541)
 | OSRAM                  | Smart+ Plug           |                 |
