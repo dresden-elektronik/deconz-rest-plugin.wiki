@@ -1,6 +1,6 @@
 There were various cases where the Zigbee network configuration got scrambled (invalidated PANID, Channel or Network key), resulting in a non operational network. A related bug was in the firmware and fixed with version 2.05.60.
 
-It is possible to fix the invalid configuration manually but this is a time consuming task. Version 2.05.60 introduces a new page **igbee configuration** which allows you to:
+It is possible to fix the invalid configuration manually but this is a time consuming task. Version 2.05.60 introduces a new page **zigbee configuration** which allows you to:
 
 * Review the current and previous network settings
 * Restore previous network configuration parameters if needed
