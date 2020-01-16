@@ -150,6 +150,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Xiaomi  | Mi door/window sensor               | Obt                |
 | Xiaomi  | Mi temperature/humidity sensor      | Tb, Hb             |
 | Xiaomi  | Mi water leakage sensor             | Wbt                |
+| Zen     | Spirit Zigbee smart thermostat      | T*                 | [1702](../issues/1702)
 
 <sup>1&thinsp;</sup> The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.<br>
 <sup>2&thinsp;</sup> The Keen Home Vent is exposed as a light for controlling the level, and as a ZHATemperature and a ZHAPressure sensor.<br>
