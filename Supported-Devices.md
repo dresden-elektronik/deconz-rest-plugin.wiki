@@ -265,9 +265,10 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Iluminize                | Zigbee 3.0 Schalt-Aktor Mini          | |
 | Legrand Netatmo        | Inwall plug (0 677 25)|                 | Need the gateway to unlock all feature, read [883](../issues/883)
 | Lifecontrol            | MCLH-03               | Cp, Pva         | [1541](../issues/1541)
+| MÜLLER-LICHT           | tint Smart Switch (404021) |            |
 | OSRAM                  | Smart+ Plug           |                 |
 | Philips                | Hue Smart Plug LOM001 |                 |
-| Samotech               | SM308 ZIGBEE ON/OFF SWITCH |                 |
+| Samotech               | SM308 ZigBee On/Off Switch |            |
 | ubisys                 | Control Unit C4, C4-R | Cp, Pva         |
 | ubisys                 | Dimmer D1, D1-R <sup>1</sup> | Cp, Pva  |
 | ubisys                 | Switch S1, S1-R       | Cp, Pva         |
