@@ -109,6 +109,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Bitron  | 902010/22 motion sensor             | Mpl                |
 | Bitron  | 902010/24 smoke sensor              | Fpl                |
 | BOSCH   | Pro-Grade ISW-ZPR1-WP13 motion sensor  | MTblp           | [669](../issues/669)
+| BOSCH   | RFDL-ZB-MS <sup>3</sup>             | bdT                | [2289](../issues/2289)
 | Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
 | Climax  | IR-9ZBS motion sensor               | Mpl                |
 | Climax  | LMHT-1ZBS light sensor              | L, T, H, M         |
@@ -140,6 +141,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | SmartThings | Water Leak Sensor               | TWb                | [946](../issues/946)
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
 | Trust   | ZCTS-808 door/window sensor         | Obl                |
+| Tuyatec (OEM)| RH3052 Temperature sensor <sup>3</sup> | bHT         |
 | Visonic | MCT-340 E motion/temperature sensor | MT                 | [978](../issues/978)
 | Wattle  | ZHMS101 magnetic sensor             | blOTp              | [1667](../issues/1667)
 | Xiaomi  | Aqara motion sensor                 | Mbt, Lbt           |
@@ -150,6 +152,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Xiaomi  | Mi door/window sensor               | Obt                |
 | Xiaomi  | Mi temperature/humidity sensor      | Tb, Hb             |
 | Xiaomi  | Mi water leakage sensor             | Wbt                |
+| Xiaomi  | Mi (Honeywell) smoke sensor         | bFlt               | [152](../issues/152)
 | Zen     | Spirit Zigbee smart thermostat      | T*                 | [1702](../issues/1702)
 
 <sup>1&thinsp;</sup> The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.<br>
@@ -255,6 +258,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 
 | Vendor                 | Name                  | Measured Values | Issues
 |------------------------| ----------------------| ----------------|---------------------
+| Aurora                 | AOne Double Socket UK | Pva             | [2202](../issues/2202)
 | Bitron                 | 902010/25             | Cp              |
 | Bitron                 | 902010/26             |                 |
 | Climax                 | PSM-29ZBS             | Cp              |
@@ -269,11 +273,14 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | OSRAM                  | Smart+ Plug           |                 |
 | Philips                | Hue Smart Plug LOM001 |                 |
 | Samotech               | SM308 ZigBee On/Off Switch |            |
+| Samsung                | SmartThings IM6001-OTP | Pva            |
+| Samsung                | SmartThings 7A-PL-Z-J3 | C, P           | [2121](../issues/2121)
 | ubisys                 | Control Unit C4, C4-R | Cp, Pva         |
 | ubisys                 | Dimmer D1, D1-R <sup>1</sup> | Cp, Pva  |
 | ubisys                 | Switch S1, S1-R       | Cp, Pva         |
 | ubisys                 | Switch S2, S2-R       | Cp, Pva         |
 | Xiaomi                 | Smart Plug            | C, P            |
+| Xiaomi <sup>3</sup>    | lumi.plug.maeu01      | C, P            | [2267](../issues/2267)
 | Xiaomi <sup>2</sup>    | Wall Switch           | C, P            |
 
 <sup>1&thinsp;</sup> I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.<br>
