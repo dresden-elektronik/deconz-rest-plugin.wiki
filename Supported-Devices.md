@@ -265,6 +265,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Develco <sup>3</sup>   | EMIZB-132             | Cp, Pva         |
 | Heiman                 | SmartPlug             | Cp, Pva         |
 | innr                   | SP 120                | C, Pva          |
+| innr                   | SP 220                |                 |
 | IKEA                   | Trådfri Smart Plug    |                 | [779](../issues/779)
 | Iluminize                | Zigbee 3.0 Schalt-Aktor Mini          | |
 | Legrand Netatmo        | Inwall plug (0 677 25)|                 | Need the gateway to unlock all feature, read [883](../issues/883)
