@@ -262,7 +262,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Bitron                 | 902010/25             | Cp              |
 | Bitron                 | 902010/26             |                 |
 | Climax                 | PSM-29ZBS             | Cp              |
-| Develco <sup>3</sup>   | EMIZB-132             | Cp, Pva         |
+| Develco                | EMIZB-132 <sup>3</sup> | Cp, Pva         |
 | Heiman                 | SmartPlug             | Cp, Pva         |
 | innr                   | SP 120                | C, Pva          |
 | innr                   | SP 220                |                 |
@@ -281,8 +281,8 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | ubisys                 | Switch S1, S1-R       | Cp, Pva         |
 | ubisys                 | Switch S2, S2-R       | Cp, Pva         |
 | Xiaomi                 | Smart Plug            | C, P            |
-| Xiaomi <sup>3</sup>    | lumi.plug.maeu01      | C, P            | [2267](../issues/2267)
-| Xiaomi <sup>2</sup>    | Wall Switch           | C, P            |
+| Xiaomi                 | lumi.plug.maeu01 <sup>3</sup> | C, P            | [2267](../issues/2267)
+| Xiaomi                 | Wall Switch <sup>2</sup> | C, P            |
 
 <sup>1&thinsp;</sup> I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.<br>
 <sup>2&thinsp;</sup> Work in progress, currently works for model `lumi.ctrl_ln2`.<br>
