@@ -111,6 +111,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | BOSCH   | Pro-Grade ISW-ZPR1-WP13 motion sensor  | MTblp           | [669](../issues/669)
 | BOSCH   | RFDL-ZB-MS <sup>3</sup>             | bdT                | [2289](../issues/2289)
 | Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
+| Centralite  | 3157100-WE thermostat           | T*                 | [1601](../issues/1601)
 | Climax  | IR-9ZBS motion sensor               | Mpl                |
 | Climax  | LMHT-1ZBS light sensor              | L, T, H, M         |
 | Climax  | LM-1ZBS light sensor                | L                  |
@@ -120,6 +121,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Develco  | WISZB-120 window/door sensor <sup>3</sup> | blOTp              |
 | Develco  | FLSZB-110 water leakage sensor <sup>3</sup> | AblTW              | [1960](../issues/1960)
 | Develco  | MOSZB-130 motion sensor <sup>3</sup> | bdLlMTp            | [2011](../issues/2011)
+| Elko    | thermostat ESH Plus Super TR RF PH  | T*                 | [1291](../issues/1291)
 | Eurotronic | Spirit Zigbee smart thermostat   | T*                 | [1098](../issues/1098)
 | Heiman  | HS1MS motion sensor                 | Mblp               |
 | Heiman  | HS1DS door/window sensor            | Oblp               |
@@ -137,6 +139,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Orvibo  | SF20 Smoke sensor                       |           |
 | OSRAM   | Smart+ motion sensor                | MTblp              | [881](../issues/881)
 | Philips | Hue motion sensor                   | Mb, Lb, Tb         |
+| Sinope  | thermostat TH1300ZB                 | T*                   | [1289](../issues/1289)
 | SmartThings | GP-U999SJVLBEA motion/temperature sensor | MT            |
 | SmartThings | Water Leak Sensor               | TWb                | [946](../issues/946)
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
@@ -153,7 +156,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Xiaomi  | Mi temperature/humidity sensor      | Tb, Hb             |
 | Xiaomi  | Mi water leakage sensor             | Wbt                |
 | Xiaomi  | Mi (Honeywell) smoke sensor         | bFlt               | [152](../issues/152)
-| Zen     | Spirit Zigbee smart thermostat      | T*                 | [1702](../issues/1702)
+| Zen     | Zigbee thermostat                   | T*                 | [1702](../issues/1702)
 
 <sup>1&thinsp;</sup> The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.<br>
 <sup>2&thinsp;</sup> The Keen Home Vent is exposed as a light for controlling the level, and as a ZHATemperature and a ZHAPressure sensor.<br>
@@ -303,7 +306,11 @@ The following smart plugs and switches are *proposed* for integration, for detai
 
 | Vendor  | Product            | Description  | Remark/Issues  
 | - | ---------------------- | --------- | -----------------
+|Centralite | 3157100-WE       | Thermostat   | [1601](../issues/1601)
+|Elko    | ESH Plus Super TR RF PH  | Thermostat | [1291](../issues/1291)
 |Eurotronic    | Spirit ZigBee    | Thermostat    | [1098](../issues/1098)
 |Keen Home     | Smart Vent    | Ventilation    | [269](../issues/269)
 |Ikea     | FYRTUR and KADRILJ  | Smart Blind  | [1121](../issues/1121)
 |Legrand  | ( 0 677 26)  | Shutter switch | [883](../issues/883)
+|Sinope   | TH1300ZB           | Thermostat   | [1289](../issues/1289)
+|Zen      | Zigbee thermostat  | Thermostat   | [1702](../issues/1702)
