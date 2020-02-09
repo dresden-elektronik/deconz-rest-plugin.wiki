@@ -111,6 +111,8 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | BOSCH   | Pro-Grade ISW-ZPR1-WP13 motion sensor  | MTblp           | [669](../issues/669)
 | BOSCH   | RFDL-ZB-MS <sup>3</sup>             | bdT                | [2289](../issues/2289)
 | Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
+| Centralite  | Motion sensor (3325-S)          | blMT               |
+| Centralite  | Door/window sensor (3321-S)     | blOT               |
 | Centralite  | 3157100-WE thermostat           | T*                 | [1601](../issues/1601)
 | Climax  | IR-9ZBS motion sensor               | Mpl                |
 | Climax  | LMHT-1ZBS light sensor              | L, T, H, M         |
@@ -141,9 +143,11 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Philips | Hue motion sensor                   | Mb, Lb, Tb         |
 | Sinope  | thermostat TH1300ZB                 | T*                   | [1289](../issues/1289)
 | SmartThings | GP-U999SJVLBEA motion/temperature sensor | MT            |
+| SmartThings | motion sensor (motionv4) <sup>3</sup>| blMT            |
 | SmartThings | Water Leak Sensor               | TWb                | [946](../issues/946)
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
 | Trust   | ZCTS-808 door/window sensor         | Obl                |
+| Tuyatec (OEM)| RH3040 motion sensor           | blM                |
 | Tuyatec (OEM)| RH3052 Temperature sensor <sup>3</sup> | bHT         |
 | Visonic | MCT-340 E motion/temperature sensor | MT                 | [978](../issues/978)
 | Wattle  | ZHMS101 magnetic sensor             | blOTp              | [1667](../issues/1667)
@@ -153,6 +157,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Xiaomi  | Aqara vibration sensor              | Vbt                | [748](../issues/748)
 | Xiaomi  | Mi motion sensor                    | Mbt                |
 | Xiaomi  | Mi door/window sensor               | Obt                |
+| Xiaomi  | Mi light sensor ZB3.0 <sup>3</sup>  | L                  |
 | Xiaomi  | Mi temperature/humidity sensor      | Tb, Hb             |
 | Xiaomi  | Mi water leakage sensor             | Wbt                |
 | Xiaomi  | Mi (Honeywell) smoke sensor         | bFlt               | [152](../issues/152)
