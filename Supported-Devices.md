@@ -157,7 +157,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Xiaomi  | Aqara vibration sensor              | Vbt                | [748](../issues/748)
 | Xiaomi  | Mi motion sensor                    | Mbt                |
 | Xiaomi  | Mi door/window sensor               | Obt                |
-| Xiaomi  | Mi light sensor ZB3.0 <sup>3</sup>  | L                  |
+| Xiaomi  | Mi light sensor ZB3.0 (lumi.sen_ill.mgl01)<sup>3</sup>  | L                  |
 | Xiaomi  | Mi temperature/humidity sensor      | Tb, Hb             |
 | Xiaomi  | Mi water leakage sensor             | Wbt                |
 | Xiaomi  | Mi (Honeywell) smoke sensor         | bFlt               | [152](../issues/152)
@@ -281,6 +281,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | MÜLLER-LICHT           | tint Smart Switch (404021) |            |
 | OSRAM                  | Smart+ Plug           |                 |
 | Philips                | Hue Smart Plug LOM001 |                 |
+| Salus                  | Smart Plug (SP600)    | C, Pva          | [812](../issues/812)
 | Samotech               | SM308 ZigBee On/Off Switch |            |
 | Samsung                | SmartThings IM6001-OTP | Pva            |
 | Samsung                | SmartThings 7A-PL-Z-J3 | C, P           | [2121](../issues/2121)
@@ -304,7 +305,6 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |-----------------|----------------------------------------------|-----------------------
 | Orvibo          | In-wall switch (R11W2Z)                      | [794](../issues/794)
 | Centralite      | 3-Series Smart Outlet (3200, also Samsung)   | [432](../issues/432) [819](../issues/819)
-| Salus           | Smart Plug (SP600)                           | [812](../issues/812)
 | Smartenit       | Metering Dual-Load 30A Controller (ZBMLC30)  | [792](../issues/792)
 
 ## Others supported devices
