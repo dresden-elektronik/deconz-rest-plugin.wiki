@@ -317,6 +317,7 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |Eurotronic    | Spirit ZigBee    | Thermostat    | [1098](../issues/1098)
 |Keen Home     | Smart Vent    | Ventilation    | [269](../issues/269)
 |Ikea     | FYRTUR and KADRILJ  | Smart Blind  | [1121](../issues/1121)
+|Ikea     | TRÅDFRI Signal Repeater  | Repeater| [1095](../issues/1095)
 |Legrand  | ( 0 677 26)  | Shutter switch | [883](../issues/883)
 |Sinope   | TH1300ZB           | Thermostat   | [1289](../issues/1289)
 |Zen      | Zigbee thermostat  | Thermostat   | [1702](../issues/1702)
