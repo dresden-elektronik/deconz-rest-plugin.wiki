@@ -282,7 +282,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | MÜLLER-LICHT           | tint Smart Switch (404021) |            |
 | OSRAM                  | Smart+ Plug           |                 |
 | Philips                | Hue Smart Plug LOM001 |                 |
-| Salus                  | Smart Plug (SP600)    | C, Pva          | [812](../issues/812)
+| Salus                  | Smart Plug (SP600)    | Cp              | [812](../issues/812)
 | Samotech               | SM308 ZigBee On/Off Switch |            |
 | Samsung                | SmartThings IM6001-OTP | Pva            |
 | Samsung                | SmartThings 7A-PL-Z-J3 | C, P           | [2121](../issues/2121)
