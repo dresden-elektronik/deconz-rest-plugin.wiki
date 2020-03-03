@@ -37,7 +37,7 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26330500.bin.GCF`
 
     ConBee II  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26490700.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x264a0700.bin.GCF`
 
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
@@ -48,7 +48,7 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26330500.bin.GCF`
 
     ConBee II  
-    `sudo GCFFlasher_internal -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26490700.bin.GCF`
+    `sudo GCFFlasher_internal -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x264a0700.bin.GCF`
 
 5. [Optional] Update the deCONZ package as well.
 
@@ -72,7 +72,7 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26330500.bin.GCF`
 
     ConBee II  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26490700.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x264a0700.bin.GCF`
 
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
@@ -80,7 +80,7 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26330500.bin.GCF`
     
     ConBee II  
-    `sudo GCFFlasher_internal -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26490700.bin.GCF`
+    `sudo GCFFlasher_internal -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x264a0700.bin.GCF`
 
 6. Start deCONZ again.<br>
 
@@ -121,4 +121,4 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `GCFFlasher -d COM9 -f ../firmware/deCONZ_Rpi_0x26330500.bin.GCF`
 
     ConBee II  
-    `GCFFlasher -d COM7 -f ../firmware/deCONZ_ConBeeII_0x26490700.bin.GCF`
+    `GCFFlasher -d COM7 -f ../firmware/deCONZ_ConBeeII_0x264a0700.bin.GCF`
