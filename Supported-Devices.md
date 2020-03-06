@@ -232,7 +232,9 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | SmartThings               | Button                                | 124 | [993](../issues/993)
 | Trust                     | ZYCT-202<br>On, Up, Down, Off         | 2, 13, 13, 2 |
 | Xiaomi                    | Aqara smart cube                      | custom <sup>1</sup>  | [138](../issues/138)
-| Xiaomi                    | Mi round smart wireless switch<br>[WXKG01LM](../wiki/Xiaomi-WXKG01LM) | 0123456 10 |
+| Xioami                    | Aqara Opple 2-gang                    | 012345, 012345 | [2061](../issues/2061
+| Xioami                    | Aqara Opple 4-gang                    | 012345, 012345, 012345, 012345 | [2061](../issues/2061
+| Xioami                    | Aqara Opple 6-gang                    | 012345, 012345, 012345, 012345, 012345, 012345 | [2061](../issues/2061
 | Xiaomi                    | Aqara smart wireless switch<br>[WXKG11LM 2016](../wiki/Xiaomi-WXKG11LM-2016) | 2456 |
 | Xiaomi                    | Aqara smart wireless switch<br>[WXKG11LM 2018](../wiki/Xiaomi-WXKG11LM-2018) | 1234 | [917](../issues/917)
 | Xiaomi                    | Aqara smart wireless switch<br>[WXKG12LM](../wiki/Xiaomi-WXKG12LM) | 12347 |
@@ -243,6 +245,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Aqara wall switch (single rocker)<br>[QBKG11LM](../wiki/Xiaomi-Aqara-QBKG11LM) | 24|
 | Xiaomi                    | Aqara wall switch (double rocker)<br>[QBKG12LM](../wiki/Xiaomi-Aqara-QBKG12LM)<br>Left, Right, Both | <br><br>24, 24, 24|
 | Xiaomi                    | Mi smart home cube                    | custom <sup>1</sup> | [138](../issues/138)
+| Xiaomi                    | Mi round smart wireless switch<br>[WXKG01LM](../wiki/Xiaomi-WXKG01LM) | 0123456 10 |
 
 <sup>1&thinsp;</sup>  These switches use custom values for `state.buttonevent` please refer to the related GitHub issue pages for more information.
 
