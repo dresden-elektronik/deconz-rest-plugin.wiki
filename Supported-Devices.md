@@ -207,8 +207,8 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Busch-Jaeger              | Transmitter 4-channel                 | |
 | dresden elektronik        | Scene Switch                          | 123, 123, 123, 123 |
 | dresden elektronik        | Lighting Switch                       | 123, 123, 2, 2, 2, 2 |
-| GIRA                      | Hand-held transmitter<br>Off, On, 1, 2, 3, 4, 5, 6 | <br>123, 123, 2, 2, 2, 2, 2 |
-| GIRA                      | Wall transmitter 3-gang<br>Off, On, 1, 2, 3, 4     | <br>123, 123, 2, 2, 2, 2 |
+| GIRA                      | Hand-held transmitter (SKU: 243510)<br>Off, On, 1, 2, 3, 4, 5, 6 | <br>123, 123, 2, 2, 2, 2, 2 |
+| GIRA                      | Wall transmitter 3-gang (SKU:2430100)<br>Off, On, 1, 2, 3, 4     | <br>123, 123, 2, 2, 2, 2 |
 | iCasa                     | Pulse 2<br>Off, On                    | <br>123, 123
 | iCasa                     | Pulse 4S<br>Off, On, S1, S2           | <br>123, 123, 2, 2
 | iCasa                     | Pulse 8S<br>Off, On, S1, S2, S3, S4, S5, S6 | <br>123, 123, 2, 2, 2, 2, 2, 2
