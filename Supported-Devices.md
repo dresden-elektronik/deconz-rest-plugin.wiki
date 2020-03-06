@@ -212,6 +212,8 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | iCasa                     | Pulse 2<br>Off, On                    | <br>123, 123
 | iCasa                     | Pulse 4S<br>Off, On, S1, S2           | <br>123, 123, 2, 2
 | iCasa                     | Pulse 8S<br>Off, On, S1, S2, S3, S4, S5, S6 | <br>123, 123, 2, 2, 2, 2, 2, 2
+| iCasa                     | Remote<br>Off 1, On 1, Off 2, On 2,<br>Off 3, On 3, Off 4, On 4,<br>S1, S2 | <br>123, 123, 123, 123, <br>123, 123, 123, 123, <br>2, 2 | As of v2.05.75.<br>[2541](../issues/2541)
+| innr                      | RC 110<br>On/Off, -, +, S1, S2, S3, S4, S5, S6, <br>On/Off 1, - 1, + 1, <br>..., <br>On/Off 6, - 6, + 6 | <br>2, 123, 123, 2, 2, 2, 2, 2, 2, <br>2, 123, 123, <br>..., <br>2, 123, 123 | As of v2.05.75.<br>[635](../issues/635), [2541](../issues/2541)
 | IKEA                      | TRÅDFRI remote control<br>On/Off, Up, Down, Left, Right | <br>12, 123, 123, 123,  123  |
 | IKEA                      | TRÅDFRI dimmer                        | 2, 2, 2, 2  |
 | IKEA                      | TRÅDFRI on/off switch                 | 123, 123    | [853](../issues/853) [779](../issues/779)
@@ -247,7 +249,6 @@ The following switches are *proposed* for integration, for details please refer 
 
 | Vendor          | Name                                  | Issues
 |-----------------|---------------------------------------|-----------------------
-| Innr            | Remote Control (RC 110)               | [635](../issues/635)
 | OSRAM           | 4x Button Remote Control              | [374](../issues/374)
 
 ## Smart Plugs / In-Wall Switches / Power Meters
