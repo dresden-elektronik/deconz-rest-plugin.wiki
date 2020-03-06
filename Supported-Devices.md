@@ -322,10 +322,12 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |Centralite | 3157100-WE       | Thermostat   | [1601](../issues/1601)
 |Elko    | ESH Plus Super TR RF PH  | Thermostat | [1291](../issues/1291)
 |Eurotronic    | Spirit ZigBee    | Thermostat    | [1098](../issues/1098)
-|Keen Home     | Smart Vent    | Ventilation    | [269](../issues/269)
+| Hampton Bay | Fan Module | Fan | Work in progress.<br>[932](../issues/932)
 |IKEA     | FYRTUR and KADRILJ smart blinds | Window Covering | [1121](../issues/1121)
 |IKEA     | TRÅDFRI Signal Repeater  | Repeater| [1095](../issues/1095)
+|Keen Home     | Smart Vent    | Ventilation    | [269](../issues/269)
 |Legrand  | ( 0 677 26)  | Shutter switch | [883](../issues/883)
 |Sinope   | TH1300ZB           | Thermostat   | [1289](../issues/1289)
 |Xiaomi   | Aqara smart curtain motor | Window Covering |
+|Xiaomi   | Aqara smart curtain motor B1 | Window Covering | Work in progress.<br>[1654](../issues/1654)
 |Zen      | Zigbee thermostat  | Thermostat   | [1702](../issues/1702)
