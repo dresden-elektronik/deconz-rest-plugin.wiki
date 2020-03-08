@@ -135,7 +135,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Heiman  | HS1SA smoke sensor                  | Fblp               |
 | Heiman  | Siren <sup>1</sup>                  | Ablp               |
 | IKEA    | TRÅDFRI motion sensor               | Md                 |
-| iHorn   | Temperature and Humidity Sensor     | bHT                | [2406](../issues/2406)
+| iHorn   | Temperature and Humidity Sensor<sup>3&thinsp;</sup>     | bHT                | [2406](../issues/2406)
 | iris    | Contact Sensor v3 1116-S            | blOTp              | [2548](../issues/2548)
 | iris    | Motion Sensor v3 1117-S             | bHlMT              | [2460](../issues/2460)
 | Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
