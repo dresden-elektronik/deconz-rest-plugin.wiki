@@ -111,6 +111,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | BOSCH   | Pro-Grade ISW-ZPR1-WP13 motion sensor  | MTblp           | [669](../issues/669)
 | BOSCH   | RFDL-ZB-MS <sup>3</sup>             | bdT                | [2289](../issues/2289)
 | Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
+| Centralite  | Motion sensor (3305-S)          | blMTp              | [2529](../issues/2529)
 | Centralite  | Motion sensor (3325-S)          | blMT               |
 | Centralite  | Door/window sensor (3321-S)     | blOT               |
 | Centralite  | 3157100-WE thermostat           | T*                 | [1601](../issues/1601)
@@ -134,6 +135,9 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Heiman  | HS1SA smoke sensor                  | Fblp               |
 | Heiman  | Siren <sup>1</sup>                  | Ablp               |
 | IKEA    | TRÅDFRI motion sensor               | Md                 |
+| iHorn   | Temperature and Humidity Sensor     | bHT                | [2406](../issues/2406)
+| iris    | Contact Sensor v3 1116-S            | blOTp              | [2548](../issues/2548)
+| iris    | Motion Sensor v3 1117-S             | bHlMT              | [2460](../issues/2460)
 | Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
 | NYCE    | NCZ-3043-HA Ceiling motion Sensor   | MTHbl              | [548](../issues/548)
 | NYCE    | NCZ-3011-HA Contact sensor          | Obl                |
@@ -147,6 +151,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | SmartThings | Water Leak Sensor               | TWb                | [946](../issues/946)
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
 | Trust   | ZCTS-808 door/window sensor         | Obl                |
+| Tuya / Blitzwolf| Temperature and Humidity Sensor TS0201 | bHT     | [2442](../issues/2442)
 | Tuyatec (OEM)| RH3040 motion sensor           | blM                |
 | Tuyatec (OEM)| RH3052 Temperature sensor <sup>3</sup> | bHT         |
 | Visonic | MCT-340 E motion/temperature sensor | MT                 | [978](../issues/978)
@@ -278,13 +283,16 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Bitron                 | 902010/25             | Cp              |
 | Bitron                 | 902010/26             |                 |
 | Climax                 | PSM-29ZBS             | Cp              |
-| Develco                | EMIZB-132 <sup>3</sup> | Cp, Pva         |
+| Develco                | EMIZB-132 <sup>3</sup> | Cp, Pva        | [2127](../issues/2127)
+| Develco                | SMRZB-332             | Cp, Pva         | [2464](../issues/2464)
+| GS (Heiman)            | SKHMP30-I1 Smart Plug | Cp, Pva         | [2453](../issues/2453)
 | Heiman                 | SmartPlug             | Cp, Pva         |
 | innr                   | SP 120                | C, Pva          |
 | innr                   | SP 220                |                 |
 | IKEA                   | Trådfri Smart Plug    |                 | [779](../issues/779)
 | Iluminize                | Zigbee 3.0 Schalt-Aktor Mini          | |
 | Legrand Netatmo        | Inwall plug (0 677 25)|                 | Need the gateway to unlock all feature, read [883](../issues/883)
+| Legrand / BTicino      | DIN power consumption module| P         | Need the gateway to unlock all feature, read [883](../issues/883)
 | Lifecontrol            | MCLH-03               | Cp, Pva         | [1541](../issues/1541)
 | MÜLLER-LICHT           | tint Smart Switch (404021) |            |
 | OSRAM                  | Smart+ Plug           |                 |
@@ -293,6 +301,8 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Samotech               | SM308 ZigBee On/Off Switch |            |
 | Samsung                | SmartThings IM6001-OTP | Pva            |
 | Samsung                | SmartThings 7A-PL-Z-J3 | C, P           | [2121](../issues/2121)
+| Samsung / Centralite   | Smart Outlet	(3200-Sgb)| Pva            | [819](../issues/819)
+| Sercomm / Telstra      | SZ-ESW01-AU Smart Plug | Cp, Pva        | [2496](../issues/2496)
 | ubisys                 | Control Unit C4, C4-R | Cp, Pva         |
 | ubisys                 | Dimmer D1, D1-R <sup>1</sup> | Cp, Pva  |
 | ubisys                 | Switch S1, S1-R       | Cp, Pva         |
@@ -312,7 +322,6 @@ The following smart plugs and switches are *proposed* for integration, for detai
 | Vendor          | Name                                         | Issues
 |-----------------|----------------------------------------------|-----------------------
 | Orvibo          | In-wall switch (R11W2Z)                      | [794](../issues/794)
-| Centralite      | 3-Series Smart Outlet (3200, also Samsung)   | [432](../issues/432) [819](../issues/819)
 | Smartenit       | Metering Dual-Load 30A Controller (ZBMLC30)  | [792](../issues/792)
 
 ## Other supported devices
@@ -320,6 +329,7 @@ The following smart plugs and switches are *proposed* for integration, for detai
 | Vendor  | Product            | Description  | Remark/Issues  
 | - | ---------------------- | --------- | -----------------
 |Centralite | 3157100-WE       | Thermostat   | [1601](../issues/1601)
+|eCozy      | Smart Heating Thermostat 1TST | Thermostat   | [2393](../issues/2393)
 |Elko    | ESH Plus Super TR RF PH  | Thermostat | [1291](../issues/1291)
 |Eurotronic    | Spirit ZigBee    | Thermostat    | [1098](../issues/1098)
 |IKEA     | FYRTUR and KADRILJ smart blinds | Window Covering | [1121](../issues/1121)
@@ -327,6 +337,7 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |Keen Home     | Smart Vent    | Ventilation    | [269](../issues/269)
 |Legrand  | ( 0 677 26)  | Shutter switch | [883](../issues/883)
 |Sinope   | TH1300ZB           | Thermostat   | [1289](../issues/1289)
+|Stelpro  | ST218 Thermostat   | Thermostat   | [2307](../issues/2307)
 |Xiaomi   | Aqara smart curtain motor | Window Covering |
 |Zen      | Zigbee thermostat  | Thermostat   | [1702](../issues/1702)
 
