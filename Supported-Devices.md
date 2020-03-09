@@ -253,7 +253,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Mi round smart wireless switch<br>[WXKG01LM](../wiki/Xiaomi-WXKG01LM) | 0123456 10 |
 
 <sup>1&thinsp;</sup>  These switches use custom values for `state.buttonevent` please refer to the related GitHub issue pages for more information.
-<sup>2&thinsp;</sup>  Note that ZGP devices (like the Hue tap and FoH switches that harvest kinetic energy) currently don't work over the mesh network; they need to be in direct range of the coordinator.  Also note that ZGP devices aren't shown in the deCONZ GUI.
+<br><sup>2&thinsp;</sup>  Note that ZGP devices (like the Hue tap and FoH switches that harvest kinetic energy) currently don't work over the mesh network; they need to be in direct range of the coordinator.  Also note that ZGP devices aren't shown in the deCONZ GUI.
 
 ### Unsupported Switches
 
