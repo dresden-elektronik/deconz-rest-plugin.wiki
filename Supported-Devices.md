@@ -229,14 +229,14 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Lutron                    | Aurora<br>Button, RightTurn, LeftTurn  | <br> 1, 1, 1 | [2305](../issues/2305)
 | Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123 |
 | Philips                   | Hue Smart Button                      | 0123 |
-| Philips                   | Hue Tap                               | custom <sup>1</sup> |
+| Philips                   | Hue Tap<sup>2</sup>                   | custom<sup>1</sup> |
 | ubisys                    | Control Unit C1, C1-R                 | 123, 123, 123, 123 |
 | ubisys                    | Dimmer D1, D1-R                       | 123, 123 |
 | ubisys                    | Switch S1                             | 123
 | ubisys                    | Switch S1-R, S2, S2-R                 | 123, 123
 | SmartThings               | Button                                | 124 | [993](../issues/993)
 | Trust                     | ZYCT-202<br>On, Up, Down, Off         | 2, 13, 13, 2 |
-| Xiaomi                    | Aqara smart cube                      | custom <sup>1</sup>  | [138](../issues/138)
+| Xiaomi                    | Aqara smart cube                      | custom<sup>1</sup>  | [138](../issues/138)
 | Xioami                    | Aqara Opple 2-gang                    | 012345, 012345 | As of v2.05.75.<br>[2061](../issues/2061)
 | Xioami                    | Aqara Opple 4-gang                    | 012345, 012345, 012345, 012345 | As of v2.05.75.<br>[2061](../issues/2061)
 | Xioami                    | Aqara Opple 6-gang                    | 012345, 012345, 012345, 012345, 012345, 012345 | As of v2.05.75.<br>[2061](../issues/2061)
@@ -249,10 +249,11 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Aqara wall switch (double rocker)<br>[WXKG02LM 2018](../wiki/Xiaomi-WXKG02LM-2018)<br>Left, Right, Both | <br><br>124, 124, 124| [811](../issues/811)
 | Xiaomi                    | Aqara wall switch (single rocker)<br>[QBKG11LM](../wiki/Xiaomi-Aqara-QBKG11LM) | 24|
 | Xiaomi                    | Aqara wall switch (double rocker)<br>[QBKG12LM](../wiki/Xiaomi-Aqara-QBKG12LM)<br>Left, Right, Both | <br><br>24, 24, 24|
-| Xiaomi                    | Mi smart home cube                    | custom <sup>1</sup> | [138](../issues/138)
+| Xiaomi                    | Mi smart home cube                    | custom<sup>1</sup> | [138](../issues/138)
 | Xiaomi                    | Mi round smart wireless switch<br>[WXKG01LM](../wiki/Xiaomi-WXKG01LM) | 0123456 10 |
 
 <sup>1&thinsp;</sup>  These switches use custom values for `state.buttonevent` please refer to the related GitHub issue pages for more information.
+<sup>2&thinsp;</sup>  Note that ZGP devices (like the Hue tap and FoH switches that harvest kinetic energy) currently don't work over the mesh network; they need to be in direct range of the coordinator.  Also note that ZGP devices aren't shown in the deCONZ GUI.
 
 ### Unsupported Switches
 
