@@ -153,7 +153,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Trust   | ZCTS-808 door/window sensor         | Obl                |
 | Tuya / Blitzwolf| Temperature and Humidity Sensor TS0201 | bHT     | [2442](../issues/2442)
 | Tuyatec (OEM)| RH3040 motion sensor           | blM                |
-| Tuyatec (OEM)| RH3052 Temperature sensor <sup>3</sup> | bHT         |
+| Tuyatec (OEM)| RH3052 Temperature sensor      | bHT                |
 | Visonic | MCT-340 E motion/temperature sensor | MT                 | [978](../issues/978)
 | Wattle  | ZHMS101 magnetic sensor             | blOTp              | [1667](../issues/1667)
 | Xiaomi  | Aqara motion sensor                 | Mbt, Lbt           |
@@ -162,7 +162,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Xiaomi  | Aqara vibration sensor              | Vbt                | [748](../issues/748)
 | Xiaomi  | Mi motion sensor                    | Mbt                |
 | Xiaomi  | Mi door/window sensor               | Obt                |
-| Xiaomi  | Mi light sensor ZB3.0 (lumi.sen_ill.mgl01)<sup>3</sup>  | L                  |
+| Xiaomi  | Mi light sensor ZB3.0 (lumi.sen_ill.mgl01) | Lb          | [2380](../issues/2380)
 | Xiaomi  | Mi temperature/humidity sensor      | Tb, Hb             |
 | Xiaomi  | Mi water leakage sensor             | Wbt                |
 | Xiaomi  | Mi (Honeywell) smoke sensor         | bFlt               | [152](../issues/152)
