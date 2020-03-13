@@ -18,6 +18,7 @@ Manufacturer code: **0x100B**
 ## Osram Lightify
 
 Manufacturer code: **0x110C**
+Download-URL: https://update.ledvance.com/firmware-overview
 
 | Product Code(s) | Image type | Product(s)  | Observed FW Version(s) | OTAU via DeCONZ |
 |-----------------|------------|-------------|------------------------|-----------------|
