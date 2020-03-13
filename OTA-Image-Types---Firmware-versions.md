@@ -8,9 +8,9 @@ Manufacturer code: **0x100B**
 | LTW001 LCT007                | 0x0104     | Gamut-B  Extended color light E27 White Ambience                        |                                            |                |
 | LWB004                       | 0x0105     | Dimmable light                                                          |                                            |                |
 | LLC020                       | 0x0108     | Hue Go (1st rev)                                                        |                                            |                |
-|                              | 0x0109     | Dimmer switch                                                           | 5.45.1.17846                               |                |
-| LCT012 LCT015 LTW012 LWB010  | 0x010c     | E14 Candle White & Color E27 White & Color E14 White Ambience E27 White | 1.29.0_r21169 1.50.2_r30933                | ✅              |
-|                              | 0x010d     | Hue Motion Sensor                                                       |                                            |                |
+| RWL021                       | 0x0109     | Dimmer switch                                                           | 5.45.1.17846                               |                |
+| LCT010 LCT012 LCT015 LTW012 LWB010  | 0x010c     | E14 Candle White & Color E27 White & Color E14 White Ambience E27 White | 1.29.0_r21169 1.50.2_r30933                | ✅              |
+| SML001                       | 0x010d     | Hue Motion Sensor | 6.1.0.18912    |                |
 | LTC013 LCF003 LCT020  LCT024 | 0x010e     | Aurelle Panels Signes Playbar                                           | 1.16.1_r19181 1.30.4_r23032 1.46.13_r26312 | ❓              |
 | LCG002                       | 0x0114     | Bluetooth GU10                                                          | 1.55.7_r28193                              | ❓              |
 |                              | 0x0116     | Hue Button                                                              | 2.30.0_r30777                              |                |
