@@ -29,6 +29,9 @@ Download-URL: https://update.ledvance.com/firmware-overview
 
 Manufacturer code: **0x117C**
 
+Download-URL: http://fw.ota.homesmart.ikea.net/feed/version_info.json
+Download-URL (Test/Beat-Version): http://fw.test.ota.homesmart.ikea.net/feed/version_info.json
+
 | Product Code(s)             | Image type | Product(s)          | Observed FW Version(s) | OTAU via DeCONZ |
 |-----------------------------|------------|---------------------|------------------------|-----------------|
 | tradfri_light_ansluta_basic | 0x4101     | TRADFRI Driver 30W  | 1.2.245                | ✅               |
