@@ -31,7 +31,7 @@ Manufacturer code: **0x117C**
 
 Download-URL: http://fw.ota.homesmart.ikea.net/feed/version_info.json
 
-Download-URL (Test/Beat-Version): http://fw.test.ota.homesmart.ikea.net/feed/version_info.json
+Download-URL (Test/Beta-Version): http://fw.test.ota.homesmart.ikea.net/feed/version_info.json
 
 | Product Code(s)             | Image type | Product(s)          | Observed FW Version(s) | OTAU via DeCONZ |
 |-----------------------------|------------|---------------------|------------------------|-----------------|
