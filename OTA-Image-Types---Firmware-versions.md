@@ -5,7 +5,7 @@ Manufacturer code: **0x100B**
 | Product Code(s)              | Image type | Product(s)                                                              | Observed FW Version(s)                     | OTAU via DeCONZ |
 |------------------------------|------------|-------------------------------------------------------------------------|--------------------------------------------|----------------|
 |                              | 0x0103     | Gamut-A Color light                                                     |                                            |                |
-| LTW001 LCT007                | 0x0104     | Gamut-B  Extended color light E27 White Ambience                        |                                            |                |
+| LTW001 LCT007                | 0x0104     | Gamut-B  Extended color light E27 White Ambience                        |                                            | 5.105.0.21536               |
 | LWB004                       | 0x0105     | Dimmable light                                                          |                                            |                |
 | LLC020                       | 0x0108     | Hue Go (1st rev)                                                        |                                            |                |
 | RWL021                       | 0x0109     | Dimmer switch                                                           | 5.45.1.17846                               |                |
