@@ -13,7 +13,7 @@ Manufacturer code: **0x100B**
 | SML001                              | 0x010d     | Hue Motion Sensor                                                       | 6.1.0.18912                                  |                 |
 | LTC001 LTC013 LCF003 LCT020  LCT024 | 0x010e     | Aurelle Panels Signes Playbar & Being White Ambiance                    | 1.16.1_r19181, 1.30.4_r23032, 1.46.13_r26312, 1.50.2_r30933 | ✅               |
 | LCA001                              | 0x0112     | Bluetooth E27                                                           | 1.53.3_r27175                                |                 |
-| LCG002                              | 0x0114     | Bluetooth GU10                                                          | 1.55.7_r28193                                | ❓               |
+| LCG002                              | 0x0114     | Bluetooth GU10                                                          | 1.55.7_r28193, 1.65.9_hB3217DF4                                | ❓               |
 |                                     | 0x0116     | Hue Button                                                              | 2.30.0_r30777                                |                 |
 
 ## Osram Lightify
