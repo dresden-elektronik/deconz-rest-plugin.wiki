@@ -11,7 +11,7 @@ Manufacturer code: **0x100B**
 | RWL021                              | 0x0109     | Dimmer switch                                                           | 6.11.28573                          |                 |
 | LCT010 LCT012 LCT015 LTW012 LWB010  | 0x010c     | E14 Candle White & Color E27 White & Color E14 White Ambience E27 White | 1.29.0_r21169, 1.50.2_r30933                 | ✅               |
 | SML001                              | 0x010d     | Hue Motion Sensor                                                       | 6.1.0.18912                                  |                 |
-| LTC001 LTC013 LCF003 LCT020  LCT024 | 0x010e     | Aurelle Panels Signes Playbar & Being White Ambiance                    | 1.16.1_r19181, 1.30.4_r23032, 1.46.13_r26312 | ❓               |
+| LTC001 LTC013 LCF003 LCT020  LCT024 | 0x010e     | Aurelle Panels Signes Playbar & Being White Ambiance                    | 1.16.1_r19181, 1.30.4_r23032, 1.46.13_r26312, 1.50.2_r30933 | ✅               |
 | LCA001                              | 0x0112     | Bluetooth E27                                                           | 1.53.3_r27175                                |                 |
 | LCG002                              | 0x0114     | Bluetooth GU10                                                          | 1.55.7_r28193                                | ❓               |
 |                                     | 0x0116     | Hue Button                                                              | 2.30.0_r30777                                |                 |
