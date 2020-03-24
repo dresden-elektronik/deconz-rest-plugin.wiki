@@ -82,6 +82,11 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     ConBee II  
     `sudo GCFFlasher_internal -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x264a0700.bin.GCF`
 
+5. [Optional] Update the deCONZ package as well.
+
+    `wget http://deconz.dresden-elektronik.de/ubuntu/beta/deconz-2.05.75-qt5.deb`<br>
+    `sudo dpkg -i deconz-2.05.75-qt5.deb`
+
 6. Start deCONZ again.<br>
 
     `sudo systemctl start deconz` (Headless version), or<br>
