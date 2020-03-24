@@ -34,7 +34,7 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
 2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware?C=M;O=D) for the latest release and replace the filename accordingly.
 
     RaspBee and ConBee  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26330500.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26350500.bin.GCF`
 
     ConBee II  
     `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x264a0700.bin.GCF`
@@ -42,13 +42,13 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
     RaspBee  
-    `sudo GCFFlasher_internal -f deCONZ_Rpi_0x26330500.bin.GCF`
+    `sudo GCFFlasher_internal -f deCONZ_Rpi_0x26350500.bin.GCF`
 
     ConBee  
-    `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26330500.bin.GCF`
+    `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26350500.bin.GCF`
 
     ConBee II  
-    `sudo GCFFlasher_internal -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x264a0700.bin.GCF`
+    `sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x264a0700.bin.GCF`
 
 5. [Optional] Update the deCONZ package as well.
 
@@ -69,7 +69,7 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
 2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly.
 
     ConBee  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26330500.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26350500.bin.GCF`
 
     ConBee II  
     `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x264a0700.bin.GCF`
@@ -77,10 +77,10 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
     ConBee  
-    `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26330500.bin.GCF`
+    `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26350500.bin.GCF`
     
     ConBee II  
-    `sudo GCFFlasher_internal -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x264a0700.bin.GCF`
+    `sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x264a0700.bin.GCF`
 
 5. [Optional] Update the deCONZ package as well.
 
@@ -123,7 +123,7 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
 7. Update the firmware , use the COM port from previous command
 
     ConBee  
-    `GCFFlasher -d COM9 -f ../firmware/deCONZ_Rpi_0x26330500.bin.GCF`
+    `GCFFlasher -d COM9 -f ../firmware/deCONZ_Rpi_0x26350500.bin.GCF`
 
     ConBee II  
-    `GCFFlasher -d COM7 -f ../firmware/deCONZ_ConBeeII_0x264a0700.bin.GCF`
+    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x264a0700.bin.GCF`
