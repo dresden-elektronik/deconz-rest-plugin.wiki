@@ -227,6 +227,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | IKEA                      | TRÅDFRI remote control<br>On/Off, Up, Down, Left, Right | <br>12, 123, 123, 123,  123  |
 | JUNG                      | Hand-held transmitter                 | 123, 123, 2, 2, 2, 2, 2, 2 |
 | JUNG                      | Transmitter module 4-gang             | 123, 123, 2, 2, 2, 2, 2, 2 |
+|Legrand Netatmo            | Wireless switch 1 Button (0 677 21)   | 13 | Need the gateway to unlock all feature, read [883](../issues/883)
 | Lutron                    | Aurora<br>Button, RightTurn, LeftTurn  | <br> 1, 1, 1 | [2305](../issues/2305)
 | Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123 |
 | Philips                   | Hue Smart Button                      | 0123 |
