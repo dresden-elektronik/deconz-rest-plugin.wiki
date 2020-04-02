@@ -38,5 +38,5 @@ Download-URL (Test/Beta-Version): http://fw.test.ota.homesmart.ikea.net/feed/ver
 |-----------------------------|------------|---------------------------------|------------------------|-----------------|
 | tradfri_light_ansluta_basic | 0x4101     | TRADFRI Driver 30W              | 1.2.245                | ✅               |
 | tradfri_light_lp            | 0x4201     | SURTE door WS 38x64             | 1.2.217                | ✅               |
-| EBL tradfri_sy5882_bulb_ws  | 0x4204     | TRADFRI bulb GU10 WS 400lm      | 2.0.023                | ✅               |
-| EBL tradfri_wrgb            | 0x2801     | TRADFRI bulb E27 CWS opal 600lm | 1.3.009                | ✅               |
+| LED1737R5GU10               | 0x4204     | TRADFRI bulb GU10 WS 400lm      | 2.0.023                | ✅               |
+| LED1624G9E27EU              | 0x2801     | TRADFRI bulb E27 CWS opal 600lm | 1.3.009                | ✅               |
