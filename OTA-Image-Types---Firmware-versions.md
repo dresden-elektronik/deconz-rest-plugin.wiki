@@ -36,11 +36,11 @@ Download-URL (Test/Beta-Version): http://fw.test.ota.homesmart.ikea.net/feed/ver
 
 | Product Code(s)                  | Image type | Product(s)                      | Observed FW Version(s) | OTAU via DeCONZ |
 |----------------------------------|------------|---------------------------------|------------------------|-----------------|
+| tradfri_controller               | 0x11C1     | TRÅDFRI remote control          | 2.3.014                | ✅               |
+| tradfri_switch_basic             | 0x11C2     | TRÅDFRI wireless dimmer         | 2.3.028                | ✅               |
+| tradfri_motion_sensor            | 0x11C4     | TRÅDFRI motion sensor           | 1.2.214                | ✅               |
+| tradfri_onoff_shortcut_contr     | 0x11C5     | TRÅDFRI on/off switch           | 2.2.010                | ✅               |
+| LED1624G9E27EU                   | 0x2801     | TRÅDFRI bulb E27 CWS opal 600lm | 1.3.009                | ✅               |
 | tradfri_light_ansluta_basic      | 0x4101     | TRÅDFRI Driver 30W              | 1.2.245                | ✅               |
 | tradfri_light_lp                 | 0x4201     | SURTE door WS 38x64             | 1.2.217                | ✅               |
 | LED1737R5GU10                    | 0x4204     | TRÅDFRI bulb GU10 WS 400lm      | 2.0.023                | ✅               |
-| LED1624G9E27EU                   | 0x2801     | TRÅDFRI bulb E27 CWS opal 600lm | 1.3.009                | ✅               |
-| EBL tradfri_controller           | 0x11C1     | TRÅDFRI remote control          | 2.3.014                | ✅               |
-| EBL tradfri_switch_basic         | 0x11C2     | TRÅDFRI wireless dimmer         | 2.3.028                | ✅               |
-| EBL tradfri_onoff_shortcut_contr | 0x11C5     | TRÅDFRI on/off switch           | 2.2.010                | ✅               |
-| EBL tradfri_motion_sensor        | 0x11C4     | TRÅDFRI motion sensor           | 1.2.214                | ✅               |
