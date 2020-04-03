@@ -28,6 +28,7 @@ Wired switches are reconized as light too.
 
 | Vendor  | Product            | Description  | Remark/Issues  
 | - | ---------------------- | ------ | --------------
+|click-licht.de | Bulb SHYNE Edison E27 ST58 amber 650lm| Color temperature light |
 |dresden elektronik | FLS-PP lp | Ballast for 12/24V RGBW LED Stripe |
 |dresden elektronik | FLS-CT lp | Ballast for 12/24V Color temperature LED Stripe |
 |dresden elektronik | FLS-A/AE lp | Ballast for 1–10V Lights |
