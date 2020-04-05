@@ -27,9 +27,9 @@
 
 
 ### Technical reporting details
-| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
-| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
-| FF01      |                               |          | Character String | 29                      |
+| Attribute | (Manufacturer specific) Cluster | Endpoint | Data type        | Typical length in bytes |
+| --------- | ------------------------------- | -------- | ---------------- | ----------------------- |
+| FF01      | 0000                            | 1        | Character String | 29                      |
 
 ### Reported data
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
@@ -51,9 +51,9 @@
 
 
 ### Technical reporting details
-| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
-| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
-| FF01      |                               |          | Character String | 26                      |
+| Attribute | (Manufacturer specific) Cluster | Endpoint | Data type        | Typical length in bytes |
+| --------- | ------------------------------- | -------- | ---------------- | ----------------------- |
+| FF01      | 0000                            | 1        | Character String | 26                      |
 
 ### Reported data
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
@@ -74,9 +74,9 @@
 
 
 ### Technical reporting details
-| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
-| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
-| FF01      |                               |          | Character String | 34                      |
+| Attribute | (Manufacturer specific) Cluster | Endpoint | Data type        | Typical length in bytes |
+| --------- | ------------------------------- | -------- | ---------------- | ----------------------- |
+| FF01      | 0000                            | 1        | Character String | 34                      |
 
 ### Reported data
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
@@ -122,9 +122,9 @@
 
 
 ### Technical reporting details
-| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
-| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
-| FF01      |                               |          | Character String | 37                      |
+| Attribute | (Manufacturer specific) Cluster | Endpoint | Data type        | Typical length in bytes |
+| --------- | ------------------------------- | -------- | ---------------- | ----------------------- |
+| FF01      | 0000                            | 1        | Character String | 37                      |
 
 ### Reported data
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
@@ -147,9 +147,9 @@
 
 
 ### Technical reporting details
-| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
-| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
-| FF01      |                               |          | Character String | 42                      |
+| Attribute | (Manufacturer specific) Cluster | Endpoint | Data type        | Typical length in bytes |
+| --------- | ------------------------------- | -------- | ---------------- | ----------------------- |
+| FF01      | 0000                            | 1        | Character String | 42                      |
 
 ### Reported data
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
@@ -172,9 +172,9 @@
 
 
 ### Technical reporting details
-| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
-| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
-| FF01      |                               |          | Character String | 46                      |
+| Attribute | (Manufacturer specific) Cluster | Endpoint | Data type        | Typical length in bytes |
+| --------- | ------------------------------- | -------- | ---------------- | ----------------------- |
+| FF01      | 0000                            | 1        | Character String | 46                      |
 
 ### Reported data
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
@@ -195,9 +195,9 @@
 
 
 ### Technical reporting details
-| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
-| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
-| FF01      |                               |          | Character String | 46                      |
+| Attribute | (Manufacturer specific) Cluster | Endpoint | Data type        | Typical length in bytes |
+| --------- | ------------------------------- | -------- | ---------------- | ----------------------- |
+| FF01      | 0000                            | 1        | Character String | 46                      |
 
 ### Reported data
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
