@@ -240,9 +240,9 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | SmartThings               | Button                                | 124 | [993](../issues/993)
 | Trust                     | ZYCT-202<br>On, Up, Down, Off         | 2, 13, 13, 2 |
 | Xiaomi                    | Aqara smart cube                      | custom<sup>1</sup>  | [138](../issues/138)
-| Xioami                    | Aqara Opple 2-gang                    | 012345, 012345 | As of v2.05.75.<br>[2061](../issues/2061)
-| Xioami                    | Aqara Opple 4-gang                    | 012345, 012345, 012345, 012345 | As of v2.05.75.<br>[2061](../issues/2061)
-| Xioami                    | Aqara Opple 6-gang                    | 012345, 012345, 012345, 012345, 012345, 012345 | As of v2.05.75.<br>[2061](../issues/2061)
+| Xiaomi                    | Aqara Opple 2-gang                    | 012345, 012345 | As of v2.05.75.<br>[2061](../issues/2061)
+| Xiaomi                    | Aqara Opple 4-gang                    | 012345, 012345, 012345, 012345 | As of v2.05.75.<br>[2061](../issues/2061)
+| Xiaomi                    | Aqara Opple 6-gang                    | 012345, 012345, 012345, 012345, 012345, 012345 | As of v2.05.75.<br>[2061](../issues/2061)
 | Xiaomi                    | Aqara smart wireless switch<br>[WXKG11LM 2016](../wiki/Xiaomi-WXKG11LM-2016) | 2456 |
 | Xiaomi                    | Aqara smart wireless switch<br>[WXKG11LM 2018](../wiki/Xiaomi-WXKG11LM-2018) | 1234 | [917](../issues/917)
 | Xiaomi                    | Aqara smart wireless switch<br>[WXKG12LM](../wiki/Xiaomi-WXKG12LM) | 12347 |
