@@ -29,27 +29,7 @@
 ### Technical reporting details
 | Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
 | --------- | ----------------------------- | -------- | ------------ | ----------------------- |
-| 01FF      |                               |          | Octet String | 29                      |
-
-### Reported data
-| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
-| -------- | --------------- | --------- | ----------- | ----- | ----------- |
-| 01 | 21 | Unsigned 16-bit integer | d10b | 3025 | Battery |
-| 03 | 28 | Signed 8-bit integer | 15 | 21 | Temperature |
-| 04 | 21 | Unsigned 16-bit integer | a813 | 5032 | Unknown |
-| 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB<sup>1&thinsp;</sup> |
-| 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
-| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Unknown |
-| 64 | 10 | Boolean | 01 | True | Open/closed |
-
-## Xiaomi Switch  (lumi.)
-
-
-
-### Technical reporting details
-| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
-| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
-| 01FF      |                               |          | Octet String | 26                      |
+| FF01      |                               |          | Character String | 29                      |
 
 ### Reported data
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
@@ -60,6 +40,179 @@
 | 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB |
 | 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI |
 | 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Unknown |
+| 64 | 10 | Boolean | 01 | True | Open/closed |
+
+
+
+
+
+## Xiaomi Switch  (lumi.)
+
+
+
+### Technical reporting details
+| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
+| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
+| FF01      |                               |          | Character String | 26                      |
+
+### Reported data
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 01 | 21 | Unsigned 16-bit integer | d10b | 3025 | Battery |
+| 03 | 28 | Signed 8-bit integer | 15 | 21 | Temperature |
+| 04 | 21 | Unsigned 16-bit integer | a813 | 5032 | Unknown |
+| 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB<sup>1&thinsp;</sup> |
+| 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
+| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Unknown |
+
+
+
+
+
+## Xiaomi Aqara water leak sensor  (lumi.)
+
+
+
+### Technical reporting details
+| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
+| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
+| FF01      |                               |          | Character String | 34                      |
+
+### Reported data
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 01 | 21 | Unsigned 16-bit integer | d10b | 3025 | Battery |
+| 03 | 28 | Signed 8-bit integer | 15 | 21 | Temperature |
+| 04 | 21 | Unsigned 16-bit integer | a813 | 5032 | Unknown |
+| 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB<sup>1&thinsp;</sup> |
+| 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
+| 08 | 21 | Unsigned 16-bit integer | 0402 | 516 | Unknown |
+| 0a | 21 | Unsigned 16-bit integer | 1e67 | 26398 | Unknown |
+
+
+
+
+
+## Xiaomi Aqara Opple switch  (lumi.)
+
+
+
+### Technical reporting details
+| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
+| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
+| 00F7      | FCC0                          | 1        | Octet String | 36                      |
+
+### Reported data
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 01 | 21 | Unsigned 16-bit integer | e30b | 3043 | Battery |
+| 03 | 28 | Signed 8-bit integer | 19 | 25 | Device temperature |
+| 04 | 21 | Unsigned 16-bit integer | a801 | 424 | Unknown |
+| 05 | 21 | Unsigned 16-bit integer | 1200 | 18 | # of device boot sequences |
+| 08 | 21 | Unsigned 16-bit integer | 1101 | 273 | Unknown |
+| 0a | 21 | Unsigned 16-bit integer | 0000 | 0 | Unknown |
+| 0c | 20 | Unsigned 8-bit integer | 01 | 1 | Unknown |
+| 64 | 10 | Boolean | 01 | True | on/off |
+
+
+
+
+## Xiaomi Aqara weather sensor  (lumi.weather)
+
+
+
+### Technical reporting details
+| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
+| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
+| FF01      |                               |          | Character String | 37                      |
+
+### Reported data
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 01 | 21 | Unsigned 16-bit integer | 8b0b | 2955 | Battery |
+
+| 04 | 21 | Unsigned 16-bit integer | a843 | 17320 | Unknown |
+| 05 | 21 | Unsigned 16-bit integer | 2b00 | 43 | RSSI dB<sup>1&thinsp;</sup> |
+| 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
+| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Unknown |
+| 64 | 29 | Signed 16-bit integer | b001 | 432 | Temperature |
+| 65 | 21 | Unsigned 16-bit integer | f719 | 6647 | Humidity |
+| 66 | 2b | Signed 32-bit integer | 4a8f0100 | 102218 | Pressure |
+
+
+
+
+
+## Xiaomi Aqara magic cube  (lumi.)
+
+
+
+### Technical reporting details
+| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
+| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
+| FF01      |                               |          | Character String | 42                      |
+
+### Reported data
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 01 | 21 | Unsigned 16-bit integer | 8b0b | 2955 | Battery |
+| 03 | 28 | Signed 8-bit integer | 17 | 23 | Device temperature |
+| 04 | 21 | Unsigned 16-bit integer | a843 | 17320 | Unknown |
+| 05 | 21 | Unsigned 16-bit integer | 2b00 | 43 | RSSI dB<sup>1&thinsp;</sup> |
+| 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
+| 0a | 21 | Unsigned 16-bit integer | a900 | 169 | Unknown |
+| 97 | 21 | Unsigned 16-bit integer | 0000 | 0 | Gesture counter<sup>1&thinsp;</sup> |
+| 98 | 21 | Unsigned 16-bit integer | 0c08 | 2060 | Gesture counter<sup>1&thinsp;</sup> |
+| 99 | 21 | Unsigned 16-bit integer | bb07 | 1979 | Gesture counter<sup>1&thinsp;</sup> |
+| 9a | 21 | Unsigned 16-bit integer | 0300 | 3 | Gesture counter<sup>1&thinsp;</sup> |
+
+
+
+## Xiaomi   (lumi.ctrl_ln2)
+
+
+
+### Technical reporting details
+| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
+| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
+| FF01      |                               |          | Character String | 46                      |
+
+### Reported data
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 03 | 28 | Signed 8-bit integer | 15 | 21 | Temperature |
+| 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB<sup>1&thinsp;</sup> |
+| 07 | 24 | Unsigned 64-bit integer | 0000000000000000 |   | Unknown |
+| 08 | 21 | Unsigned 16-bit integer | 1f11 | 4383 | Unknown |
+| 09 | 21 | Unsigned 16-bit integer | 0001 | 256 | Unknown |
+| 95 | 39 | Single precision | e416093e | 0.1338764 | Consumption |
+| 98 | 39 | Single precision | 00000000 | 0 | Power |
+| 9a | 20 | Unsigned 8-bit integer | 10 | 16 | Unknown |
+
+
+
+## Xiaomi Aqara vibration sensor  (lumi.)
+
+
+
+### Technical reporting details
+| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
+| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
+| FF01      |                               |          | Character String | 46                      |
+
+### Reported data
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 01 | 21 | Unsigned 16-bit integer | d10b | 3025 | Battery |
+| 03 | 28 | Signed 8-bit integer | 1f | 31 | Device temperature |
+| 04 | 21 | Unsigned 16-bit integer | a813 | 5032 | Unknown |
+| 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB<sup>1&thinsp;</sup> |
+| 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
+| 08 | 21 | Unsigned 16-bit integer | 0803 | 776 | Unknown |
+| 0a | 21 | Unsigned 16-bit integer | 0000 | 0 | Unknown |
+| 98 | 21 | Unsigned 16-bit integer | 2800 | 40 | Unknown counter<sup>1&thinsp;</sup> |
+| 99 | 21 | Unsigned 16-bit integer | 7400 | 116 | Unknown counter<sup>1&thinsp;</sup> |
+| 9a | 25 | Unsigned 48-bit integer | 8000fffbb300 |  | Unknown |
 
 ## Xiaomi Mija ZNCZ04LM (lumi.plug.mmeu01)
 
