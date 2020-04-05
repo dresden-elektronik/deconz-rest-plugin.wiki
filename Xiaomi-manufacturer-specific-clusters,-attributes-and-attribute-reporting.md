@@ -42,6 +42,25 @@
 | 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Unknown |
 | 64 | 10 | Boolean | 01 | True | Open/closed |
 
+## Xiaomi Switch  (lumi.)
+
+
+
+### Technical reporting details
+| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
+| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
+| 01FF      |                               |          | Octet String | 26                      |
+
+### Reported data
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 01 | 21 | Unsigned 16-bit integer | d10b | 3025 | Battery |
+| 03 | 28 | Signed 8-bit integer | 15 | 21 | Temperature |
+| 04 | 21 | Unsigned 16-bit integer | a813 | 5032 | Unknown |
+| 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB |
+| 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI |
+| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Unknown |
+
 ## Xiaomi Mija ZNCZ04LM (lumi.plug.mmeu01)
 
 ### Technical reporting details
