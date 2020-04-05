@@ -35,7 +35,7 @@
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
 | -------- | --------------- | --------- | ----------- | ----- | ----------- |
 | 01 | 21 | Unsigned 16-bit integer | d10b | 3025 | Battery |
-| 03 | 28 | Signed 8-bit integer | 15 | 21 | Temperature |
+| 03 | 28 | Signed 8-bit integer | 15 | 21 | Device temperature |
 | 04 | 21 | Unsigned 16-bit integer | a813 | 5032 | Unknown |
 | 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB |
 | 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI |
@@ -59,7 +59,7 @@
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
 | -------- | --------------- | --------- | ----------- | ----- | ----------- |
 | 01 | 21 | Unsigned 16-bit integer | d10b | 3025 | Battery |
-| 03 | 28 | Signed 8-bit integer | 15 | 21 | Temperature |
+| 03 | 28 | Signed 8-bit integer | 15 | 21 | Device temperature |
 | 04 | 21 | Unsigned 16-bit integer | a813 | 5032 | Unknown |
 | 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB<sup>1&thinsp;</sup> |
 | 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
@@ -82,7 +82,7 @@
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
 | -------- | --------------- | --------- | ----------- | ----- | ----------- |
 | 01 | 21 | Unsigned 16-bit integer | d10b | 3025 | Battery |
-| 03 | 28 | Signed 8-bit integer | 15 | 21 | Temperature |
+| 03 | 28 | Signed 8-bit integer | 15 | 21 | Device temperature |
 | 04 | 21 | Unsigned 16-bit integer | a813 | 5032 | Unknown |
 | 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB<sup>1&thinsp;</sup> |
 | 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
@@ -117,7 +117,7 @@
 
 
 
-## Xiaomi Aqara weather sensor  (lumi.weather)
+## Xiaomi Aqara weather sensor WSDCGQ11LM (lumi.weather)
 
 
 
@@ -130,7 +130,6 @@
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
 | -------- | --------------- | --------- | ----------- | ----- | ----------- |
 | 01 | 21 | Unsigned 16-bit integer | 8b0b | 2955 | Battery |
-
 | 04 | 21 | Unsigned 16-bit integer | a843 | 17320 | Unknown |
 | 05 | 21 | Unsigned 16-bit integer | 2b00 | 43 | RSSI dB<sup>1&thinsp;</sup> |
 | 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
@@ -143,7 +142,7 @@
 
 
 
-## Xiaomi Aqara magic cube  (lumi.)
+## Xiaomi Aqara magic cube MFKZQ01LM (lumi.sensor_cube.aqgl01)
 
 
 
@@ -225,7 +224,7 @@
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
 | -------- | --------------- | --------- | ----------- | ----- | ----------- |
 | 03 | 28 | Signed 8-bit integer | 14 | 20 | Device Temperature |
-| 05 | 21 | Unsigned 16-bit integer | 1200 | 18 | # times without power |
+| 05 | 21 | Unsigned 16-bit integer | 1200 | 18 | # of device boot sequences |
 | 07 | 27 | Unsigned 64-bit integer | 0000000000000000 | 0 | |
 | 08 | 21 | Unsigned 16-bit integer | 1601 | 278 | Unknown |
 | 09 | 21 | Unsigned 16-bit integer | 0102 | 513 | Unknown |
@@ -236,6 +235,6 @@
 | 97 | 39 | Single precision | 5b584941 | 12.5840712 | Consumption |
 | 98 | 39 | Single precision | 19043640 | 2.844 | Power |
 | 9a | 20 | Unsigned 8-bit integer | 00 | 0 | Unknown |
-| 9b | 10 | Boolean | 01 | True | # of children <sup>1&thinsp;</sup> |
+| 9b | 10 | Boolean | 01 | True | Unknown |
 
 <sup>1&thinsp;</sup> Suspected purpose
