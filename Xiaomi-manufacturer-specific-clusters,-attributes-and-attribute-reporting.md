@@ -22,9 +22,27 @@
 | F000      | Unsigned 8-bit integer  | rw     | Unknown                  |
 | FFFD      | Unsigned 16-bit integer | rw     | Unknown                  |
 
+## Xiaomi Aqara door sensor  (lumi.)
+
+
+
+### Technical reporting details
+| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
+| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
+| 01FF      |                               |          | Octet String | 29                      |
+
+### Reported data
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 01 | 21 | Unsigned 16-bit integer | d10b | 3025 | Battery |
+| 03 | 28 | Signed 8-bit integer | 15 | 21 | Temperature |
+| 04 | 21 | Unsigned 16-bit integer | a813 | 5032 | Unknown |
+| 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB<sup>1&thinsp;</sup> |
+| 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
+| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Unknown |
+| 64 | 10 | Boolean | 01 | True | Open/closed |
+
 ## Xiaomi Mija ZNCZ04LM (lumi.plug.mmeu01)
-
-
 
 ### Technical reporting details
 | Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
