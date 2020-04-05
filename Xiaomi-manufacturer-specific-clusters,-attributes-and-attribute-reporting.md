@@ -22,7 +22,7 @@
 | F000      | Unsigned 8-bit integer  | rw     | Unknown                  |
 | FFFD      | Unsigned 16-bit integer | rw     | Unknown                  |
 
-## Xiaomi Aqara door sensor  (lumi.)
+## Xiaomi Aqara door sensor  (lumi.sensor_magnet)
 
 
 
@@ -69,7 +69,7 @@
 
 
 
-## Xiaomi Aqara water leak sensor  (lumi.)
+## Xiaomi Aqara water leak sensor  (lumi.sensor_wleak.aq1)
 
 
 
@@ -88,31 +88,6 @@
 | 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
 | 08 | 21 | Unsigned 16-bit integer | 0402 | 516 | Unknown |
 | 0a | 21 | Unsigned 16-bit integer | 1e67 | 26398 | Unknown |
-
-
-
-
-
-## Xiaomi Aqara Opple switch  (lumi.)
-
-
-
-### Technical reporting details
-| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
-| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
-| 00F7      | FCC0                          | 1        | Octet String | 36                      |
-
-### Reported data
-| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
-| -------- | --------------- | --------- | ----------- | ----- | ----------- |
-| 01 | 21 | Unsigned 16-bit integer | e30b | 3043 | Battery |
-| 03 | 28 | Signed 8-bit integer | 19 | 25 | Device temperature |
-| 04 | 21 | Unsigned 16-bit integer | a801 | 424 | Unknown |
-| 05 | 21 | Unsigned 16-bit integer | 1200 | 18 | # of device boot sequences |
-| 08 | 21 | Unsigned 16-bit integer | 1101 | 273 | Unknown |
-| 0a | 21 | Unsigned 16-bit integer | 0000 | 0 | Unknown |
-| 0c | 20 | Unsigned 8-bit integer | 01 | 1 | Unknown |
-| 64 | 10 | Boolean | 01 | True | on/off |
 
 
 
@@ -190,7 +165,7 @@
 
 
 
-## Xiaomi Aqara vibration sensor  (lumi.)
+## Xiaomi Aqara vibration sensor  (lumi.vibration.aq1)
 
 
 
@@ -213,7 +188,7 @@
 | 99 | 21 | Unsigned 16-bit integer | 7400 | 116 | Unknown counter<sup>1&thinsp;</sup> |
 | 9a | 25 | Unsigned 48-bit integer | 8000fffbb300 |  | Unknown |
 
-## Xiaomi Mija ZNCZ04LM (lumi.plug.mmeu01)
+## Xiaomi Mija smart plug ZNCZ04LM (lumi.plug.mmeu01)
 
 ### Technical reporting details
 | Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
@@ -236,5 +211,32 @@
 | 98 | 39 | Single precision | 19043640 | 2.844 | Power |
 | 9a | 20 | Unsigned 8-bit integer | 00 | 0 | Unknown |
 | 9b | 10 | Boolean | 01 | True | Unknown |
+
+
+
+## Xiaomi Aqara Opple switch WXCJKG11LM, WXCJKG12LM, WXCJKG13LM (lumi.remote.b286opcn01, lumi.remote.b486opcn01, lumi.remote.b686opcn01)
+
+
+
+### Technical reporting details
+| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
+| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
+| 00F7      | FCC0                          | 1        | Octet String | 36                      |
+
+### Reported data
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 01 | 21 | Unsigned 16-bit integer | e30b | 3043 | Battery |
+| 03 | 28 | Signed 8-bit integer | 19 | 25 | Device temperature |
+| 04 | 21 | Unsigned 16-bit integer | a801 | 424 | Unknown |
+| 05 | 21 | Unsigned 16-bit integer | 1200 | 18 | # of device boot sequences |
+| 08 | 21 | Unsigned 16-bit integer | 1101 | 273 | Unknown |
+| 0a | 21 | Unsigned 16-bit integer | 0000 | 0 | Unknown |
+| 0c | 20 | Unsigned 8-bit integer | 01 | 1 | Unknown |
+| 64 | 10 | Boolean | 01 | True | on/off |
+
+
+
+
 
 <sup>1&thinsp;</sup> Suspected purpose
