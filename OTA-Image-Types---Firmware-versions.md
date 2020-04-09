@@ -24,7 +24,10 @@ Download-URL: https://update.ledvance.com/firmware-overview
 
 | Product Code(s) | Image type | Product(s)  | Observed FW Version(s) | OTAU via DeCONZ |
 |-----------------|------------|-------------|------------------------|-----------------|
-| Plug 01         | 0x0027     | On/Off plug | V1.05.09               | ✅               |
+| Classic B40 TW  | 0x0014     | Lightify Classic B 40 TW 6 W E14 | V1.05.10 | ✅       |
+| PAR16 50 TW     | 0x0003     | Lightify PAR16 50 TW 6 W GU10 | V1.05.10 | ✅          |
+| Plug 01         | 0x0027     | On/Off plug | V1.05.09               | ✅              |
+| Surface Light W �C | 0x0009     | Osram Lightify Surface Light W28 | V1.05.10 | ✅        |
 
 ## Ikea
 
@@ -42,7 +45,7 @@ Download-URL (Test/Beta-Version): http://fw.test.ota.homesmart.ikea.net/feed/ver
 | tradfri_motion_sensor            | 0x11C4     | TRÅDFRI motion sensor (Old)     | 1.2.214                | ✅               |
 | tradfri_onoff_shortcut_contr     | 0x11C5     | TRÅDFRI on/off switch           | 2.2.010                | ✅               |
 | tradfri_motion_sensor_2          | 0x11C8     | TRÅDFRI motion sensor (New)     | 2.0.022                | ✅               |
-| tradfri_light_basic              | 0x2101     | TRÅDFRI bilb E27 opal 1000lm    | 1.2.214                | ✅               |
+| tradfri_light_basic              | 0x2101     | TRÅDFRI bulb E27 opal 1000lm / GU10 400lm    | 1.2.214    | ✅               |
 | tradfri_wrgb                     | 0x2801     | TRÅDFRI bulb E27 CWS opal 600lm | 1.3.009                | ✅               |
 | tradfri_light_ansluta_basic      | 0x4101     | TRÅDFRI Driver 30W              | 1.2.245                | ✅               |
 | tradfri_light_lp                 | 0x4201     | SURTE door WS 38x64             | 1.2.217                | ✅               |
