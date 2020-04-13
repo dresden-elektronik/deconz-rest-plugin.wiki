@@ -128,6 +128,7 @@ Key | Meaning
 `5` | Send a _Match Descriptor Request_ to the selected node for the _On/Off_ cluster.<br>Not documented, but discovered while sniffing.
 `7` | Send an _Active Endpoint Request_ to the selected node.
 `8` | Send a _Simple Descriptor(s) Request_ to the selected node.
+`9` | Send a _Discover Attributes Request_ for the previously selected cluster to the selected node.<br>You need to select a cluster, then select the node, and then press `9`.<br>Not documented, but discovered while sniffing.
 `A` | Send Device Announcement for the coordinator.
 `L` | Request Management Leave (with rejoin) for the selected node.<br>Don't use with innr lights, for they won't rejoin.
 `R` | Request Routing Table of selected node.<br>This will also colour the lines corresponding to these routes blue.
