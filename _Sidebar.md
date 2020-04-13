@@ -1,3 +1,5 @@
+[deCONZ for Dummies](deCONZ-for-Dummies)
+
 [Backup & Restore](Backup-&-Restore)
 
 [Request Device Support](Request-Device-Support)
