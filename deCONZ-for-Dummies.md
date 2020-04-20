@@ -87,6 +87,8 @@ Once a device is supported by the REST API, it doesn't necessarily mean it's sup
 Some devices might be supported out-of-the-box; others might need changes by the app and/or integration.
 To request support, please contact the provider of the app or integration.
 
+Documentation how to access the REST API is found [here](https://dresden-elektronik.github.io/deconz-rest-doc/).
+
 ## ZShark
 [ZShark](https://github.com/dresden-elektronik/deconz-rest-plugin/issues/405) is a tool for capturing (sniffing) the packets sent over a Zigbee network.
 It integrates with [WireShark](https://www.wireshark.org) to analyse the packets.
