@@ -206,6 +206,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 
 | Vendor                    | Name                                  | Events | Issues
 | ------------------------- | ------------------------------------- | -------|----------------
+| Bitron                    | 902010/23 AV2010/23 ZigBee 4-Tasten Fernbedienung | 1002, 2002, 3002, 4002| [2392](../issues/2392)
 | Busch-Jaeger              | Control element, 1 gang               | |
 | Busch-Jaeger              | Control element, 2 gang               | |
 | Busch-Jaeger              | Control element, 4 gang               | |
