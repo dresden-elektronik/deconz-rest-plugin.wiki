@@ -167,6 +167,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Tuyatec (OEM)| RH3001 door/window sensor      | bO                 | [2559](../issues/2559)
 | Visonic | MCT-340 E motion/temperature sensor | MT                 | [978](../issues/978)
 | Wattle  | ZHMS101 magnetic sensor             | blOTp              | [1667](../issues/1667)
+| WAXMAN  | LeakSMART v2<sup>3&thinsp;</sup>    | bTW                | [2701](../issues/2701)
 | Xiaomi  | Aqara motion sensor                 | Mbt, Lbt           |
 | Xiaomi  | Aqara weather sensor                | Tb, Hb, Pb         |
 | Xiaomi  | Aqara door/window sensor            | Obt                |
