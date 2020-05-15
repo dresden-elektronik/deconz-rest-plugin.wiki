@@ -292,8 +292,9 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Develco                | SMRZB-332             | Cp, Pva         | [2464](../issues/2464)
 | GS (Heiman)            | SKHMP30-I1 Smart Plug | Cp, Pva         | [2453](../issues/2453)
 | Heiman                 | SmartPlug             | Cp, Pva         |
+| Immax Neo              | 07048L                | C, Pva          | [2688](../issues/2688)
 | innr                   | SP 120                | C, Pva          |
-| innr                   | SP 220                |                 |
+| innr                   | SP 220                |                 | [2678](../issues/2678)
 | IKEA                   | Trådfri Smart Plug    |                 | [779](../issues/779)
 | Iluminize                | Zigbee 3.0 Schalt-Aktor Mini          | |
 | Legrand Netatmo        | Inwall plug (0 677 25)|                 | Need the gateway to unlock all feature, read [883](../issues/883)
@@ -302,9 +303,10 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | MÜLLER-LICHT           | tint Smart Switch (404021) |            |
 | OSRAM                  | Smart+ Plug           |                 |
 | Philips                | Hue Smart Plug LOM001 |                 |
+| Tuya                   | TS0121                | C, Pva          | [2677](../issues/2677)
 | Salus                  | Smart Plug (SP600)    | Cp              | [812](../issues/812)
 | Samotech               | SM308 ZigBee On/Off Switch |            |
-| Samsung                | SmartThings IM6001-OTP | Pva            |
+| Samsung                | SmartThings IM6001-OTP | Pva            | [2576](../issues/2576)
 | Samsung                | SmartThings 7A-PL-Z-J3 | C, P           | [2121](../issues/2121)
 | Samsung / Centralite   | Smart Outlet	(3200-Sgb)| Pva            | [819](../issues/819)
 | Sercomm / Telstra      | SZ-ESW01-AU Smart Plug | Cp, Pva        | [2496](../issues/2496)
@@ -315,6 +317,8 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Xiaomi                 | Smart Plug            | C, P            |
 | Xiaomi                 | lumi.plug.maeu01 <sup>3</sup> | C, P            | [2267](../issues/2267)
 | Xiaomi                 | Wall Switch <sup>2</sup> | C, P            |
+| Xiaomi Mija            | ZNCZ04LM (lumi.plug.mmeu01) | C, Pva            | [2583](../issues/2583)
+
 
 <sup>1&thinsp;</sup> I'm seeing funny values from my ubisys dimmer - under investigation with ubisys support.<br>
 <sup>2&thinsp;</sup> Work in progress, currently works for model `lumi.ctrl_ln2`.<br>
