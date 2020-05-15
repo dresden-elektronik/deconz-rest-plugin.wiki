@@ -73,6 +73,8 @@ Wired switches are reconized as light too.
 |Philips Hue | White and Color Ambiance E27 | Color light |
 |Philips Hue | Go | Color light spot |
 |Sengled | E1G-G8E | Led Strip |
+|Sengled | E13-N11WA | Dimmable light |
+|Sengled | E13-A21 | Dimmable light |
 |SONOFF | BASICZBR3 | Zigbee on/off controller|[1950](../issues/1950)
 |SONOFF | S31 Lite zb | Smart Plug |
 |Xiaomi| ZNLDP12LM | Color temperature light | [1057](../issues/1057)
