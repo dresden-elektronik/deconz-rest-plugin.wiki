@@ -117,6 +117,8 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
 | Centralite  | Motion sensor (3305-S)          | blMTp              | [2529](../issues/2529)
 | Centralite  | Motion sensor (3325-S)          | blMT               |
+| Centralite  | Motion sensor (3326-L)          | blMT               | [1731](../issues/1731)
+| Centralite  | Door/window sensor (3320-L)     | blOT               | [2632](../issues/2632)
 | Centralite  | Door/window sensor (3321-S)     | blOT               |
 | Centralite  | 3157100-WE thermostat           | T*                 | [1601](../issues/1601)
 | Climax  | IR-9ZBS motion sensor               | Mpl                |
@@ -138,11 +140,13 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Heiman  | HS1WL water leakage sensor          | Wblp               |
 | Heiman  | HS1SA smoke sensor                  | Fblp               |
 | Heiman  | Siren <sup>1</sup>                  | Ablp               |
+| Hive    | Motion sensor                       | bTLM               | [2606](../issues/2606)
 | IKEA    | TRÅDFRI motion sensor               | Md                 |
 | iHorn   | Temperature and Humidity Sensor<sup>3&thinsp;</sup>     | bHT                | [2406](../issues/2406)
 | iris    | Contact Sensor v3 1116-S            | blOTp              | [2548](../issues/2548)
 | iris    | Motion Sensor v3 1117-S             | bHlMT              | [2460](../issues/2460)
 | Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
+| Klik Aan Klik Uit | Temperature and Humidity Sensor ZTHS-100 | Tb, Hb             |
 | NYCE    | NCZ-3043-HA Ceiling motion Sensor   | MTHbl              | [548](../issues/548)
 | NYCE    | NCZ-3011-HA Contact sensor          | Obl                |
 | Orvibo  | SN10ZW motion sensor                |         
@@ -152,12 +156,15 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Sinope  | thermostat TH1300ZB                 | T*                   | [1289](../issues/1289)
 | SmartThings | GP-U999SJVLBEA motion/temperature sensor | MT            |
 | SmartThings | motion sensor (motionv4) <sup>3</sup>| blMT            |
+| SmartThings | motion sensor 2014 (Centralite)| blMT            | [2529](../issues/2529)
 | SmartThings | Water Leak Sensor               | TWb                | [946](../issues/946)
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
 | Trust   | ZCTS-808 door/window sensor         | Obl                |
 | Tuya / Blitzwolf| Temperature and Humidity Sensor TS0201 | bHT     | [2442](../issues/2442)
+| Tuya    | Gas Sensor TS0204                   | F                  | [2633](../issues/2633)
 | Tuyatec (OEM)| RH3040 motion sensor           | blM                |
 | Tuyatec (OEM)| RH3052 Temperature sensor      | bHT                |
+| Tuyatec (OEM)| RH3001 door/window sensor      | bO                 | [2559](../issues/2559)
 | Visonic | MCT-340 E motion/temperature sensor | MT                 | [978](../issues/978)
 | Wattle  | ZHMS101 magnetic sensor             | blOTp              | [1667](../issues/1667)
 | Xiaomi  | Aqara motion sensor                 | Mbt, Lbt           |
@@ -339,7 +346,7 @@ The following smart plugs and switches are *proposed* for integration, for detai
 
 | Vendor  | Product            | Description  | Remark/Issues  
 | - | ---------------------- | --------- | -----------------
-|Centralite | 3157100-WE       | Thermostat   | [1601](../issues/1601)
+|Centralite | 3157100 family     | Thermostat   | [1601](../issues/1601)
 |eCozy      | Smart Heating Thermostat 1TST | Thermostat   | [2393](../issues/2393)
 |Elko    | ESH Plus Super TR RF PH  | Thermostat | [1291](../issues/1291)
 |Eurotronic    | Spirit ZigBee    | Thermostat    | [1098](../issues/1098)
@@ -347,6 +354,7 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |IKEA     | TRÅDFRI Signal Repeater  | Repeater| [1095](../issues/1095)
 |Keen Home     | Smart Vent    | Ventilation    | [269](../issues/269)
 |Legrand  | ( 0 677 26)  | Shutter switch | [883](../issues/883)
+|Sercomm  | SZ-SRN12N          | Siren        | [2051](../issues/2051)
 |Sinope   | TH1300ZB           | Thermostat   | [1289](../issues/1289)
 |Stelpro  | ST218 Thermostat   | Thermostat   | [2307](../issues/2307)
 |Xiaomi   | Aqara smart curtain motor | Window Covering |
