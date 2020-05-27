@@ -74,6 +74,12 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     ConBee II  
     `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x264a0700.bin.GCF`
 
+    In case manual flashing ConBee II fails with an error message similar to:  
+    `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
+
+    please use the following command before starting the update:  
+    `sudo systemctl stop ModemManager`.
+
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
     ConBee  
