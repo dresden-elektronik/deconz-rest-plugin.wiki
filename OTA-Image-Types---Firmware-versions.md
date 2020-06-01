@@ -14,7 +14,7 @@ Manufacturer code: **0x100B**
 | LTC001 LTC013 LCF003 LCT020  LCT024 LTP002 | 0x010e     | Aurelle Panels Signes Playbar & Being White Ambiance Amaze                    | 1.16.1_r19181, 1.30.4_r23032, 1.46.13_r26312, [1.50.2_r30933](http://fds.dc1.philips.com/firmware/ZGB_100B_010E/16783620/100B-010E-01001904-ConfLight-ModuLum_0012.zigbee) | ✅               |
 | LCA001                              | 0x0112     | Bluetooth E27                                                           | 1.53.3_r27175                                |                 |
 | LCG002                              | 0x0114     | Bluetooth GU10                                                          | 1.55.7_r28193, [1.65.9_hB3217DF4](http://fds.dc1.philips.com/firmware/ZGB_100B_0114/16780032/100B-0114-01000B00-ConfLightBLE-Lamps-EFR32MG21.zigbee), [1.65.11_hB798F2B](http://fds.dc1.philips.com/firmware/ZGB_100B_0114/16780804/100B-0114-01000E04-ConfLightBLE-Lamps-EFR32MG21.zigbee)                               | ✅               |
-|                                     | 0x0116     | Hue Button                                                              | 2.30.0_r30777                                |                 |
+|                                     | 0x0116     | Hue Button                                                              | [2.30.0_r30777](http://fds.dc1.philips.com/firmware/ZGB_100B_0116/33562112/100B-0116-02001E00-Switch-EFR32MG13.zigbee)                                 |                 |
 
 ## Osram Lightify
 
@@ -66,3 +66,11 @@ Manufacturer code: **0x1160**
 | E11-U2E                       | 0x03F9     | Element Color Plus E27                        | [0.0.42](http://us-fm.cloud.sengled.com:8000/sengled/zigbee/firmware/1555679540244_RDS2017009_E11_U2E_V42_20190418_release.ota)  |                 |
 | E11-U3E                       | 0x03F9    | Sengled Element Color Plus B22                        | [0.0.42](http://us-fm.cloud.sengled.com:8000/sengled/zigbee/firmware/1555679569017_RDS2017008_E11_U3E_V42_20190418_release.ota)  |                 |
 | Z01-A19NAE26                       | 0x0001    | Sengled Element Color                        | [0.0.46](http://us-fm.cloud.sengled.com:8000/sengled/zigbee/firmware/RDS2014011_Z01-A19_V0.0.46_20171028_release.ota)  |                 |
+
+## Lutron
+
+Manufacturer code: **0x1144**
+
+| Product Code(s)                     | Image type | Product(s)                                                              | Observed FW Version(s)                       | OTAU via DeCONZ |
+|-------------------------------------|------------|-------------------------------------------------------------------------|----------------------------------------------|-----------------|
+| Z3-1BRL-WH-L0                       | 0x0000     | Aurora Smart Dimmer                        | [3.4](http://fds.dc1.philips.com/firmware/ZGB_1144_0000/3040/Superman_v3_04_Release_3040.ota)  |                 |
