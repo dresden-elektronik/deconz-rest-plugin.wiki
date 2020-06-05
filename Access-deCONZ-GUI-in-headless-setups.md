@@ -21,3 +21,15 @@ Then, restart the SSH service:
 From now on, when you need to have an app run in GUI-mode, just connect with one of the tools mentioned above and enjoy.
 
 **One remark though in case a SSH connection is established with a different user than the one designated for running deCONZ.** Copy the .Xauthority file in the user home dir establishing the SSH connection over to the deconz' user home (e.g. `sudo cp /home/pi/.Xauthority /home/deconz/.Xauthority`) and ensure you can 'su' to the deconz user to have it run.
+
+**_Notes on using MobaXServer:_**
+
+To ensure that deconz-gui opens on your X-window display (not the server display), you may need to override the systemd unit file.  (This may occur if your server also supports a gui.)  To do so:
+* Open MobaXterm client window and type `echo $DISPLAY`. In this example, it returned `localhost:10.0`
+* Create or update the override file `/etc/systemd/system/deconz-gui.service.d/override.conf` and ensure it contains:
+```
+[Service]
+Environment="DISPLAY=localhost:10.0"          # use the display number from the first step
+```
+* Update the service using `sudo systemctl daemon-reload`
+* Start deconz-gui with `sudo systemctl start deconz-gui`
