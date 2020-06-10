@@ -10,3 +10,4 @@ Welcome to the deconz-rest-plugin wiki!
 - [Enable core dumps on Raspbian](Enable-core-dumps-on-Raspbian)
 - [Zigbee Error Codes in the Log](Zigbee-Error-Codes-in-the-Log)
 - [Network lost issues](Network-lost-issues)
+- [Possible fix on lost devices/not connecting devices](Possible-fix-for-devices-not-connecting)
