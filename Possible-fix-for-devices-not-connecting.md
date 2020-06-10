@@ -2,24 +2,24 @@ The issue as discussed [here](https://github.com/dresden-elektronik/deconz-rest-
 
 This is a workaround for the Raspbian install. Make sure to use the appropriate firmware for you device. This is a example for the Conbee II:
 
-*Update Firmware:*
+**Update Firmware:**
 wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26580700.bin.GCF
 sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x26580700.bin.GCF
 
 
-*Update deCONZ:*
+**Update deCONZ:**
 wget -N http://deconz.dresden-elektronik.de/raspbian/deconz-latest.deb
 sudo dpkg -i deconz-latest.deb
 
-More details here:
+**More details here:**
 https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Update-deCONZ-manually
 
-*If stuff doesn't work directly there's a workaround:*
+**If stuff doesn't work directly there's a workaround:**
 
-1 In the deCONZ gui: Leave Network
-2 open the Network settings
-3 repeatedly click the "Save" button so the parameters get set
-4 click Done
-5 click Join Network
+- 1 In the deCONZ gui: Leave Network
+- 2 open the Network settings
+- 3 repeatedly click the "Save" button so the parameters get set
+- 4 click Done
+- 5 click Join Network
 
 ![](https://user-images.githubusercontent.com/39955685/84269856-1a832580-ab2a-11ea-91b6-5e827eba6a48.png)
