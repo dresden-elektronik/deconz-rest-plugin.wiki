@@ -48,7 +48,7 @@ Download-URL (Test/Beta-Version): http://fw.test.ota.homesmart.ikea.net/feed/ver
 | tradfri_dimmer               | 0x11CA     | Symfonisk Controller                      | 2.1.022 2.1.024        |
 | tradfri_light_basic          | 0x2101     | TRÅDFRI bulb E27 opal 1000lm / GU10 400lm | 1.2.214                |
 | tradfri_wrgb                 | 0x2801     | TRÅDFRI bulb E27 CWS opal 600lm           | 1.3.009                |
-| tradfri_light_ansluta_basic  | 0x4101     | TRÅDFRI Driver 30W                        | 1.2.245                |
+| tradfri_light_ansluta_basic  | 0x4101     | TRÅDFRI Driver 30W / 10W                  | 1.2.245                |
 | tradfri_light_lp             | 0x4201     | SURTE door WS 38x64                       | 1.2.217                |
 | tradfri_sy5882_bulb_ws       | 0x4204     | TRÅDFRI bulb GU10 WS 400lm                | 2.0.023                |
 
