@@ -3,16 +3,16 @@ The issue as discussed [here](https://github.com/dresden-elektronik/deconz-rest-
 This is a workaround for the Raspbian install. Make sure to use the appropriate firmware for you device. This is a example for the Conbee II. All firmware can be found [here](http://deconz.dresden-elektronik.de/deconz-firmware/)
 
 **Update Firmware:**
-- wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26580700.bin.GCF
-- sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x26580700.bin.GCF
+<br> wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26580700.bin.GCF
+<br> sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x26580700.bin.GCF
 
 
 **Update deCONZ:**
-- wget -N http://deconz.dresden-elektronik.de/raspbian/deconz-latest.deb
-- sudo dpkg -i deconz-latest.deb
+<br> wget -N http://deconz.dresden-elektronik.de/raspbian/deconz-latest.deb
+<br> sudo dpkg -i deconz-latest.deb
 
 **More details here:**
-- https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Update-deCONZ-manually
+<br> https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Update-deCONZ-manually
 
 **If stuff doesn't work directly there's a workaround:**
 
