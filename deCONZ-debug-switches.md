@@ -4,7 +4,7 @@ Assuming you run a pure Raspbian with no middleware requiring or taking care of 
 
 `/usr/bin/deCONZ --dbg-info=2`
 
-To write the output to a file, simply do
+To write the output to a file, simply do:
 
 `/usr/bin/deCONZ --dbg-info=2 > debug`
 
@@ -20,7 +20,7 @@ This is the most comprehensive source of information for what is currently going
 ### dbg-error
 Available levels: `1` or `2`
 
-This switch provides elaborate information while any errors are encountered while running deCONZ. The used level impacts the level of detail (the higher the level, the more information is provided).
+This switch provides elaborate information when any errors are encountered while running deCONZ. The used level impacts the level of detail (the higher the level, the more information is provided).
 
 ### dbg-aps
 Available levels: `1` or `2`
@@ -35,12 +35,7 @@ Use this switch to get any information regarding the STD OTAU plugin which is in
 ### dbg-prot
 Available levels: `1` or `2`
 
-The used level impacts the level of detail (the higher the level, the more information is provided).
-
-### dbg-prot
-Available levels: `1` or `2`
-
-This switch provides debug output of low level serial port communication.
+This switch provides debug output of low level serial port communication. The used level impacts the level of detail (the higher the level, the more information is provided).
 
 ### dbg-wire
 Available levels: `1`
@@ -61,4 +56,4 @@ This switch allows debugging the processing of ZCLDB database, which is mainly r
 ### dbg-tlink
 Available levels: `1`
 
-This switch enabled debug output for the Touchlink feature. Currently only supported by ConBee I and RaspBee I.
+This switch enabled debug output for the Touchlink feature. Currently, only supported by ConBee I and RaspBee I.
