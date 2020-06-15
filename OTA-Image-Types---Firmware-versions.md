@@ -54,6 +54,14 @@ Download-URL (Test/Beta-Version): http://fw.test.ota.homesmart.ikea.net/feed/ver
 | tradfri_light_lp             | 0x4201     | SURTE door WS 38x64                       | 1.2.217                |
 | tradfri_sy5882_bulb_ws       | 0x4204     | TRÅDFRI bulb GU10 WS 400lm                | 2.0.023                |
 
+## dresden elektronik
+
+Manufacturer code: **0x1135**
+
+| Product Code(s) | Image type | Product(s)  | Observed FW Version(s) | OTAU via DeCONZ |
+|-----------------|------------|-------------|------------------------|-----------------|
+| FLS-PP3         | 0x0000     | FLS-PP lp   | [0x201000A0](http://deconz.dresden-elektronik.de/otau/1135-0000-201000A0-FLS-PP3_RGBW.zigbee)             | ✅              |
+
 ## Sengled
 
 Manufacturer code: **0x1160**
