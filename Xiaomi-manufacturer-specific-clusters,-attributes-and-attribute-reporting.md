@@ -45,6 +45,29 @@
 
 
 
+## Xiaomi smart plug  (lumi.plug)
+
+
+### Technical reporting details
+| Attribute | (Manufacturer specific) Cluster | Endpoint | Data type        | Typical length in bytes |
+| --------- | ------------------------------- | -------- | ---------------- | ----------------------- |
+| FF01      | 115F                            | 1        | Character String | 43                      |
+
+### Reported data
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 64 | 10 | Boolean | 01 | True | on/off |
+| 03 | 28 | Signed 8-bit integer | 26 | 38 | Device temperature |
+| 98 | 39 | Single precision | 00000000 | 0 | Power |
+| 95 | 39 | Single precision | e416093e | 0.1338764 | Consumption |
+| 05 | 21 | Unsigned 16-bit integer | 0012 | 18 | RSSI dB |
+| 9a | 20 | Unsigned 8-bit integer | 00 | 0 | Unknown |
+| 08 | 21 | Unsigned 16-bit integer | 1322 | 4898 | Unknown |
+| 07 | 21 | Unsigned 64-bit integer | 0000000000000000 | 0 | Unknown |
+| 09 | 21 | Unsigned 16-bit integer | 0100 | 256 | Unknown |
+
+
+
 
 ## Xiaomi Switch  (lumi.)
 
