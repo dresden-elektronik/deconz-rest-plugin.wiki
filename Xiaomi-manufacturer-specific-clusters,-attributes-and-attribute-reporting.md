@@ -22,7 +22,7 @@
 | F000      | Unsigned 8-bit integer  | rw     | Unknown                  |
 | FFFD      | Unsigned 16-bit integer | rw     | Unknown                  |
 
-## Xiaomi Aqara door sensor  (lumi.sensor_magnet)
+## Xiaomi Aqara door sensor  (lumi.sensor_magnet.aq2)
 
 
 
