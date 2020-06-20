@@ -48,7 +48,7 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `sudo GCFFlasher_internal -f deCONZ_Rpi_0x26350500.bin.GCF`
 
     RaspBee II   
-    `sudo GCFFlasher_internal -f deCONZ_Rpi_0x26610700.bin.GCF`
+    `sudo GCFFlasher_internal -f deCONZ_RaspBeeII_0x26610700.bin.GCF`
 
     ConBee  
     `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26350500.bin.GCF`
