@@ -30,7 +30,7 @@ In case you did a manual installation of deconz, get the latest package and inst
 
 `wget http://deconz.dresden-elektronik.de/ubuntu/beta/deconz-2.05.77-qt5.deb`
 
-`sudo dpkg -i deconz-2.05.777-qt5.deb`
+`sudo dpkg -i deconz-2.05.77-qt5.deb`
 
 `sudo systemctl restart deconz` (for headless setups) **OR** `sudo systemctl restart deconz-gui` (for graphical experience)
 
