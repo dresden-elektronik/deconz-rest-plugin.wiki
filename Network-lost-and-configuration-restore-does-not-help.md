@@ -16,6 +16,7 @@ The latest firmware can be found [here](http://deconz.dresden-elektronik.de/deco
 Stop deconz before flashing
 
 `sudo systemctl stop deconz`
+
 `sudo systemctl stop deconz-gui`
 
 `sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x26580700.bin.GCF`
