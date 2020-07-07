@@ -6,10 +6,11 @@ As this question came up recently, this one should come in handy for some people
 * [Update in Windows](#update-in-windows)
 
 ### Supported platforms
-* RaspBee, ConBee and ConBee II
+* RaspBee, RaspBee II, ConBee and ConBee II
 * Raspbian Jessie, Stretch and Buster
 * Ubuntu 16.04 LTS 64-Bit PC (AMD64)
 * Ubuntu 18.04 LTS 64-Bit PC (AMD64)
+* Ubuntu 20.04 LTS 64-Bit PC (AMD64)
 * Windows 7 and 10
 
 ## Update in Docker
@@ -37,7 +38,7 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26350500.bin.GCF`
 
     ConBee II  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x264a0700.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26580700.bin.GCF`
 
     RaspBee II  
     `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26610700.bin.GCF`
@@ -48,13 +49,13 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `sudo GCFFlasher_internal -f deCONZ_Rpi_0x26350500.bin.GCF`
 
     RaspBee II   
-    `sudo GCFFlasher_internal -f deCONZ_RaspBeeII_0x26610700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -f deCONZ_RaspBeeII_0x26610700.bin.GCF`
 
     ConBee  
     `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26350500.bin.GCF`
 
     ConBee II  
-    `sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x264a0700.bin.GCF`
+    `sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x26580700.bin.GCF`
 
 5. [Optional] Update the deCONZ package as well.
 
@@ -78,7 +79,7 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26350500.bin.GCF`
 
     ConBee II  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x264a0700.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26580700.bin.GCF`
 
     In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
@@ -92,12 +93,12 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26350500.bin.GCF`
     
     ConBee II  
-    `sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x264a0700.bin.GCF`
+    `sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x26580700.bin.GCF`
 
 5. [Optional] Update the deCONZ package as well.
 
-    `wget http://deconz.dresden-elektronik.de/ubuntu/beta/deconz-2.05.75-qt5.deb`<br>
-    `sudo dpkg -i deconz-2.05.75-qt5.deb`
+    `wget http://deconz.dresden-elektronik.de/ubuntu/beta/deconz-2.05.78-qt5.deb`<br>
+    `sudo dpkg -i deconz-2.05.78-qt5.deb`
 
 6. Start deCONZ again.<br>
 
@@ -138,4 +139,4 @@ https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
     `GCFFlasher -d COM9 -f ../firmware/deCONZ_Rpi_0x26350500.bin.GCF`
 
     ConBee II  
-    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x264a0700.bin.GCF`
+    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26580700.bin.GCF`
