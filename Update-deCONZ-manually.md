@@ -1,6 +1,6 @@
 As this question came up recently, this one should come in handy for some people having trouble to update deCONZ and the firmware via Phoscon App.
 
-## Warning: It is strongly advised to use a _native_ installation of one of the update methods. Virtual Machines __may__ work but are not supported. 
+**Warning: It is strongly advised to use a _native_ installation of one of the update methods. Virtual Machines __may__ work but are not supported. **
 
 * [Update in Docker](#update-in-docker)
 * [Update in Raspbian](#update-in-raspbian)
