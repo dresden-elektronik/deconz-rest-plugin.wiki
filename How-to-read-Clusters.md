@@ -12,6 +12,8 @@ If you are using HA or anything other, you might need to setup VNC. Please refer
 
 Please refer to the screenshot and corresponding numbers for guidance.
 
+Additionally, make sure the device is not sleeping. This happens with battery powered devices. Before reading, click the button on the device to wake it up. 
+
 The yellow section are "Clusters".
 
 
