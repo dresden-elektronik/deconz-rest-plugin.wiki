@@ -72,11 +72,13 @@ Wired switches are reconized as light too.
 |Philips Hue | White and Ambiance E27 |	Color temperature light |
 |Philips Hue | White and Color Ambiance E27 | Color light |
 |Philips Hue | Go | Color light spot |
+|ROBB smarrt | ROB_200-011-0 | Dimmable light | [2829](../issues/2829)
 |Sengled | E1G-G8E | Led Strip |
 |Sengled | E13-N11WA | Dimmable light |
 |Sengled | E13-A21 | Dimmable light |
 |SONOFF | BASICZBR3 | Zigbee on/off controller|[1950](../issues/1950)
 |SONOFF | S31 Lite zb | Smart Plug |
+|Sunricher | Micro Smart Dimmer | Dimmable light | [2829](../issues/2829)
 |Xiaomi| ZNLDP12LM | Color temperature light | [1057](../issues/1057)
 
 
@@ -120,7 +122,8 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Centralite  | Motion sensor (3326-L)          | blMT               | [1731](../issues/1731)
 | Centralite  | Door/window sensor (3320-L)     | blOT               | [2632](../issues/2632)
 | Centralite  | Door/window sensor (3321-S)     | blOT               |
-| Centralite  | 3157100-WE thermostat           | T*                 | [1601](../issues/1601)
+| Centralite  | Water sensor (3315)             |                    | [2944](../issues/2944)
+| Centralite  | Contact sensor (3323-G)         |                    | [2783](../issues/2783)
 | Climax  | IR-9ZBS motion sensor               | Mpl                |
 | Climax  | LMHT-1ZBS light sensor              | L, T, H, M         |
 | Climax  | LM-1ZBS light sensor                | L                  |
@@ -133,6 +136,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Elko    | thermostat ESH Plus Super TR RF PH  | T*                 | [1291](../issues/1291)
 | Eurotronic | Spirit Zigbee smart thermostat   | T*                 | [1098](../issues/1098)
 | Heiman  | HS1MS motion sensor                 | Mblp               |
+| Heiman  | HS1MS-E motion sensor               | Mblp               | [1974](../issues/1974)
 | Heiman  | HS1DS door/window sensor            | Oblp               |
 | Heiman  | HS1HT temperature/humidity sensor   | Tb, Hb             |
 | Heiman  | HS1CA carbon monoxide sensor        | Cblp               |
@@ -153,6 +157,9 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Orvibo  | SF20 Smoke sensor                       |           |
 | OSRAM   | Smart+ motion sensor                | MTblp              | [881](../issues/881)
 | Philips | Hue motion sensor                   | Mb, Lb, Tb         |
+| Quirky  | Tripper open/close sensor           |                    | [2800](../issues/2800)
+| Sengled | contact sensor E1D-G73              |                    | [2870](../issues/2870)
+| Sercomm | Open/close sensor SZ-DWS04          |                    | [2722](../issues/2722)
 | Sinope  | thermostat TH1300ZB                 | T*                   | [1289](../issues/1289)
 | SmartThings | GP-U999SJVLBEA motion/temperature sensor | MT            |
 | SmartThings | motion sensor (motionv4) <sup>3</sup>| blMT            |
@@ -167,7 +174,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Tuyatec (OEM)| RH3001 door/window sensor      | bO                 | [2559](../issues/2559)
 | Visonic | MCT-340 E motion/temperature sensor | MT                 | [978](../issues/978)
 | Wattle  | ZHMS101 magnetic sensor             | blOTp              | [1667](../issues/1667)
-| WAXMAN  | LeakSMART v2<sup>3&thinsp;</sup>    | bTW                | [2701](../issues/2701)
+| WAXMAN  | LeakSMART v2                        | bTW                | [2701](../issues/2701)
 | Xiaomi  | Aqara motion sensor                 | Mbt, Lbt           |
 | Xiaomi  | Aqara weather sensor                | Tb, Hb, Pb         |
 | Xiaomi  | Aqara door/window sensor            | Obt                |
@@ -227,6 +234,8 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | dresden elektronik        | Lighting Switch                       | 123, 123, 2, 2, 2, 2 |
 | GIRA                      | Hand-held transmitter <br>(SKU: 243510)<br>Off, On, 1, 2, 3, 4, 5, 6 | <br>123, 123, 2, 2, 2, 2, 2 |
 | GIRA                      | Wall transmitter 3-gang <br>(SKU: 2430100)<br>Off, On, 1, 2, 3, 4     | <br>123, 123, 2, 2, 2, 2 |
+| Heiman                    | HS1RC-M                               |    | [2697](../issues/2697)
+| Heiman                    | RC-EM                                 |    | [3004](../issues/3004)
 | iCasa                     | Pulse 2<br>Off, On                    | <br>123, 123
 | iCasa                     | Pulse 4S<br>Off, On, S1, S2           | <br>123, 123, 2, 2
 | iCasa                     | Pulse 8S<br>Off, On, S1, S2, S3, S4, S5, S6 | <br>123, 123, 2, 2, 2, 2, 2, 2
@@ -241,9 +250,11 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | JUNG                      | Transmitter module 4-gang             | 123, 123, 2, 2, 2, 2, 2, 2 |
 |Legrand Netatmo            | Wireless switch 1 Button (0 677 21)   | 13 | Need the gateway to unlock all feature, read [883](../issues/883)
 | Lutron                    | Aurora<br>Button, RightTurn, LeftTurn  | <br> 1, 1, 1 | [2305](../issues/2305)
+| Müller Licht              | Tint remote control                   |    | [1209](../issues/1209)
 | Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123 |
 | Philips                   | Hue Smart Button                      | 0123 |
 | Philips                   | Hue Tap<sup>2</sup>                   | custom<sup>1</sup> |
+| RGBgenie                  | ZB-5121                               |     | [2732](../issues/2732)
 | ubisys                    | Control Unit C1, C1-R                 | 123, 123, 123, 123 |
 | ubisys                    | Dimmer D1, D1-R                       | 123, 123 |
 | ubisys                    | Switch S1                             | 123
@@ -300,26 +311,27 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Climax                 | PSM-29ZBS             | Cp              |
 | Develco                | EMIZB-132 <sup>3</sup> | Cp, Pva        | [2127](../issues/2127)
 | Develco                | SMRZB-332             | Cp, Pva         | [2464](../issues/2464)
+| Embertec               | BQZ10-AU              | C, Pva          | [2823](../issues/2823)
 | GS (Heiman)            | SKHMP30-I1 Smart Plug | Cp, Pva         | [2453](../issues/2453)
 | Heiman                 | SmartPlug             | Cp, Pva         |
 | Immax Neo              | 07048L                | C, Pva          | [2688](../issues/2688)
 | innr                   | SP 120                | C, Pva          |
 | innr                   | SP 220                |                 | [2678](../issues/2678)
 | IKEA                   | Trådfri Smart Plug    |                 | [779](../issues/779)
-| Iluminize                | Zigbee 3.0 Schalt-Aktor Mini          | |
+| Iluminize              | Zigbee 3.0 Schalt-Aktor Mini          | |
 | Legrand Netatmo        | Inwall plug (0 677 25)|                 | Need the gateway to unlock all feature, read [883](../issues/883)
 | Legrand / BTicino      | DIN power consumption module| P         | Need the gateway to unlock all feature, read [883](../issues/883)
 | Lifecontrol            | MCLH-03               | Cp, Pva         | [1541](../issues/1541)
 | MÜLLER-LICHT           | tint Smart Switch (404021) |            |
 | OSRAM                  | Smart+ Plug           |                 |
 | Philips                | Hue Smart Plug LOM001 |                 |
-| Tuya                   | TS0121                | C, Pva          | [2677](../issues/2677)
 | Salus                  | Smart Plug (SP600)    | Cp              | [812](../issues/812)
 | Samotech               | SM308 ZigBee On/Off Switch |            |
 | Samsung                | SmartThings IM6001-OTP | Pva            | [2576](../issues/2576)
 | Samsung                | SmartThings 7A-PL-Z-J3 | C, P           | [2121](../issues/2121)
 | Samsung / Centralite   | Smart Outlet	(3200-Sgb)| Pva            | [819](../issues/819)
 | Sercomm / Telstra      | SZ-ESW01-AU Smart Plug | Cp, Pva        | [2496](../issues/2496)
+| Tuya                   | TS0121                | C, Pva          | [2677](../issues/2677)
 | ubisys                 | Control Unit C4, C4-R | Cp, Pva         |
 | ubisys                 | Dimmer D1, D1-R <sup>1</sup> | Cp, Pva  |
 | ubisys                 | Switch S1, S1-R       | Cp, Pva         |
@@ -358,6 +370,7 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |Sercomm  | SZ-SRN12N          | Siren        | [2051](../issues/2051)
 |Sinope   | TH1300ZB           | Thermostat   | [1289](../issues/1289)
 |Stelpro  | ST218 Thermostat   | Thermostat   | [2307](../issues/2307)
+|Stelpro  | STZB402+ Thermostat | Thermostat  | [2945](../issues/2945)
 |Xiaomi   | Aqara smart curtain motor | Window Covering |
 |Zen      | Zigbee thermostat  | Thermostat   | [1702](../issues/1702)
 
