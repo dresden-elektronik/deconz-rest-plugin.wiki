@@ -50,13 +50,13 @@ Download-URL (Test/Beta-Version): http://fw.test.ota.homesmart.ikea.net/feed/ver
 | tradfri_onoff_shortcut_contr | 0x11C5 4549  | TRÅDFRI on/off switch (E1743)             | 2.2.010                |
 | tradfri_motion_sensor_2      | 0x11C8 4552  | TRÅDFRI motion sensor (E1525)             | 2.0.022                |
 | tradfri_dimmer               | 0x11CA 4554  | SYMFONISK Sound Controller (E1744)        | 2.1.024                |
-| tradfri_light_basic          | 0x2101 8449  | TRÅDFRI bulb E27 opal 1000lm              | 1.2.214                |
+| tradfri_light_basic          | 0x2101 8449  | TRÅDFRI bulb E27 opal 1000lm (LED1622G12E27EU)| 1.2.214                |
 | tradfri_bulb_ws              | 0x2201 8705  | TRADFRI bulb E14 WS opal 400lm            | 2.3.050                |
 | tradfri_bulb_ws              | 0x2202 8706  | TRADFRI bulb E27 WS clear 950lm           | 2.3.050                |
 | tradfri_bulb_ws              | 0x2203 8707  | TRADFRI bulb GU10 WS 400lm                | 2.3.050                |
 | tradfri_wrgb                 | 0x2801 10241 | TRÅDFRI bulb E27 CWS opal 600lm (LED1624G9E27EU) | 1.3.013         |
 | tradfri_light_ansluta_basic  | 0x4101 16641 | TRADFRI transformer 10W (ICPSHC2410EUIL1) | 1.2.245                |
-| tradfri_bulb_w               | 0x4103 16643 | TRADFRI bulb E27 W opal 1000lm            | 2.3.050                |
+| tradfri_bulb_w               | 0x4103 16643 | TRADFRI bulb E27 W opal 1000lm (LED1622G12E27EU) | 2.3.050                |
 | tradfri_light_lp             | 0x4201 16897 | FLOALT panel WS 30x30 (FLOALT EU)         | 1.2.224                |
 | tradfri_light_hp             | 0x4202 16898 | FLOALT panel WS 60x60 (FLOALT EU)         | 1.2.224                |
 | tradfri_sy5882_driver_ws     | 0x4203 16899 | FLOALT panel WS 30x30 (PG2ZBID12C0400P)   | 2.0.029                |
