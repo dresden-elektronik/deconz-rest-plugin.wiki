@@ -185,6 +185,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Xiaomi  | Mi temperature/humidity sensor      | Tb, Hb             |
 | Xiaomi  | Mi water leakage sensor             | Wbt                |
 | Xiaomi  | Mi (Honeywell) smoke sensor         | bFlt               | [152](../issues/152)
+| Xiaomi  | Mi (Honeywell) gas sensor           | bClt               | [1182](../issues/1182)
 | Zen     | Zigbee thermostat                   | T*                 | [1702](../issues/1702)
 
 <sup>1&thinsp;</sup> The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.<br>
@@ -232,6 +233,9 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Busch-Jaeger              | Transmitter 4-channel                 | |
 | dresden elektronik        | Scene Switch                          | 123, 123, 123, 123 |
 | dresden elektronik        | Lighting Switch                       | 123, 123, 2, 2, 2, 2 |
+| EcoDim                    | 1-gang (ED-10010/11)                  | | [3009](../issues/3009)
+| EcoDim                    | 2-gang (ED-10012/13)                  | | [3009](../issues/3009)
+| EcoDim                    | 4-gang (ED-10014/15)                  | | [3009](../issues/3009)
 | GIRA                      | Hand-held transmitter <br>(SKU: 243510)<br>Off, On, 1, 2, 3, 4, 5, 6 | <br>123, 123, 2, 2, 2, 2, 2 |
 | GIRA                      | Wall transmitter 3-gang <br>(SKU: 2430100)<br>Off, On, 1, 2, 3, 4     | <br>123, 123, 2, 2, 2, 2 |
 | Heiman                    | HS1RC-M                               |    | [2697](../issues/2697)
@@ -251,6 +255,9 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 |Legrand Netatmo            | Wireless switch 1 Button (0 677 21)   | 13 | Need the gateway to unlock all feature, read [883](../issues/883)
 | Lutron                    | Aurora<br>Button, RightTurn, LeftTurn  | <br> 1, 1, 1 | [2305](../issues/2305)
 | Müller Licht              | Tint remote control                   |    | [1209](../issues/1209)
+| Namron                    | 1CH K2 1-gang (4512701)               | | [3006](../issues/3006)
+| Namron                    | 1CH K4 2-gang (4512702)               | | [3006](../issues/3006)
+| Namron                    | 4CH K8 4-gang (4512703)               | | [2158](../issues/2158)
 | Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123 |
 | Philips                   | Hue Smart Button                      | 0123 |
 | Philips                   | Hue Tap<sup>2</sup>                   | custom<sup>1</sup> |
@@ -309,6 +316,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Bitron                 | 902010/25             | Cp              |
 | Bitron                 | 902010/26             |                 |
 | Climax                 | PSM-29ZBS             | Cp              |
+| Climax                 | EMD-1ZBS              | Cp              | [3020](../issues/3020)
 | Develco                | EMIZB-132 <sup>3</sup> | Cp, Pva        | [2127](../issues/2127)
 | Develco                | SMRZB-332             | Cp, Pva         | [2464](../issues/2464)
 | Embertec               | BQZ10-AU              | C, Pva          | [2823](../issues/2823)
@@ -323,15 +331,17 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Legrand / BTicino      | DIN power consumption module| P         | Need the gateway to unlock all feature, read [883](../issues/883)
 | Lifecontrol            | MCLH-03               | Cp, Pva         | [1541](../issues/1541)
 | MÜLLER-LICHT           | tint Smart Switch (404021) |            |
+| Niko                   | 170-33505             | C, Pva          | [2984](../issues/2984)
 | OSRAM                  | Smart+ Plug           |                 |
 | Philips                | Hue Smart Plug LOM001 |                 |
+| Plugwise               | 160-01                | Cp              | [1167](../issues/1167)
 | Salus                  | Smart Plug (SP600)    | Cp              | [812](../issues/812)
 | Samotech               | SM308 ZigBee On/Off Switch |            |
 | Samsung                | SmartThings IM6001-OTP | Pva            | [2576](../issues/2576)
 | Samsung                | SmartThings 7A-PL-Z-J3 | C, P           | [2121](../issues/2121)
 | Samsung / Centralite   | Smart Outlet	(3200-Sgb)| Pva            | [819](../issues/819)
 | Sercomm / Telstra      | SZ-ESW01-AU Smart Plug | Cp, Pva        | [2496](../issues/2496)
-| Tuya                   | TS0121                | C, Pva          | [2677](../issues/2677)
+| Tuya / Blitzwolf       | TS0121                | C, Pva          | [2677](../issues/2677)
 | ubisys                 | Control Unit C4, C4-R | Cp, Pva         |
 | ubisys                 | Dimmer D1, D1-R <sup>1</sup> | Cp, Pva  |
 | ubisys                 | Switch S1, S1-R       | Cp, Pva         |
@@ -367,10 +377,14 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |IKEA     | TRÅDFRI Signal Repeater  | Repeater| [1095](../issues/1095)
 |Keen Home     | Smart Vent    | Ventilation    | [269](../issues/269)
 |Legrand  | ( 0 677 26)  | Shutter switch | [883](../issues/883)
+|Sage     | Bell               | Doorbell     | [2755](../issues/2755)
 |Sercomm  | SZ-SRN12N          | Siren        | [2051](../issues/2051)
+|Sinope   | TH1123ZB           | Thermostat   | [2104](../issues/2104)
+|Sinope   | TH1124ZB           | Thermostat   | [2104](../issues/2104)
 |Sinope   | TH1300ZB           | Thermostat   | [1289](../issues/1289)
 |Stelpro  | ST218 Thermostat   | Thermostat   | [2307](../issues/2307)
 |Stelpro  | STZB402+ Thermostat | Thermostat  | [2945](../issues/2945)
+|Tuya     | TS0302             | Window Covering | [2999](../issues/2999)
 |Xiaomi   | Aqara smart curtain motor | Window Covering |
 |Zen      | Zigbee thermostat  | Thermostat   | [1702](../issues/1702)
 
