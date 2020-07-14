@@ -21,6 +21,8 @@ Please refer to the following guide, which describes how to update the firmware 
 
 https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
 
+This method cannot be used for the Home-Assistant addon and no current workaround is known. 
+
 ## Update in Raspbian
 
 **Important** On Raspberry Pi 4B with a RaspBee you need to update the WiringPi package manually to version 2.52, otherwise the update will fail.
