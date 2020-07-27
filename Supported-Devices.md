@@ -80,7 +80,7 @@ Wired switches are reconized as light too.
 |SONOFF | S31 Lite zb | Smart Plug |
 |Sunricher | Micro Smart Dimmer | Dimmable light | [2829](../issues/2829)
 |Xiaomi| ZNLDP12LM | Color temperature light | [1057](../issues/1057)
-
+|Yagusmart | TS0011 | No Neutral Wire Required. | |
 
 ## Sensors
 
