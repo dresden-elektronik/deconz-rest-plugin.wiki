@@ -97,6 +97,8 @@ Manufacturer code: **0x1144**
 
 ## Busch-Jaeger
 
+Manufacturer code: **0x112E**
+
 The ZLL switches from Busch-Jaeger have upgradable firmware. The firmware can be extracted from the Windows Upgrade Tool provided by Busch-Jaeger with the following steps:
 
 1. Download the [Upgrade Tool](https://www.busch-jaeger.de/bje/software/Zigbee_Software/BJE_ZLL_Update_Tool_Setup_V1_2_0_Windows_Version.exe).
