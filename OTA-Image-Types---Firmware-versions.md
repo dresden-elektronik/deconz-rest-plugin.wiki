@@ -94,3 +94,17 @@ Manufacturer code: **0x1144**
 | Product Code(s)                     | Image type | Product(s)                                                              | Observed FW Version(s)                       | OTAU via DeCONZ |
 |-------------------------------------|------------|-------------------------------------------------------------------------|----------------------------------------------|-----------------|
 | Z3-1BRL-WH-L0                       | 0x0000     | Aurora Smart Dimmer                        | [3.4](http://fds.dc1.philips.com/firmware/ZGB_1144_0000/3040/Superman_v3_04_Release_3040.ota)  |                 |
+
+## Busch-Jaeger
+
+The ZLL switches from Busch-Jaeger have upgradable firmware. The firmware can be extracted from the Windows Upgrade Tool provided by Busch-Jaeger with the following steps:
+
+1. Download the [Upgrade Tool](https://www.busch-jaeger.de/bje/software/Zigbee_Software/BJE_ZLL_Update_Tool_Setup_V1_2_0_Windows_Version.exe).
+2. Extract the contents of the *.exe file with 7zip (`7z x BJE_ZLL_Update_Tool_Setup_V1_2_0_Windows_Version.exe`).
+3. Navigate to the `device/` folder and get the firmware images.
+
+| Product Code(s)                       | Image type | Product(s)                                                                     | Observed FW Version(s)                              | OTAU via DeCONZ |
+|---------------------------------------|------------|--------------------------------------------------------------------------------|-----------------------------------------------------|-----------------|
+| BJ 6737-xx, 6736-xx, 6735-xx          |   0x0001   | ZigBee Light Link control element (mounted on realais, dimmer or power supply) | 1.2.0 (112E_0001_1.2.0_20161209_RockerMains.zigbee) |                 |
+| BJ 6737/01-xx, 6736/01-xx, 6735/01-xx |   0x0002   | ZigBee Light Link wall-mounted transmitter (battery operated)                  | 1.2.0 (112E_0002_1.2.0_20161222_RockerBatt.zigbee)  |                 |
+| BJ 6717-84                            |   0x0004   | ZigBee Light Link plugin unit                                                  | 1.1.0 (112E_0004_1.1.0_20161126_PluginUnit.zigbee)  |                 |
