@@ -45,7 +45,7 @@ Plugin | Description | O | B
 Signal Monitor Plugin | Test signal strength. | N | Y
 [Basic APS plugin](https://github.com/dresden-elektronik/basic-aps-plugin) | Example for plugin developers, showing the use of the C++ interface. | Y | N
 [CLI plugin](https://github.com/ma-ca/deconz-cli-plugin) | Gateway providing a command-line interface to Zigbee devices. | Y | N
-[XBee plugin](https://github.com/ebaauw/deconz-xbee-plugin) | Experimental support for the [XBee].(https://www.digi.com/products/embedded-systems/digi-xbee) | Y | N
+[XBee plugin](https://github.com/ebaauw/deconz-xbee-plugin) | Experimental support for the [XBee](https://www.digi.com/products/embedded-systems/digi-xbee). | Y | N
 
 Technically, these plugins are shared libraries, loaded by the deCONZ core programme on startup.
 They communicate with the core programme using the C++ interface.
