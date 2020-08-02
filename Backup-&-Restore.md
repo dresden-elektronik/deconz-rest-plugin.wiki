@@ -11,6 +11,7 @@ Note: The old controller must be powered off completely before launching the new
 
 1. Open Phoscon App
 2. Open the Menu and go to Gateway > Settings
+3. If you do not use the the Zigbee channel 15: manually change it in Gateway > advanced
 
 # Restore
 
