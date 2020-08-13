@@ -31,7 +31,7 @@ sudo sh -c "echo 'deb http://phoscon.de/apt/deconz \
 ### Beta
 ```
 sudo sh -c "echo 'deb http://phoscon.de/apt/deconz \
-            $(lsb_release -cs)-beta main' > \
+            stretch main' > \
             /etc/apt/sources.list.d/deconz.list"
 ```
 Note - the 'beta' repository actually points at the [Raspbian Alpha directory](https://deconz.dresden-elektronik.de/raspbian/alpha/), where you can get the .deb directly and use ```dpkg -I <pkg>``` if you wish to be far more manual about the process.
