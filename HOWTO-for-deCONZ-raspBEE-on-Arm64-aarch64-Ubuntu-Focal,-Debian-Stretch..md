@@ -2,6 +2,8 @@
 
 With the release of the Raspberry Pi 4b 8gb, interest in 64-bit kernel and userspace has grown. Along with the larger memory accessibility, there are a number of performance improvements for general computing for 64-bit apps on the Pi - there are, however, a number of quirks to be aware of.
 
+The following is intended for Pi 4b and 3b+ owners looking to try 64-bit deCONZ on their platform.
+
 * WiringPi, the GPIO library developed under Raspbian, is unavailable on arm64 above version 2.50-0 for [reasons](http://wiringpi.com/wiringpi-deprecated/). However, it is possible to work around this.
 * Until the Pi4's VC4 drivers are integrated fully and functional on v4l2, video acceleration (including MMAL) for ffmpeg is non-functional. This will affect those looking to run ffmpeg-camera and the like under homebridge.
 
