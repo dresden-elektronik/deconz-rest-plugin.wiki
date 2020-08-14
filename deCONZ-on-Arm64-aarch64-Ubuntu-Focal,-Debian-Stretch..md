@@ -1,4 +1,4 @@
-# Caveat Emptor - This is unsupported, and potentially mildly hazardous to your Pi's OS install. Hopefully, if you are here in the first place, you understand this.
+## Caveat Emptor - This is unsupported, and potentially mildly hazardous to your Pi's OS install. Hopefully, if you are here in the first place, you understand this.
 
 With the release of the Raspberry Pi 4b 8gb, interest in 64-bit kernel and userspace has grown. Along with the larger memory accessibility, there are a number of performance improvements for general computing for 64-bit apps on the Pi - there are, however, a number of quirks to be aware of.
 
