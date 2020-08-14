@@ -53,7 +53,8 @@ sudo apt install deconz-dev
 
 You *should* now have an operational deCONZ install.
 
-# Dealing with the outdated WiringP (Pi 4b and Raspbee only)
+# Dealing with outdated WiringPi (Pi 4b and Raspbee only)
+
 The UARTS on the 4b are somewhat differently arranged from previous Pis, and that has been accounted for in the later version of WiringPi, but, the source was never released - it remains unpackaged for Ubuntu and Debian as a result.
 The existing version *will work* but you will loose the bluetooth functionality (without further reconfiguration work).
 
