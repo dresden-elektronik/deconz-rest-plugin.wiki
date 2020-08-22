@@ -322,6 +322,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Embertec               | BQZ10-AU              | C, Pva          | [2823](../issues/2823)
 | GS (Heiman)            | SKHMP30-I1 Smart Plug | Cp, Pva         | [2453](../issues/2453)
 | Heiman                 | SmartPlug             | Cp, Pva         |
+| Hive                   | SLP2                  | Cp, Pva         | [2972](../issues/2972)
 | Immax Neo              | 07048L                | C, Pva          | [2688](../issues/2688)
 | innr                   | SP 120                | C, Pva          |
 | innr                   | SP 220                |                 | [2678](../issues/2678)
@@ -373,6 +374,10 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |eCozy      | Smart Heating Thermostat 1TST | Thermostat   | [2393](../issues/2393)
 |Elko    | ESH Plus Super TR RF PH  | Thermostat | [1291](../issues/1291)
 |Eurotronic    | Spirit ZigBee    | Thermostat    | [1098](../issues/1098)
+|Hive | TRV001    | Valve | [3049](../issues/3049)
+|Hive | SLR1b | Active Heating Receiver    |
+|Hive | SLR2 | Active Heating Receiver   | [2978](../issues/2978)
+|Hive | SLT2 | Active heating Thermostat| [2979](../issues/2979)
 |IKEA     | FYRTUR and KADRILJ smart blinds | Window Covering | [1121](../issues/1121)
 |IKEA     | TRÅDFRI Signal Repeater  | Repeater| [1095](../issues/1095)
 |Keen Home     | Smart Vent    | Ventilation    | [269](../issues/269)
