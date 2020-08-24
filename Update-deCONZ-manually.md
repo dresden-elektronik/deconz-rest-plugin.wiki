@@ -128,7 +128,7 @@ This method cannot be used for the Home-Assistant addon and no current workaroun
    navigate here in Windows Explorer.
 
 3. Open a command prompt in the `deCONZ/bin` folder
-   In Windows Explorer <kbd>Shift</kbd>+<kbd>Right Click</kbd> in a free area of the `bin` folder and select "Open command window here" from the context menu.
+   In Windows Explorer <kbd>Shift</kbd>+<kbd>Right Click</kbd> in a free area of the `bin` folder and select "Open command window here" from the context menu.  In new versions of Windows 10, select "Open PowerShell window here" - if using Powershell, you will need to add a `.\` before every command.
 
 4. Unplug the ConBee or ConBee II for 10 seconds
 
