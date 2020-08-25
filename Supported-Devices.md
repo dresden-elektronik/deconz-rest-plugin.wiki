@@ -268,6 +268,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | ubisys                    | Switch S1-R, S2, S2-R                 | 123, 123
 | SmartThings               | Button                                | 124 | [993](../issues/993)
 | Trust                     | ZYCT-202<br>On, Up, Down, Off         | 2, 13, 13, 2 |
+| Tuya                      | Curtain switch SM-SW101-ZC TS0302     | | [2999](../issues/2999)
 | Xiaomi                    | Aqara smart cube                      | custom<sup>1</sup>  | [138](../issues/138)
 | Xiaomi                    | Aqara Opple 2-gang                    | 012345, 012345 | As of v2.05.75.<br>[2061](../issues/2061)
 | Xiaomi                    | Aqara Opple 4-gang                    | 012345, 012345, 012345, 012345 | As of v2.05.75.<br>[2061](../issues/2061)
@@ -389,7 +390,6 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |Sinope   | TH1300ZB           | Thermostat   | [1289](../issues/1289)
 |Stelpro  | ST218 Thermostat   | Thermostat   | [2307](../issues/2307)
 |Stelpro  | STZB402+ Thermostat | Thermostat  | [2945](../issues/2945)
-|Tuya     | TS0302             | Window Covering | [2999](../issues/2999)
 |Xiaomi   | Aqara smart curtain motor | Window Covering |
 |Zen      | Zigbee thermostat  | Thermostat   | [1702](../issues/1702)
 
