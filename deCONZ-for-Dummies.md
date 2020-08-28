@@ -133,6 +133,7 @@ Key | Meaning
 `8` | Send a _Simple Descriptor(s) Request_ to the selected node.
 `9` | Send a _Discover Attributes_ to the selected node, for the previously selected cluster.<br>You need to select a cluster, then select the node, and then press `9`.<br>Not documented, but discovered while sniffing.  Doesn't seem to work for manufacturer-specific clusters that require a _Manufacturer Code_, though.
 `A` | Send Device Announcement for the coordinator.
+ctrl-`B` | Send a _Binding Table Request_ to the selected node (as of v2.05.81).
 `L` | Request Management Leave (with rejoin) for the selected node.<br>Don't use with innr lights, for they won't rejoin.
 `R` | Request Routing Table of selected node.<br>This will also colour the lines corresponding to these routes blue.
 F5 | Refresh selected node, i.e. send _Node Descriptor Request_, _Active Endpoint Request_, and _Simple Descriptor(s) Request_.
