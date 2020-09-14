@@ -39,27 +39,27 @@ This method cannot be used for the Home-Assistant addon and no current workaroun
 2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware?C=M;O=D) for the latest release and replace the filename accordingly.
 
     RaspBee and ConBee  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26350500.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26370500.bin.GCF`
 
     ConBee II  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26580700.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26650700.bin.GCF`
 
     RaspBee II  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26610700.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26650700.bin.GCF`
 
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
     RaspBee  
-    `sudo GCFFlasher_internal -f deCONZ_Rpi_0x26350500.bin.GCF`
+    `sudo GCFFlasher_internal -f deCONZ_Rpi_0x26370500.bin.GCF`
 
     RaspBee II   
-    `sudo GCFFlasher_internal -t 60 -f deCONZ_RaspBeeII_0x26610700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -f deCONZ_RaspBeeII_0x26650700.bin.GCF`
 
     ConBee  
-    `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26350500.bin.GCF`
+    `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26370500.bin.GCF`
 
     ConBee II  
-    `sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x26580700.bin.GCF`
+    `sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x26650700.bin.GCF`
 
 5. [Optional] Update the deCONZ package as well.
 
@@ -80,10 +80,10 @@ This method cannot be used for the Home-Assistant addon and no current workaroun
 2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly.
 
     ConBee  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26350500.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26370500.bin.GCF`
 
     ConBee II  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26580700.bin.GCF`
+    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26650700.bin.GCF`
 
     In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
@@ -94,15 +94,15 @@ This method cannot be used for the Home-Assistant addon and no current workaroun
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
     ConBee  
-    `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26350500.bin.GCF`
+    `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26370500.bin.GCF`
     
     ConBee II  
-    `sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x26580700.bin.GCF`
+    `sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x26650700.bin.GCF`
 
 5. [Optional] Update the deCONZ package as well.
 
-    `wget http://deconz.dresden-elektronik.de/ubuntu/beta/deconz-2.05.78-qt5.deb`<br>
-    `sudo dpkg -i deconz-2.05.78-qt5.deb`
+    `wget http://deconz.dresden-elektronik.de/ubuntu/beta/deconz-2.05.80-qt5.deb`<br>
+    `sudo dpkg -i deconz-2.05.80-qt5.deb`
 
 6. Start deCONZ again.<br>
 
@@ -140,7 +140,7 @@ This method cannot be used for the Home-Assistant addon and no current workaroun
 7. Update the firmware , use the COM port from previous command
 
     ConBee  
-    `GCFFlasher -d COM9 -f ../firmware/deCONZ_Rpi_0x26350500.bin.GCF`
+    `GCFFlasher -d COM9 -f ../firmware/deCONZ_Rpi_0x26370500.bin.GCF`
 
     ConBee II  
-    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26580700.bin.GCF`
+    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26650700.bin.GCF`
