@@ -50,16 +50,16 @@ This method cannot be used for the Home-Assistant addon and no current workaroun
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
     RaspBee  
-    `sudo GCFFlasher_internal -f deCONZ_Rpi_0x26370500.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -f deCONZ_Rpi_0x26370500.bin.GCF`
 
     RaspBee II   
     `sudo GCFFlasher_internal -t 60 -f deCONZ_RaspBeeII_0x26650700.bin.GCF`
 
     ConBee  
-    `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26370500.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26370500.bin.GCF`
 
     ConBee II  
-    `sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x26650700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26650700.bin.GCF`
 
 5. [Optional] Update the deCONZ package as well.
 
@@ -94,10 +94,10 @@ This method cannot be used for the Home-Assistant addon and no current workaroun
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
     ConBee  
-    `sudo GCFFlasher_internal -d 0 -f deCONZ_Rpi_0x26370500.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26370500.bin.GCF`
     
     ConBee II  
-    `sudo GCFFlasher_internal -d /dev/ttyACM0 -t 60 -f deCONZ_ConBeeII_0x26650700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26650700.bin.GCF`
 
 5. [Optional] Update the deCONZ package as well.
 
@@ -140,7 +140,7 @@ This method cannot be used for the Home-Assistant addon and no current workaroun
 7. Update the firmware , use the COM port from previous command
 
     ConBee  
-    `GCFFlasher -d COM9 -f ../firmware/deCONZ_Rpi_0x26370500.bin.GCF`
+    `GCFFlasher -d COM9 -t 60 -f ../firmware/deCONZ_Rpi_0x26370500.bin.GCF`
 
     ConBee II  
     `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26650700.bin.GCF`
