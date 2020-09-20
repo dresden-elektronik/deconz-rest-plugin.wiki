@@ -135,6 +135,8 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Develco  | MOSZB-130 motion sensor <sup>3</sup> | bdLlMTp            | [2011](../issues/2011)
 | Elko    | thermostat ESH Plus Super TR RF PH  | T*                 | [1291](../issues/1291)
 | Eurotronic | Spirit Zigbee smart thermostat   | T*                 | [1098](../issues/1098)
+| Feibit | SCA01ZB (FNB56-COS06FB1.7)           | Fblp               | [3168](../issues/3168)
+| Feibit | SGA01ZB (FNB56-GAS05FB1.4)           | Fblp               | [3169](../issues/3169)
 | Heiman  | HS1MS motion sensor                 | Mblp               |
 | Heiman  | HS1MS-E motion sensor               | Mblp               | [1974](../issues/1974)
 | Heiman  | HS1DS door/window sensor            | Oblp               |
@@ -145,11 +147,17 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Heiman  | HS1SA smoke sensor                  | Fblp               |
 | Heiman  | Siren <sup>1</sup>                  | Ablp               |
 | Hive    | Motion sensor                       | bTLM               | [2606](../issues/2606)
+| Hive    | Contact sensor                      | Obl                |
 | IKEA    | TRÅDFRI motion sensor               | Md                 |
 | iHorn   | Temperature and Humidity Sensor<sup>3&thinsp;</sup>     | bHT                | [2406](../issues/2406)
 | iris    | Contact Sensor v3 1116-S            | blOTp              | [2548](../issues/2548)
 | iris    | Motion Sensor v3 1117-S             | bHlMT              | [2460](../issues/2460)
 | Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
+| Konke   | Konke Kit Pro-BS Motion Sensor      | bTLM               |
+| Konke   | Konke Kit Pro-BS Motion Sensor ver.2 | bTLM              |
+| Konke   | Konke Kit Pro-FT Temp Humidity Sensor | Tb, Hb           |
+| Konke   | Konke Kit Pro-BS Temp Humidity Sensor ver.2 | Tb, Hb     |
+| Konke   | Konke Kit Pro-Door Entry Sensor     | Obl                |
 | Klik Aan Klik Uit | Temperature and Humidity Sensor ZTHS-100 | Tb, Hb             |
 | NYCE    | NCZ-3043-HA Ceiling motion Sensor   | MTHbl              | [548](../issues/548)
 | NYCE    | NCZ-3011-HA Contact sensor          | Obl                |
@@ -165,9 +173,13 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | SmartThings | motion sensor (motionv4) <sup>3</sup>| blMT            |
 | SmartThings | motion sensor 2014 (Centralite)| blMT            | [2529](../issues/2529)
 | SmartThings | Water Leak Sensor               | TWb                | [946](../issues/946)
+| Sonoff | SNZB-02                              | bHT                | [3037](../issues/3037)
+| Sonoff | SNZB-03                              | Mbl                | [2991](../issues/2991)
+| Sonoff | SNZB-04                              | Obl                | [3036](../issues/3036)
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
 | Trust   | ZCTS-808 door/window sensor         | Obl                |
 | Tuya / Blitzwolf| Temperature and Humidity Sensor TS0201 | bHT     | [2442](../issues/2442)
+| Tuya / Blitzwolf| BW-IS5 (TS0207) Water Sensor | bTW     | [3067](../issues/3067)
 | Tuya    | Gas Sensor TS0204                   | F                  | [2633](../issues/2633)
 | Tuyatec (OEM)| RH3040 motion sensor           | blM                |
 | Tuyatec (OEM)| RH3052 Temperature sensor      | bHT                |
@@ -220,7 +232,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | 9 | x009  | Tilt
 | 10 | x010 | Many press
 
-### Supported Wireless Switches
+### Supported (Wireless) Switches
 
 | Vendor                    | Name                                  | Events | Issues
 | ------------------------- | ------------------------------------- | -------|----------------
@@ -252,12 +264,15 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | IKEA                      | TRÅDFRI remote control<br>On/Off, Up, Down, Left, Right | <br>12, 123, 123, 123,  123  |
 | JUNG                      | Hand-held transmitter                 | 123, 123, 2, 2, 2, 2, 2, 2 |
 | JUNG                      | Transmitter module 4-gang             | 123, 123, 2, 2, 2, 2, 2, 2 |
-|Legrand Netatmo            | Wireless switch 1 Button (0 677 21)   | 13 | Need the gateway to unlock all feature, read [883](../issues/883)
+| Leedarson                 | 6A-RC-ZAB-H0                          |  | [2340](../issues/2340)
+| Legrand Netatmo           | Wireless switch 1 Button (0 677 21)   | 13 | Need the gateway to unlock all feature, read [883](../issues/883)
+| Linkind                   | ZS23000178                            |  | [2321](../issues/2321)
 | Lutron                    | Aurora<br>Button, RightTurn, LeftTurn  | <br> 1, 1, 1 | [2305](../issues/2305)
 | Müller Licht              | Tint remote control                   |    | [1209](../issues/1209)
 | Namron                    | 1CH K2 1-gang (4512701)               | | [3006](../issues/3006)
 | Namron                    | 1CH K4 2-gang (4512702)               | | [3006](../issues/3006)
 | Namron                    | 4CH K8 4-gang (4512703)               | | [2158](../issues/2158)
+| Namron                    | 4CH K8 4-gang (4512721)               | |
 | Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123 |
 | Philips                   | Hue Smart Button                      | 0123 |
 | Philips                   | Hue Tap<sup>2</sup>                   | custom<sup>1</sup> |
@@ -267,8 +282,10 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | ubisys                    | Switch S1                             | 123
 | ubisys                    | Switch S1-R, S2, S2-R                 | 123, 123
 | SmartThings               | Button                                | 124 | [993](../issues/993)
+| Sonoff                    | SNZB-01                               |  | [2990](../issues/2990)
 | Trust                     | ZYCT-202<br>On, Up, Down, Off         | 2, 13, 13, 2 |
 | Tuya                      | Curtain switch SM-SW101-ZC TS0302     | | [2999](../issues/2999)
+| Vimar                     | 14593 (Mains_Power_Outlet_V1.0)       | |
 | Xiaomi                    | Aqara smart cube                      | custom<sup>1</sup>  | [138](../issues/138)
 | Xiaomi                    | Aqara Opple 2-gang                    | 012345, 012345 | As of v2.05.75.<br>[2061](../issues/2061)
 | Xiaomi                    | Aqara Opple 4-gang                    | 012345, 012345, 012345, 012345 | As of v2.05.75.<br>[2061](../issues/2061)
@@ -278,8 +295,11 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Aqara smart wireless switch<br>[WXKG12LM](../wiki/Xiaomi-WXKG12LM) | 12347 |
 | Xiaomi                    | Aqara wall switch (single rocker)<br>[WXKG03LM 2016](../wiki/Xiaomi-WXKG03LM-2016)  | 2 |
 | Xiaomi                    | Aqara wall switch (single rocker)<br>[WXKG03LM 2018](../wiki/Xiaomi-WXKG03LM-2018)  | 124 | [811](../issues/811) [915](../issues/915)
+| Xiaomi                    | Aqara wall switch (single rocker) WXKG03LM 2020 (lumi.remote.b186acn02) | 124 |
+| Xiaomi                    | Aqara wall switch (single rocker) WS-USC03 (lumi.switch.b1naus01) | | [3083](../issues/3083)
 | Xiaomi                    | Aqara wall switch (double rocker)<br>[WXKG02LM 2016](../wiki/Xiaomi-WXKG02LM-2016)<br>Left, Right, Both | <br><br>2, 2, 2
 | Xiaomi                    | Aqara wall switch (double rocker)<br>[WXKG02LM 2018](../wiki/Xiaomi-WXKG02LM-2018)<br>Left, Right, Both | <br><br>124, 124, 124| [811](../issues/811)
+| Xiaomi                    | Aqara wall switch (double rocker) WXKG02LM 2020 (lumi.remote.b286acn02)<br>Left, Right, Both |<br><br>124, 124, 124 |
 | Xiaomi                    | Aqara wall switch (single rocker)<br>[QBKG11LM](../wiki/Xiaomi-Aqara-QBKG11LM) | 24|
 | Xiaomi                    | Aqara wall switch (double rocker)<br>[QBKG12LM](../wiki/Xiaomi-Aqara-QBKG12LM)<br>Left, Right, Both | <br><br>24, 24, 24|
 | Xiaomi                    | Mi smart home cube                    | custom<sup>1</sup> | [138](../issues/138)
@@ -334,6 +354,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Lifecontrol            | MCLH-03               | Cp, Pva         | [1541](../issues/1541)
 | MÜLLER-LICHT           | tint Smart Switch (404021) |            |
 | Niko                   | 170-33505             | C, Pva          | [2984](../issues/2984)
+| OBLO                   | SPW35Z-D0             | C, Pva          | [3159](../issues/3159)
 | OSRAM                  | Smart+ Plug           |                 |
 | Philips                | Hue Smart Plug LOM001 |                 |
 | Plugwise               | 160-01                | Cp              | [1167](../issues/1167)
@@ -371,25 +392,32 @@ The following smart plugs and switches are *proposed* for integration, for detai
 
 | Vendor  | Product            | Description  | Remark/Issues  
 | - | ---------------------- | --------- | -----------------
+|Axis    | Gear                  | Window Covering | [3057](../issues/3057)
+|Bitron  | 902010/29             | Siren        | [3092](../issues/3092)
 |Centralite | 3157100 family     | Thermostat   | [1601](../issues/1601)
+|Danalock| V3                    | Doorlock     | [520](../issues/520)
+|Danfoss | Ally                  | Thermostat   | [2983](../issues/2983)
 |eCozy      | Smart Heating Thermostat 1TST | Thermostat   | [2393](../issues/2393)
 |Elko    | ESH Plus Super TR RF PH  | Thermostat | [1291](../issues/1291)
 |Eurotronic    | Spirit ZigBee    | Thermostat    | [1098](../issues/1098)
 |Hive | TRV001    | Valve | [3049](../issues/3049)
 |Hive | SLR1b | Active Heating Receiver    |
 |Hive | SLR2 | Active Heating Receiver   | [2978](../issues/2978)
+|Hive | SLR2b | Active Heating Receiver   | [3234](../issues/3234)
 |Hive | SLT2 | Active heating Thermostat| [2979](../issues/2979)
 |IKEA     | FYRTUR and KADRILJ smart blinds | Window Covering | [1121](../issues/1121)
 |IKEA     | TRÅDFRI Signal Repeater  | Repeater| [1095](../issues/1095)
 |Keen Home     | Smart Vent    | Ventilation    | [269](../issues/269)
 |Legrand  | ( 0 677 26)  | Shutter switch | [883](../issues/883)
 |Sage     | Bell               | Doorbell     | [2755](../issues/2755)
+|Schlage  | Connect Smart Deadbolt B3468 | Doorlock     | [3060](../issues/3060)
 |Sercomm  | SZ-SRN12N          | Siren        | [2051](../issues/2051)
 |Sinope   | TH1123ZB           | Thermostat   | [2104](../issues/2104)
 |Sinope   | TH1124ZB           | Thermostat   | [2104](../issues/2104)
 |Sinope   | TH1300ZB           | Thermostat   | [1289](../issues/1289)
 |Stelpro  | ST218 Thermostat   | Thermostat   | [2307](../issues/2307)
 |Stelpro  | STZB402+ Thermostat | Thermostat  | [2945](../issues/2945)
+|Vimar    | 14594.0 (Window_Covering_v1.0) | Window Covering |
 |Xiaomi   | Aqara smart curtain motor | Window Covering |
 |Zen      | Zigbee thermostat  | Thermostat   | [1702](../issues/1702)
 
