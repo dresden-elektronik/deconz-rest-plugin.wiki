@@ -273,6 +273,8 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Namron                    | 1CH K4 2-gang (4512702)               | | [3006](../issues/3006)
 | Namron                    | 4CH K8 4-gang (4512703)               | | [2158](../issues/2158)
 | Namron                    | 4CH K8 4-gang (4512721)               | |
+| Osram / LEDVANCE          | Lightify / Smart+ Switch              | 123 |[2917](../issues/2917)|
+| Osram / LEDVANCE          | Lightify / Smart+ Switch mini         | 123 |[2917](../issues/2917)|
 | Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123 |
 | Philips                   | Hue Smart Button                      | 0123 |
 | Philips                   | Hue Tap<sup>2</sup>                   | custom<sup>1</sup> |
@@ -314,7 +316,7 @@ The following switches are *proposed* for integration, for details please refer 
 
 | Vendor          | Name                                  | Issues
 |-----------------|---------------------------------------|-----------------------
-| OSRAM           | 4x Button Remote Control              | [374](../issues/374)
+|                 |                                       | 
 
 ## Smart Plugs / In-Wall Switches / Power Meters
 
