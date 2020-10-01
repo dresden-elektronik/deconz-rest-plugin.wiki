@@ -39,13 +39,13 @@ This method cannot be used for the Home-Assistant addon and no current workaroun
 2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware?C=M;O=D) for the latest release and replace the filename accordingly.
 
     RaspBee and ConBee  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26370500.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26370500.bin.GCF`
 
     ConBee II  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26650700.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26650700.bin.GCF`
 
     RaspBee II  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26650700.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26650700.bin.GCF`
 
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
@@ -63,7 +63,7 @@ This method cannot be used for the Home-Assistant addon and no current workaroun
 
 5. [Optional] Update the deCONZ package as well.
 
-    `wget http://deconz.dresden-elektronik.de/raspbian/beta/deconz-latest-beta.deb`<br>
+    `wget https://deconz.dresden-elektronik.de/raspbian/beta/deconz-latest-beta.deb`<br>
     `sudo dpkg -i deconz-latest-beta.deb`
 
 6. Have deCONZ up and running again.<br>
@@ -80,10 +80,10 @@ This method cannot be used for the Home-Assistant addon and no current workaroun
 2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly.
 
     ConBee  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26370500.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26370500.bin.GCF`
 
     ConBee II  
-    `wget http://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26650700.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26650700.bin.GCF`
 
     In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
@@ -101,7 +101,7 @@ This method cannot be used for the Home-Assistant addon and no current workaroun
 
 5. [Optional] Update the deCONZ package as well.
 
-    `wget http://deconz.dresden-elektronik.de/ubuntu/beta/deconz-2.05.80-qt5.deb`<br>
+    `wget https://deconz.dresden-elektronik.de/ubuntu/beta/deconz-2.05.80-qt5.deb`<br>
     `sudo dpkg -i deconz-2.05.80-qt5.deb`
 
 6. Start deCONZ again.<br>
