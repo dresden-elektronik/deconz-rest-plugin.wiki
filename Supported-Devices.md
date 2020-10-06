@@ -1,4 +1,4 @@
-This page provides an overview of devices which are supported by the deCONZ REST API.  If you would like support for another ZigBee device, please see [Request Device Support](Request-Device-Support).
+This page provides an overview of devices which are supported by the deCONZ REST API.  If you would like support for another ZigBee device, please see [Request Device Support](Request-Device-Support). See also [Community Device Reports](Community-Device-Reports) for information about devices that are not officially supported.
 
 **Note** Some devices listed here are only visible in the REST-API but not shown in the Phoscon App yet.
 
