@@ -9,9 +9,14 @@ This page collects community reports for device support. A report here is just t
   * [Other supported devices](#other-supported-devices)
 
 ## Lights
-
+| Vendor  | Product            | Description  | Remark/Issues  
+| - | ---------------------- | --------- | -----------------
 ## Sensors
-
+| Vendor  | Product            | Description  | Remark/Issues  
+| - | ---------------------- | --------- | -----------------
 ## Wireless Switches
-
+| Vendor  | Product            | Description  | Remark/Issues  
+| - | ---------------------- | --------- | -----------------
 ## Smart Plugs / In-Wall Switches / Power Meters
+| Vendor  | Product            | Description  | Remark/Issues  
+| - | ---------------------- | --------- | -----------------
