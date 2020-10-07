@@ -21,4 +21,5 @@ This page collects community reports for device support. A report here is just t
 | - | ---------------------- | --------- | -----------------
 ## Smart Plugs / In-Wall Switches / Power Meters
 | Vendor  | Product            | Description  | Remark/Issues  
-| - | ---------------------- | --------- | -----------------
+| ------- | ------------------ | ------------ | -------------
+| tuya | QS-Zigbee-S04-2C-LN | 2 Gang Zigbee Switch Module | reported manufacturer Heiman, product TS0003, discovered as 2 'light' in phoscon, works as 2 'switch' in HA
