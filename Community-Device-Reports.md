@@ -10,7 +10,9 @@ This page collects community reports for device support. A report here is just t
 
 ## Lights
 | Vendor  | Product            | Description  | Remark/Issues  
-| - | ---------------------- | --------- | -----------------
+| ------- | ------------------ | ------------ | -----------------
+| 3A Smart Home DE | RGBW-LED-Strip-Controller (Model: LXT56-LS27LX1.7) | https://www.amazon.de/gp/product/B07XCWSZCS/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1 | Working out of the Box (CCT or Hue/Sat)
+
 ## Sensors
 | Vendor  | Product            | Description  | Remark/Issues  
 | - | ---------------------- | --------- | -----------------
