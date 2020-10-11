@@ -6,7 +6,7 @@ Assuming you run a pure Raspbian with no middleware requiring or taking care of 
 
 To write the output to a file, simply do:
 
-`/usr/bin/deCONZ --dbg-info=2 > debug`
+`/usr/bin/deCONZ --dbg-info=2 > debug.txt`
 
 You can add multiple switches, separated by a space.
 
