@@ -53,6 +53,11 @@ Available levels: `1`
 
 This switch allows debugging the processing of ZCLDB database, which is mainly represented by the general.xml file.
 
+### dbg-http
+Available levels: `1`
+
+This switch allows debugging the processing of http request..
+
 ### dbg-tlink
 Available levels: `1`
 
