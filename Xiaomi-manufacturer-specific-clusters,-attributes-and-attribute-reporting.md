@@ -260,6 +260,29 @@
 
 
 
+## Xiaomi Single Switch Module T1 with Neutral (lumi.switch.n0agl1)
+
+### Technical reporting details
+| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
+| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
+| 00F7      | FCC0                          | 1        | Octet String | 64                      |
+
+### Reported data
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 03 | 28 | Signed 8-bit integer | 17 | 23 | Device Temperature |
+| 05 | 21 | Unsigned 16-bit integer | 1200 | 18 | # of device boot sequences |
+| 08 | 21 | Unsigned 16-bit integer | 1402 | 532 | Unknown |
+| 09 | 21 | Unsigned 16-bit integer | 0001 | 256 | Unknown |
+| 0b | 20 | Unsigned 8-bit integer | 00 | 0 | Unknown |
+| 64 | 10 | Boolean | 00 | False | On/off |
+| 95 | 39 | Single precision | 00000000 | 0 | Current |
+| 96 | 39 | Single precision | 90391145 | 2323.59766 | Voltage |
+| 97 | 39 | Single precision | 00000000 | 0 | Consumption |
+| 98 | 39 | Single precision | 00000000 | 0 | Power |
+| 9a | 20 | Unsigned 8-bit integer | 00 | 0 | Unknown |
+
+
 
 
 <sup>1&thinsp;</sup> Suspected purpose
