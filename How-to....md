@@ -2,7 +2,7 @@
 
 This is an example how to read a device's basic cluster.
 * Press the most right bullet on the node to expand the available clusters (1).
-* Make sure you have selested the `cluster info` pane (3).
+* Make sure you have selested the `Cluster Info` pane (3).
 * Select the cluster of your choice (2) and scroll down to the `read` button (4) if required and press it.
 
 In case the device is a light sleeper, the attributes should be read after roughly 7 seconds without any further requirement of action (the node blinks blue first and then green). If the device is a deep sleeper (the node blinks red), you need to wake the device first. This is typically done e.g. by a brief press on the device's physical button or by triggering its function (move, open/close). **Please take note that the button must be pressed 1-2 seconds afterwards.**
