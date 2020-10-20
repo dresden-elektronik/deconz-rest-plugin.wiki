@@ -336,6 +336,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Vendor                 | Name                  | Measured Values | Issues
 |------------------------| ----------------------| ----------------|---------------------
 | Aurora                 | AOne Double Socket UK | Pva             | [2202](../issues/2202)
+| BlitzWolf              | SHP-13                | Cp              |
 | Bitron                 | 902010/25             | Cp              |
 | Bitron                 | 902010/26             |                 |
 | Climax                 | PSM-29ZBS             | Cp              |
