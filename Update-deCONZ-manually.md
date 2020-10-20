@@ -21,7 +21,7 @@ Please refer to the following guide, which describes how to update the firmware 
 
 https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
 
-This method cannot be used for the Home-Assistant add-on and no current workaround is known. 
+This method cannot be used for the Home-Assistant add-on and no current workaround is known. This also includes the button in Phoscon within the addon.
 
 ## Update in Raspbian
 
