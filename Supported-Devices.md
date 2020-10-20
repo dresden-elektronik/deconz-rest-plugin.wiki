@@ -336,7 +336,6 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Vendor                 | Name                  | Measured Values | Issues
 |------------------------| ----------------------| ----------------|---------------------
 | Aurora                 | AOne Double Socket UK | Pva             | [2202](../issues/2202)
-| BlitzWolf              | SHP-13                | Cp              |
 | Bitron                 | 902010/25             | Cp              |
 | Bitron                 | 902010/26             |                 |
 | Climax                 | PSM-29ZBS             | Cp              |
@@ -368,7 +367,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Samsung                | SmartThings 7A-PL-Z-J3 | C, P           | [2121](../issues/2121)
 | Samsung / Centralite   | Smart Outlet	(3200-Sgb)| Pva            | [819](../issues/819)
 | Sercomm / Telstra      | SZ-ESW01-AU Smart Plug | Cp, Pva        | [2496](../issues/2496)
-| Tuya / Blitzwolf       | TS0121                | C, Pva          | [2677](../issues/2677)
+| Tuya / Blitzwolf       | TS0121 (SHP-13)       | C, Pva          | [2677](../issues/2677)
 | ubisys                 | Control Unit C4, C4-R | Cp, Pva         |
 | ubisys                 | Dimmer D1, D1-R <sup>1</sup> | Cp, Pva  |
 | ubisys                 | Switch S1, S1-R       | Cp, Pva         |
