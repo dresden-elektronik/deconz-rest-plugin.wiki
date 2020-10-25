@@ -18,3 +18,5 @@ Is similar to 0xE9 but works over a complete route.
 ## 0xD0 No route to the receiver exists
 This appears usually when the receiver is powered off and is issued after a series of 0xE9 or 0xA7 codes.
 Note that routing is figured out and repaired automatically by all routing device.
+
+Further error codes not mentioned here can be looked up [here](https://zigbeealliance.org/wp-content/uploads/2019/11/docs-05-3474-21-0csg-zigbee-specification.pdf), chapter 2.2.9 - APS Sub-Layer Status Values, p. 61
