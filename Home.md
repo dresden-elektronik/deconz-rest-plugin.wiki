@@ -2,6 +2,7 @@ Welcome to the deconz-rest-plugin wiki!
 
 - [Backup & Restore](Backup-&-Restore)
 - [deCONZ for Dummies](deCONZ-for-Dummies)
+- [deCONZ debug flags/parameters](deCONZ-debug-flags)
 - [Enable core dumps on Raspbian](Enable-core-dumps-on-Raspbian)
 - [How to read Clusters](How-to-read-Clusters)
 - [Hue API Compatibility](Hue-API-Compatibility)
