@@ -279,7 +279,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Philips                   | Hue Smart Button                      | 0123 |
 | Philips                   | Hue Tap<sup>2</sup>                   | custom<sup>1</sup> |
 | RGBgenie                  | ZB-5121                               |     | [2732](../issues/2732)
-| ubisys                    | Control Unit C1, C1-R                 | 123, 123, 123, 123 |
+| ubisys                    | Control Unit C4, C4-R                 | 123, 123, 123, 123 |
 | ubisys                    | Dimmer D1, D1-R                       | 123, 123 |
 | ubisys                    | Switch S1                             | 123
 | ubisys                    | Switch S1-R, S2, S2-R                 | 123, 123
