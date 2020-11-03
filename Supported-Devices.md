@@ -261,7 +261,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | IKEA                      | TRÅDFRI dimmer<br>Hard RightTurn, RightTurn,<br>LeftTurn, Hard LeftTurn | <br>2, 2, <br>2, 2  |
 | IKEA                      | TRÅDFRI on/off switch                 | 123, 123    | [853](../issues/853) [779](../issues/779)
 | IKEA                      | TRÅDFRI open/close remote             | 23, 23    |
-| IKEA                      | TRÅDFRI remote control<br>On/Off, Up, Down, Left, Right | <br>12, 123, 123, 123,  123  |
+| IKEA                      | TRÅDFRI remote control<br>On/Off, Up, Down, Left, Right | <br>12, 123, 123, (1)2(3),  (1)2(3)  | There is a second operation mode which does not send the events 1 and 3 for Left and Right: [2618](../issues/2618), [176](https://github.com/dresden-elektronik/phoscon-app-beta/issues/176)
 | JUNG                      | Hand-held transmitter                 | 123, 123, 2, 2, 2, 2, 2, 2 |
 | JUNG                      | Transmitter module 4-gang             | 123, 123, 2, 2, 2, 2, 2, 2 |
 | Leedarson                 | 6A-RC-ZAB-H0                          |  | [2340](../issues/2340)
