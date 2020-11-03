@@ -79,7 +79,7 @@ Wired switches are reconized as light too.
 |SONOFF | BASICZBR3 | Zigbee on/off controller|[1950](../issues/1950)
 |SONOFF | S31 Lite zb | Smart Plug |
 |Sunricher | Micro Smart Dimmer | Dimmable light | [2829](../issues/2829)
-|Xiaomi| ZNLDP12LM | Color temperature light | [1057](../issues/1057)
+|Xiaomi| ZNLDP12LM | Color temperature light | [1057](../issues/1057), [3442 (no Color Temperature in a Scene)](../issues/3442)
 |Yagusmart | TS0011 | No Neutral Wire Required. | |
 
 ## Sensors
