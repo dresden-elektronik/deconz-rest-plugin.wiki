@@ -50,6 +50,7 @@ Download-URL (Test/Beta-Version): http://fw.test.ota.homesmart.ikea.net/feed/ver
 | tradfri_switch_basic         | 0x11C2 4546  | TRÅDFRI wireless dimmer (ICTC-G-1)        | 2.3.028                |
 | tradfri_motion_sensor        | 0x11C4 4548  | TRÅDFRI motion sensor (E1525)             | 1.2.214                |
 | tradfri_onoff_shortcut_contr | 0x11C5 4549  | TRÅDFRI on/off switch (E1743)             | 2.2.010                |
+| tradfri_shortcut_button      | 0x11C6 4550  | TRADFRI SHORTCUT Button (E1812)           | 2.3.015                | 
 | tradfri_motion_sensor_2      | 0x11C8 4552  | TRÅDFRI motion sensor (E1525)             | 2.0.022                |
 | tradfri_dimmer               | 0x11CA 4554  | SYMFONISK Sound Controller (E1744)        | 2.1.024                |
 | tradfri_light_basic          | 0x2101 8449  | TRÅDFRI bulb E27 opal 1000lm (LED1622G12E27EU)| 1.2.214                |
