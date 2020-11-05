@@ -33,7 +33,7 @@ Download-URL: https://update.ledvance.com/firmware-overview
 | Plug 01         | 0x0027     | On/Off plug | V1.05.09               | ✅              |
 | Surface Light W �C | 0x0009     | Osram Lightify Surface Light W28 | V1.05.10 | ✅        |
 
-## Ikea
+## IKEA
 
 Manufacturer code: **0x117C**
 
