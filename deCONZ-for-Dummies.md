@@ -43,7 +43,7 @@ Plugin | Description | O | B
 [REST API plugin](https://github.com/dresden-elektronik/deconz-rest-plugin) | Gateway providing the [REST API](http://dresden-elektronik.github.io/deconz-rest-doc/) to Zigbee devices. | Y | Y
 [STD OTAU plugin](https://github.com/dresden-elektronik/deconz-ota-plugin) | Over-the-Air-Upgrade (OTAU) server. | Y | Y
 Signal Monitor Plugin | Test signal strength. | N | Y
-[Basic APS plugin](https://github.com/dresden-elektronik/basic-aps-plugin) | Example for plugin developers, showing the use of the C++ interface. | Y | N
+[Basic APS plugin](https://github.com/dresden-elektronik/basic-aps-plugin) | Example for plugin developers, showing the use of the deCONZ C++ API. | Y | N
 [CLI plugin](https://github.com/ma-ca/deconz-cli-plugin) | Gateway providing a command-line interface to Zigbee devices. | Y | N
 [XBee plugin](https://github.com/ebaauw/deconz-xbee-plugin) | Experimental support for the [XBee](https://www.digi.com/products/embedded-systems/digi-xbee). | Y | N
 
