@@ -1,6 +1,8 @@
 deCONZ can generate quite a lot of different debug output depending on the individual needs and requirements. This overview is intended to briefly explain what kind of information the individual switches provide and what available levels they have.
 
-Assuming you run a pure Raspbian with no middleware requiring or taking care of any deCONZ configuration, the switches can be used as follows:
+**Note:** Starting with v2.5.88 debug logs can be enabled and shown directly in the deCONZ UI via **Help &rarr; Debug view** on Windows and Linux.
+
+Alternatively debug logs can be enabled on the command line assuming you run a pure Raspbian or Ubuntu with no middleware requiring or taking care of any deCONZ configuration, the switches can be used as follows:
 
 `/usr/bin/deCONZ --dbg-info=2`
 
