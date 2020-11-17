@@ -48,7 +48,7 @@ Signal Monitor Plugin | Test signal strength. | N | Y
 [XBee plugin](https://github.com/ebaauw/deconz-xbee-plugin) | Experimental support for the [XBee](https://www.digi.com/products/embedded-systems/digi-xbee). | Y | N
 
 Technically, these plugins are shared libraries, loaded by the deCONZ core programme on startup.
-They communicate with the core programme using the [C++ interface](https://phoscon.de/deconz-cpp).
+They communicate with the core programme using the [deCONZ C++ API](https://phoscon.de/deconz-cpp).
 The header files for this interface do contain in-line documentation.
 These are installed to `/usr/include/deconz` by the `deconz-dev` package.
 
