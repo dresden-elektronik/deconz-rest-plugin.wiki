@@ -77,7 +77,5 @@ The switch further provides two on/off lights which are controlled by the physic
 | 2001  | Right   | long press    |
 | 2002  | Right   | single press  |
 | 2004  | Right   | double press  |
-| 3001  | Both    | long press    |
 | 3002  | Both    | single press  |
-| 3004  | Both    | double press  |
 
