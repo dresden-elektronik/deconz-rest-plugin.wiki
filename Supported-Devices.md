@@ -190,6 +190,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Wattle  | ZHMS101 magnetic sensor             | blOTp              | [1667](../issues/1667)
 | WAXMAN  | LeakSMART v2                        | bTW                | [2701](../issues/2701)
 | Xiaomi  | Aqara motion sensor                 | Mbt, Lbt           |
+| Xiaomi  | Aqara water leakage sensor          | Wbt                |
 | Xiaomi  | Aqara weather sensor                | Tb, Hb, Pb         |
 | Xiaomi  | Aqara door/window sensor            | Obt                |
 | Xiaomi  | Aqara vibration sensor              | Vbt                | [748](../issues/748)
