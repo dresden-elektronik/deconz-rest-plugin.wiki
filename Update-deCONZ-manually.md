@@ -42,10 +42,10 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26390500.bin.GCF`
 
     ConBee II  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26660700.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26680700.bin.GCF`
 
     RaspBee II  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26660700.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26680700.bin.GCF`
 
 4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
 
@@ -53,13 +53,13 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `sudo GCFFlasher_internal -t 60 -f deCONZ_Rpi_0x26390500.bin.GCF`
 
     RaspBee II   
-    `sudo GCFFlasher_internal -t 60 -f deCONZ_RaspBeeII_0x26660700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -f deCONZ_RaspBeeII_0x26680700.bin.GCF`
 
     ConBee  
     `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26390500.bin.GCF`
 
     ConBee II  
-    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26660700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26680700.bin.GCF`
 
     In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
@@ -89,7 +89,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26390500.bin.GCF`
 
     ConBee II  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26660700.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26680700.bin.GCF`
 
     In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
@@ -103,7 +103,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26390500.bin.GCF`
     
     ConBee II  
-    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26660700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26680700.bin.GCF`
 
 5. [Optional] Update the deCONZ package as well.
 
@@ -150,4 +150,4 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `GCFFlasher -d COM9 -t 60 -f ../firmware/deCONZ_Rpi_0x26390500.bin.GCF`
 
     ConBee II  
-    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26660700.bin.GCF`
+    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26680700.bin.GCF`
