@@ -18,13 +18,13 @@
 | 0100      | Unsigned 8-bit integer  | rw     | Unknown                  |
 | 0200      | Unsigned 8-bit integer  | rw     | Unknown                  |
 | 0201      | Boolean                 | rw     | Restore Power on Outage  |
-| 0202      | Boolean                 | rw     | Auto-off after 20m below 2W|
+| 0202      | Boolean                 | rw     | Auto-off after 20m below 2W |
 | 0203      | Boolean                 | rw     | Device LED off           |
-| 0204      | Single precision        | rw     | Unknown                  |
+| 0204      | Single precision        | rw     | Min. Power Change for Report (W) |
 | 0205      | Unsigned 8-bit integer  | rw     | Unknown                  |
-| 0206      | Single precision        | rw     | Unknown                  |
+| 0206      | Single precision        | rw     | Power Threshold for Auto-off |
 | 0207      | Boolean                 | r      | Consumer connected       |
-| 020B      | Single precision        | rw     | Max. Load exceeded at (in W)<sup>1&thinsp;</sup> |
+| 020B      | Single precision        | rw     | Max. Load exceeded at (in W) |
 | F000      | Unsigned 8-bit integer  | rw     | Unknown                  |
 | FFFD      | Unsigned 16-bit integer | rw     | Unknown                  |
 
