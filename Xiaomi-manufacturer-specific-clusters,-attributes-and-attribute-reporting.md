@@ -2,6 +2,12 @@
 
 | Attribute | Data type               | Access | Description              |
 | --------- | ----------------------- | ------ | ------------------------ |
+| 0002      | Unsigned 16-bit integer | rw     | Power outages            |
+| 0003      | 8-bit Enumeration       | rw     | Unknown                  |
+| 0006      | Octed String            | rw     | Unknown                  |
+| 0007      | Octed String            | rw     | Unknown                  |
+| 0008      | Octed String            | w      | Unknown                  |
+| 0009      | Unsigned 8-bit integer  | rw     | Switch mode for Opple    |
 | 00F3      | Unsigned 8-bit integer  | rw     | Unknown                  |
 | 00F5      | Unsigned 32-bit integer | rw     | Unknown                  |
 | 00F6      | Unsigned 16-bit integer | rw     | Reporting Interval       |
@@ -42,6 +48,29 @@
 | 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Unknown |
 | 64 | 10 | Boolean | 01 | True | Open/closed |
 
+
+
+
+## Xiaomi Aqara door sensor  (lumi.sensor_motion.aq2)
+
+
+
+### Technical reporting details
+| Attribute | (Manufacturer specific) Cluster | Endpoint | Data type        | Typical length in bytes |
+| --------- | ------------------------------- | -------- | ---------------- | ----------------------- |
+| FF01      | 0000                            | 1        | Character String | 33                      |
+
+### Reported data
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 01 | 21 | Unsigned 16-bit integer | d10b | 3025 | Battery |
+| 03 | 28 | Signed 8-bit integer | 15 | 21 | Device temperature |
+| 04 | 21 | Unsigned 16-bit integer | a813 | 5032 | Unknown |
+| 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB |
+| 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI |
+| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Unknown |
+| 64 | 10 | Boolean | 01 | True | On/off |
+| 0b | 21 | Unsigned 16-bit integer | 0700 | 7 | Light level |
 
 
 
@@ -222,7 +251,7 @@
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
 | -------- | --------------- | --------- | ----------- | ----- | ----------- |
 | 03 | 28 | Signed 8-bit integer | 14 | 20 | Device Temperature |
-| 05 | 21 | Unsigned 16-bit integer | 1200 | 18 | # of device boot sequences |
+| 05 | 21 | Unsigned 16-bit integer | 1200 | 18 | Power outages |
 | 07 | 27 | Unsigned 64-bit integer | 0000000000000000 | 0 | |
 | 08 | 21 | Unsigned 16-bit integer | 1601 | 278 | Unknown |
 | 09 | 21 | Unsigned 16-bit integer | 0102 | 513 | Unknown |
@@ -233,7 +262,7 @@
 | 97 | 39 | Single precision | 5b584941 | 12.5840712 | Consumption |
 | 98 | 39 | Single precision | 19043640 | 2.844 | Power |
 | 9a | 20 | Unsigned 8-bit integer | 00 | 0 | Unknown |
-| 9b | 10 | Boolean | 01 | True | Unknown |
+| 9b | 10 | Boolean | 01 | True | Consumer connected |
 
 
 
@@ -271,7 +300,7 @@
 | Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
 | -------- | --------------- | --------- | ----------- | ----- | ----------- |
 | 03 | 28 | Signed 8-bit integer | 17 | 23 | Device Temperature |
-| 05 | 21 | Unsigned 16-bit integer | 1200 | 18 | # of device boot sequences |
+| 05 | 21 | Unsigned 16-bit integer | 1200 | 18 | Power outages |
 | 08 | 21 | Unsigned 16-bit integer | 1402 | 532 | Unknown |
 | 09 | 21 | Unsigned 16-bit integer | 0001 | 256 | Unknown |
 | 0b | 20 | Unsigned 8-bit integer | 00 | 0 | Unknown |
