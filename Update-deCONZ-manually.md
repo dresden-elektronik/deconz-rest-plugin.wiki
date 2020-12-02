@@ -69,7 +69,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
 
 5. [Optional] Update the deCONZ package as well.
 
-    `wget -N https://deconz.dresden-elektronik.de/raspbian/beta/deconz-latest-beta.deb`<br>
+    `wget -O deconz-latest-beta.deb https://deconz.dresden-elektronik.de/raspbian/beta/deconz-latest-beta.deb`<br>
     `sudo dpkg -i deconz-latest-beta.deb`
 
 6. Have deCONZ up and running again.<br>
