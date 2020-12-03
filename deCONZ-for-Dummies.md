@@ -18,7 +18,7 @@ Note that the deCONZ core is **not** open source.
 ## Radio Device
 deCONZ uses a [RaspBee](https://phoscon.de/en/raspbee), [ConBee](https://phoscon.de/en/conbee), [ConBee II](https://phoscon.de/en/conbee2), or [RaspBee II](https://phoscon.de/en/raspbee2) as Zigbee radio device.
 The radio device provides the Zigbee coordinator function in firmware; deCONZ provides the Zigbee application on top of that.
-The ConBee and ConBee II provide a USB serial port for communication; the RaspBee and RaspBee II connect to the serial port on the Raspberry Pi using GPIO pins.
+The ConBee and ConBee II provide a USB serial port for communication; the RaspBee and RaspBee II connect to the serial port on the Raspberry Pi using [GPIO pins](https://pinout.xyz/pinout/raspbee).
 deCONZ communicates with the radio device over the [serial protocol](https://github.com/dresden-elektronik/deconz-serial-protocol).
 
 Note that deCONZ needs to have permissions to access the serial port.
