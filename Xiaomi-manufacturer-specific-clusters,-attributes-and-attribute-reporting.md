@@ -45,7 +45,7 @@
 | 04 | 21 | Unsigned 16-bit integer | a813 | 5032 | Unknown |
 | 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB |
 | 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI |
-| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Unknown |
+| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Parent NWK |
 | 64 | 10 | Boolean | 01 | True | Open/closed |
 
 
@@ -68,7 +68,7 @@
 | 04 | 21 | Unsigned 16-bit integer | a813 | 5032 | Unknown |
 | 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB |
 | 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI |
-| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Unknown |
+| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Parent NWK |
 | 64 | 10 | Boolean | 01 | True | On/off |
 | 0b | 21 | Unsigned 16-bit integer | 0700 | 7 | Light level |
 
@@ -115,7 +115,7 @@
 | 04 | 21 | Unsigned 16-bit integer | a813 | 5032 | Unknown |
 | 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB<sup>1&thinsp;</sup> |
 | 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
-| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Unknown |
+| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Parent NWK |
 
 
 
@@ -139,7 +139,7 @@
 | 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB<sup>1&thinsp;</sup> |
 | 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
 | 08 | 21 | Unsigned 16-bit integer | 0402 | 516 | Unknown |
-| 0a | 21 | Unsigned 16-bit integer | 1e67 | 26398 | Unknown |
+| 0a | 21 | Unsigned 16-bit integer | 1e67 | 26398 | Parent NWK |
 
 
 
@@ -160,7 +160,7 @@
 | 04 | 21 | Unsigned 16-bit integer | a843 | 17320 | Unknown |
 | 05 | 21 | Unsigned 16-bit integer | 2b00 | 43 | RSSI dB<sup>1&thinsp;</sup> |
 | 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
-| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Unknown |
+| 0a | 21 | Unsigned 16-bit integer | c96b | 27593 | Parent NWK |
 | 64 | 29 | Signed 16-bit integer | b001 | 432 | Temperature |
 | 65 | 21 | Unsigned 16-bit integer | f719 | 6647 | Humidity |
 | 66 | 2b | Signed 32-bit integer | 4a8f0100 | 102218 | Pressure |
@@ -186,7 +186,7 @@
 | 04 | 21 | Unsigned 16-bit integer | a843 | 17320 | Unknown |
 | 05 | 21 | Unsigned 16-bit integer | 2b00 | 43 | RSSI dB<sup>1&thinsp;</sup> |
 | 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
-| 0a | 21 | Unsigned 16-bit integer | a900 | 169 | Unknown |
+| 0a | 21 | Unsigned 16-bit integer | a900 | 169 | Parent NWK |
 | 97 | 21 | Unsigned 16-bit integer | 0000 | 0 | Gesture counter<sup>1&thinsp;</sup> |
 | 98 | 21 | Unsigned 16-bit integer | 0c08 | 2060 | Gesture counter<sup>1&thinsp;</sup> |
 | 99 | 21 | Unsigned 16-bit integer | bb07 | 1979 | Gesture counter<sup>1&thinsp;</sup> |
@@ -235,7 +235,7 @@
 | 05 | 21 | Unsigned 16-bit integer | a200 | 162 | RSSI dB<sup>1&thinsp;</sup> |
 | 06 | 24 | Unsigned 40-bit integer | 0300000000 |   | LQI<sup>1&thinsp;</sup> |
 | 08 | 21 | Unsigned 16-bit integer | 0803 | 776 | Unknown |
-| 0a | 21 | Unsigned 16-bit integer | 0000 | 0 | Unknown |
+| 0a | 21 | Unsigned 16-bit integer | 0000 | 0 | Parent NWK |
 | 98 | 21 | Unsigned 16-bit integer | 2800 | 40 | Unknown counter<sup>1&thinsp;</sup> |
 | 99 | 21 | Unsigned 16-bit integer | 7400 | 116 | Unknown counter<sup>1&thinsp;</sup> |
 | 9a | 25 | Unsigned 48-bit integer | 8000fffbb300 |  | Unknown |
@@ -283,7 +283,7 @@
 | 04 | 21 | Unsigned 16-bit integer | a801 | 424 | Unknown |
 | 05 | 21 | Unsigned 16-bit integer | 1200 | 18 | # of device boot sequences |
 | 08 | 21 | Unsigned 16-bit integer | 1101 | 273 | Unknown |
-| 0a | 21 | Unsigned 16-bit integer | 0000 | 0 | Unknown |
+| 0a | 21 | Unsigned 16-bit integer | 0000 | 0 | Parent NWK |
 | 0c | 20 | Unsigned 8-bit integer | 01 | 1 | Unknown |
 | 64 | 10 | Boolean | 01 | True | on/off |
 
