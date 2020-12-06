@@ -55,7 +55,7 @@ Wired switches are reconized as light too.
 |LEDVANCE SMART+ | Adjustable White 15" Flush Mount Fixture | Color temperature light |
 |Legrand Netatmo | Switch without neutral (0 677 71)| Dimmable light  | Need the gateway to unlock all feature, read [883](../issues/883)
 |Legrand Netatmo | Micro module (0 648 88) | On/Off switch  |
-| LIDL/Melinera | Xmas light strip | Color dimmable light | See https://github.com/dresden-elektronik/deconz-rest-plugin/issues/3716#issuecomment-735467996.
+| LIDL/Melinera | Xmas light strip | Color dimmable light | See [3716](https://github.com/dresden-elektronik/deconz-rest-plugin/issues/3716#issuecomment-735467996).
 |Müller Licht tint | Dimming Retro 470 lm E27 | Dimmable light |
 |Müller Licht tint | White 806 lm  E27 | Color temperature light |
 |Müller Licht tint | Dimming 806 lm E27 | Dimmable light |
