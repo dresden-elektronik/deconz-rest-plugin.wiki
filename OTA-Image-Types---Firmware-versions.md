@@ -47,7 +47,7 @@ Download-URL (Test/Beta-Version): http://fw.test.ota.homesmart.ikea.net/feed/ver
 |------------------------------|--------------|-------------------------------------------|------------------------|
 | tradfri_control_outlet       | 0x1101 4353  | TRÅDFRI control outlet (E1603)            | 2.0.024 ✅             |
 | tradfri_signal_repeater      | 0x1102 4354  | TRÅDFRI signal-repeater (E1746)           | 2.2.005 ✅             |
-| tradfri_ NA *1               | 0x1103 4355  | KNYCKLAN Receiver (E1842)                 | 2.3.024 *1             |
+| tradfri_ NA *1               | 0x1103 4355  | KNYCKLAN Receiver (E1842)                 | 2.3.024 ⭕ *1          |
 | tradfri_connected_blind      | 0x1187 4487  | TRÅDFRI KADRILJ roller blind (E1752-140)  | 2.2.009 ✅             |
 | tradfri_controller           | 0x11C1 4545  | TRADFRI remote control (E1524)            | 2.3.014 ✅             |
 | tradfri_switch_basic         | 0x11C2 4546  | TRÅDFRI wireless dimmer (ICTC-G-1)        | 2.3.028 ✅             |
@@ -55,7 +55,7 @@ Download-URL (Test/Beta-Version): http://fw.test.ota.homesmart.ikea.net/feed/ver
 | tradfri_onoff_shortcut_contr | 0x11C5 4549  | TRÅDFRI on/off switch (E1743)             | 2.2.010 ✅             |
 | tradfri_shortcut_button      | 0x11C6 4550  | TRADFRI SHORTCUT Button (E1812)           | 2.3.015 ✅             | 
 | tradfri_motion_sensor_2      | 0x11C8 4552  | TRÅDFRI motion sensor (E1525)             | 2.0.022 ✅             |
-| tradfri_ NA *1               | 0x11C9 4553  | KNYCKLAN Open/Close remote (E1841)        | 2.3.019 *1             |
+| tradfri_ NA *1               | 0x11C9 4553  | KNYCKLAN Open/Close remote (E1841)        | 2.3.019 ⭕ *1          |
 | tradfri_dimmer               | 0x11CA 4554  | SYMFONISK Sound Controller (E1744)        | 2.1.024 ✅             |
 | tradfri_light_basic          | 0x2101 8449  | TRÅDFRI bulb E27 opal 1000lm (LED1622G12E27EU)| 1.2.214 ✅         |
 | tradfri_bulb_ws              | 0x2201 8705  | TRADFRI bulb E14 WS opal 400lm            | 2.3.050 ✅             |
@@ -72,7 +72,7 @@ Download-URL (Test/Beta-Version): http://fw.test.ota.homesmart.ikea.net/feed/ver
 | tradfri_cv_cct_unified       | 0x4206 16902 | FLOALT panel WS 30x30 (FLOALT NA)         | 2.3.050 ✅             |
 
 ✅ = OTA updating is working in deCONZ.   
-*1 = Device is known but no OTA is yet released and all information is not revealed.
+⭕ *1 = Device is known but no OTA is yet released and all information is not revealed.
 
 ## dresden elektronik
 
