@@ -71,7 +71,8 @@ Download-URL (Test/Beta-Version): http://fw.test.ota.homesmart.ikea.net/feed/ver
 | tradfri_sy5882_unified       | 0x4205 16901 | FLOALT panel WS 30x30 (FLOALT NA)         | 2.3.050 ✅             |
 | tradfri_cv_cct_unified       | 0x4206 16902 | FLOALT panel WS 30x30 (FLOALT NA)         | 2.3.050 ✅             |
 
-✅ = OTA updating is working in deCONZ. *1 = Device is known but no OTA is yet released and all information is not revealed.
+✅ = OTA updating is working in deCONZ.   
+*1 = Device is known but no OTA is yet released and all information is not revealed.
 
 ## dresden elektronik
 
