@@ -35,8 +35,6 @@ Download-URL: https://update.ledvance.com/firmware-overview
 
 ## IKEA
 
-## IKEA
-
 Manufacturer code: **0x117C**
 
 Download-URL: http://fw.ota.homesmart.ikea.net/feed/version_info.json
