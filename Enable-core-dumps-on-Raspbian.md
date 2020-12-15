@@ -100,3 +100,12 @@ drwxrwxrwt  2 root root    4096 Sep 23 16:36 ./
 drwxr-xr-x 45 root root    4096 Apr 25 19:18 ../
 -rw-------  1 pi   pi   2407701 Sep 23 16:30 core-deCONZ-sig6-user1000-group1000-pid17835-time1537713059.gz
 ```
+
+#### 8. Obtaining a Stack Trace
+To obtain a stack trace, run `gdb` and issue the `bt` command at the `(gdb)` prompt:
+```
+$ gdb /usr/bin/deCONZ /var/lib/coredumps/core-deCONZ-sig6-user1000-group1000-pid17835-time1537713059
+...
+(gdb) bt
+...
+```
