@@ -119,7 +119,11 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
 
 1. Close deCONZ if it is running
 
-2. Open the deCONZ installation folder in Windows Explorer 
+
+2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly. 
+
+
+3. Open the deCONZ installation folder in Windows Explorer 
 
    If deCONZ is installed in your user profile, like `C:\Users\bob\AppData\Local\deCONZ`, 
    you can quickly open the folder with the command prompt:
@@ -133,18 +137,18 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
    If the folder doesn't exist deCONZ is probably installed in: `C:\Program Files (x86)\deCONZ\bin`, 
    navigate here in Windows Explorer.
 
-3. Open a command prompt in the `deCONZ/bin` folder
+4. Open a command prompt in the `deCONZ/bin` folder
    In Windows Explorer <kbd>Shift</kbd>+<kbd>Right Click</kbd> in a free area of the `bin` folder and select "Open command window here" from the context menu.  In new versions of Windows 10, select "Open PowerShell window here" - if using Powershell, you will need to add a `.\` before every command.
 **Make sure to run the PowerShell or CMD window as Administrator!**
 
-4. Unplug the ConBee or ConBee II for 10 seconds
+5. Unplug the ConBee or ConBee II for 10 seconds
 
-5. Plug the ConBee or ConBee II in again and wait 10 seconds
+6. Plug the ConBee or ConBee II in again and wait 10 seconds
 
-6. List all available devices and their COM ports
+7. List all available devices and their COM ports
    `GCFFlasher -l`
 
-7. Update the firmware , use the COM port from previous command
+8. Update the firmware , use the COM port from previous command
 
     ConBee  
     `GCFFlasher -d COM9 -t 60 -f ../firmware/deCONZ_Rpi_0x26390500.bin.GCF`
