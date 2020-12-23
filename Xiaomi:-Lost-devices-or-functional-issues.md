@@ -1,5 +1,7 @@
 The below may resolve Xiaomi devices/sensors getting lost after deconz restart OR sensors not working properly due to an incomplete node descriptor.
 
+**Also, you will most likely need 2 persons for that depending on the sensor's location: one continuously pushing the button on the device, the other one doing the required steps in deconz GUI.**
+
 ## Pairing sensor again to show the node in deCONZ GUI
 
 1. Open the Phoscon App → Menu → Sensors;
