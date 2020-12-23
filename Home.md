@@ -15,4 +15,4 @@ Welcome to the deconz-rest-plugin wiki!
 - [Zigbee Error Codes in the Log](Zigbee-Error-Codes-in-the-Log)
 - [64-bit RPi Ubuntu/Debian HOWTO](deCONZ-on-Arm64-aarch64-Ubuntu-Focal,-Debian-Stretch.)
 - [OTA-Image-Types/Firmware-versions](OTA-Image-Types---Firmware-versions)
-- [Xiaomi: Lost devices or functional issues](Xiaomi:-Lost-devices-or-functional-issues)
+- [Xiaomi: Lost devices or functional issues](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Xiaomi:-Lost-devices-or-functional-issues)
