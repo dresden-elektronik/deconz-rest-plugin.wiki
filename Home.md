@@ -11,6 +11,7 @@ Welcome to the deconz-rest-plugin wiki!
 - [Pairing Devices](Pairing-Devices)
 - [Request Device Support](Request-Device-Support)
 - [Supported Devices](Supported-Devices)
+- [Source Routing](Source-Routing)
 - [Update deCONZ manually](Update-deCONZ-manually)
 - [Zigbee Error Codes in the Log](Zigbee-Error-Codes-in-the-Log)
 - [64-bit RPi Ubuntu/Debian HOWTO](deCONZ-on-Arm64-aarch64-Ubuntu-Focal,-Debian-Stretch.)
