@@ -116,7 +116,10 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `sudo systemctl start deconz-gui` (GUI version)
 
 ## Update in Windows
+### Precautions when no ConBee related software is installed
+The ConBee Stick II can be updated even without the installed deCONZ / Phoscon Software. But keep in mind you have to download the the 32bit [VCP DDrivers](https://www.ftdichip.com/Drivers/VCP.htm), extract the file `ftd2xx.dll` and put in in the same directory as the GCFFlasher. As of time of writing the version [2.12.28](https://www.ftdichip.com/Drivers/CDM/CDM%20v2.12.28%20WHQL%20Certified.zip) works perfect. The needed GCFFlasher can be downloaded here: http://deconz.dresden-elektronik.de/win/
 
+### Update on a system where deCONZ is already installed.
 1. Close deCONZ if it is running
 
 
@@ -147,6 +150,13 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
 
 7. List all available devices and their COM ports
    `GCFFlasher -l`
+```
+GCFFlasher V3_10 (c) dresden elektronik ingenieurtechnik gmbh
+Path             | Vendor | Product | Serial     | Type
+-----------------+--------+---------+------------+-------
+\\.\COM7         | 0x1CF1 | 0x0030  | DE214xxxx  | ConBee II
+```
+  **Do not proceed, if there is no ConBee Stick listed here!**
 
 8. Update the firmware , use the COM port from previous command
 
@@ -155,3 +165,13 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
 
     ConBee II  
     `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26680700.bin.GCF`
+
+9. Sample Output in Windows
+```GCFFlasher V3_10 (c) dresden elektronik ingenieurtechnik gmbh
+Reboot device COM7 (ConBee II)
+deCONZ firmware version 264A0700
+action: update firmware after 7166 ms
+flashing 164373 bytes: |==============================|
+verify: .
+SUCCESS
+Wait 10 seconds until application starts```
