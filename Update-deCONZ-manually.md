@@ -61,7 +61,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     ConBee II  
     `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26680700.bin.GCF`
 
-    You may run GCFFlasher with the additional parameter `-x 0` for verbose logging. In case manual flashing ConBee II fails with an error message similar to:  
+    You may run GCFFlasher with the additional parameter `-x 3` for verbose logging. In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
 
     please use the following command before starting the update:  
