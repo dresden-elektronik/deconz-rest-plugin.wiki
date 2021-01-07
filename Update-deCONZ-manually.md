@@ -47,7 +47,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     RaspBee II  
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26690700.bin.GCF`
 
-4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
+4. Flash deCONZ firmware. Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
 
     RaspBee  
     `sudo GCFFlasher_internal -t 60 -f deCONZ_Rpi_0x26390500.bin.GCF`
@@ -61,7 +61,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     ConBee II  
     `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26680700.bin.GCF`
 
-    In case manual flashing ConBee II fails with an error message similar to:  
+    You may run GCFFlasher with the additional parameter `-x 0` for verbose logging. In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
 
     please use the following command before starting the update:  
@@ -97,7 +97,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     please use the following command before starting the update:  
     `sudo systemctl stop ModemManager`.
 
-4. Flash deCONZ firmware. Change the filename according to your download in step 2.<br>
+4. Flash deCONZ firmware. Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
 
     ConBee  
     `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26390500.bin.GCF`
