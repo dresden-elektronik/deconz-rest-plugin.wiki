@@ -10,7 +10,8 @@ To write the output to a file, simply do:
 
 `/usr/bin/deCONZ --dbg-info=2 > debug.txt`
 
-You can add multiple switches, separated by a space.
+You can add multiple switches, separated by a space.   
+And if you are using the headless mode, don't forget to add `-platform minimal` to the command line
 
 # Available debug switches
 
