@@ -56,6 +56,13 @@ Wired switches are reconized as light too.
 |Legrand Netatmo | Switch without neutral (0 677 71)| Dimmable light  | Need the gateway to unlock all feature, read [883](../issues/883)
 |Legrand Netatmo | Micro module (0 648 88) | On/Off switch  |
 | LIDL/Melinera | Xmas light strip | Color dimmable light | See [3716](https://github.com/dresden-elektronik/deconz-rest-plugin/issues/3716#issuecomment-735467996).
+|LIDL (Livarno Lux) | HG06492C CT Light (E27) |   |
+|LIDL (Livarno Lux) | HG06106C RGB Light (E27) |   |
+|LIDL (Livarno Lux) | HG06492A CT Light (GU10) |   |
+|LIDL (Livarno Lux) | HG06106A RGB Light (GU10) |   |
+|LIDL (Livarno Lux) | HG06492B CT Light (E14) |   |
+|LIDL (Livarno Lux) | HG06106B RGB Light (E14) |   |
+|LIDL (Livarno Lux) | HG06104A LED Light Strip |   |
 |Müller Licht tint | Dimming Retro 470 lm E27 | Dimmable light |
 |Müller Licht tint | White 806 lm  E27 | Color temperature light |
 |Müller Licht tint | Dimming 806 lm E27 | Dimmable light |
@@ -92,6 +99,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 
 |   | Attribute              | Unit   | Resource Type
 | - | ---------------------- | ------ | --------------
+| Q | `state.airquality`     | ppb    | ZHAAirQuality
 | A | `state.alarm`          | bool   | ZHAAlarm
 | b | `config.battery`       | %      | (any battery-powered sensor)
 | C | `state.carbonmonoxide` | bool   | ZHACarbonMonoxide
@@ -114,12 +122,17 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 
 | Vendor  | Name                                | Measured Values    | Issues
 | ------- | ----------------------------------- | -------------------|-----------
+| Aurora  | AONE Smart PIR sensor               | bdLlMTp            | [3503](../issues/3503)
+
+
 | Bitron  | AV2010/21B door/window sensor       | Ol                 | [1100](../issues/1100)
 | Bitron  | 902010/22 motion sensor             | Mpl                |
 | Bitron  | 902010/24 smoke sensor              | Fpl                |
+| Bitron  | 902010/24A smoke sensor             | Fpl                |
 | BOSCH   | Pro-Grade ISW-ZPR1-WP13 motion sensor  | MTblp           | [669](../issues/669)
 | BOSCH   | RFDL-ZB-MS <sup>3</sup>             | bdT                | [2289](../issues/2289)
 | Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
+| Centralite  | Door/window sensor (3300)       | blOTp              | [3441](../issues/3441)
 | Centralite  | Motion sensor (3305-S)          | blMTp              | [2529](../issues/2529)
 | Centralite  | Motion sensor (3325-S)          | blMT               |
 | Centralite  | Motion sensor (3326-L)          | blMT               | [1731](../issues/1731)
@@ -131,8 +144,10 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Climax  | LMHT-1ZBS light sensor              | L, T, H, M         |
 | Climax  | LM-1ZBS light sensor                | L                  |
 | Climax  | DC-15ZBS door/window sensor         | Ol                 |
+| Develco  | AQSZB-110 air quality sensor       | QbHT              | [3542](../issues/3542)
 | Develco  | SMSZB-120 smoke detector           | AbFlT              | [1534](../issues/1534)
 | Develco  | HESZB-120 heat sensor <sup>3</sup> | AbFlT              | [2100](../issues/2100)
+| Develco  | HMSZB-110 Temp/hum sensor          | bHT                | [3986](../issues/3986)
 | Develco  | WISZB-120 window/door sensor <sup>3</sup> | blOTp              |
 | Develco  | FLSZB-110 water leakage sensor <sup>3</sup> | AblTW              | [1960](../issues/1960)
 | Develco  | MOSZB-130 motion sensor <sup>3</sup> | bdLlMTp            | [2011](../issues/2011)
@@ -140,6 +155,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Eurotronic | Spirit Zigbee smart thermostat   | T*                 | [1098](../issues/1098)
 | Feibit | SCA01ZB (FNB56-COS06FB1.7)           | Fblp               | [3168](../issues/3168)
 | Feibit | SGA01ZB (FNB56-GAS05FB1.4)           | Fblp               | [3169](../issues/3169)
+| Feibit | SSA01ZB (FNB56-SMF06FB1.6)           | Fblp               | [3923](../issues/3923)
 | Heiman  | HS1MS motion sensor                 | Mblp               |
 | Heiman  | HS1MS-E motion sensor               | Mblp               | [1974](../issues/1974)
 | Heiman  | HS1DS door/window sensor            | Oblp               |
@@ -152,18 +168,22 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Hive    | Motion sensor                       | bTLM               | [2606](../issues/2606)
 | Hive    | Contact sensor                      | Obl                |
 | IKEA    | TRÅDFRI motion sensor               | Md                 |
+| iHorn   | LH05121 smoke detector              | Flp                | [3413](../issues/3413)
 | iHorn   | Temperature and Humidity Sensor<sup>3&thinsp;</sup>     | bHT                | [2406](../issues/2406)
 | iris    | Contact Sensor v3 1116-S            | blOTp              | [2548](../issues/2548)
 | iris    | Motion Sensor v3 1117-S             | bHlMT              | [2460](../issues/2460)
 | Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
+| Keen Home | Vent v2<sup>2</sup>               | Tb, Pb             |
 | Konke   | Konke Kit Pro-BS Motion Sensor      | bTLM               |
 | Konke   | Konke Kit Pro-BS Motion Sensor ver.2 | bTLM              |
 | Konke   | Konke Kit Pro-FT Temp Humidity Sensor | Tb, Hb           |
 | Konke   | Konke Kit Pro-BS Temp Humidity Sensor ver.2 | Tb, Hb     |
 | Konke   | Konke Kit Pro-Door Entry Sensor     | Obl                |
 | Klik Aan Klik Uit | Temperature and Humidity Sensor ZTHS-100 | Tb, Hb             |
+| Linkind | ZS110040078 Motion Sensor           | bM                 | [3306](../issues/3306)
 | NYCE    | NCZ-3043-HA Ceiling motion Sensor   | MTHbl              | [548](../issues/548)
 | NYCE    | NCZ-3011-HA Contact sensor          | Obl                |
+| Orvibo  | Combustible Gas Sensor              | Flp                | [3763](../issues/3763)
 | Orvibo  | SN10ZW motion sensor                |         
 | Orvibo  | SF20 Smoke sensor                       |           |
 | OSRAM   | Smart+ motion sensor                | MTblp              | [881](../issues/881)
@@ -176,6 +196,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | SmartThings | motion sensor (motionv4) <sup>3</sup>| blMT            |
 | SmartThings | motion sensor 2014 (Centralite)| blMT            | [2529](../issues/2529)
 | SmartThings | Water Leak Sensor               | TWb                | [946](../issues/946)
+| SmartThings | Water Leak Sensor (moisturev4)  | bplTW              | [3629](../issues/3629)
 | Sonoff | SNZB-02                              | bHT                | [3037](../issues/3037)
 | Sonoff | SNZB-03                              | Mbl                | [2991](../issues/2991)
 | Sonoff | SNZB-04                              | Obl                | [3036](../issues/3036)
@@ -260,7 +281,9 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | iCasa                     | Pulse 4S<br>Off, On, S1, S2           | <br>123, 123, 2, 2
 | iCasa                     | Pulse 8S<br>Off, On, S1, S2, S3, S4, S5, S6 | <br>123, 123, 2, 2, 2, 2, 2, 2
 | iCasa                     | Remote<br>Off 1, On 1, Off 2, On 2,<br>Off 3, On 3, Off 4, On 4,<br>S1, S2 | <br>123, 123, 123, 123, <br>123, 123, 123, 123, <br>2, 2 | As of v2.05.75.<br>[2541](../issues/2541)
+| Iluminize                 | Wall switch 511.524 (ZGRC-TEUR-003)   | [3289](../issues/3289)
 | innr                      | RC 110<br>On/Off, -, +, S1, S2, S3, S4, S5, S6, <br>On/Off 1, - 1, + 1, <br>..., <br>On/Off 6, - 6, + 6 | <br>2, 123, 123, 2, 2, 2, 2, 2, 2, <br>2, 123, 123, <br>..., <br>2, 123, 123 | As of v2.05.75.<br>[635](../issues/635), [2541](../issues/2541)
+| IKEA                      | TRÅDFRI shortcut button               |   | [3495](../issues/3495)
 | IKEA                      | SYMFONISK controller<br>Button, RightTurn, LeftTurn | <br>245, 13, 13  |
 | IKEA                      | TRÅDFRI dimmer<br>Hard RightTurn, RightTurn,<br>LeftTurn, Hard LeftTurn | <br>2, 2, <br>2, 2  |
 | IKEA                      | TRÅDFRI on/off switch                 | 123, 123    | [853](../issues/853) [779](../issues/779)
@@ -270,6 +293,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | JUNG                      | Transmitter module 4-gang             | 123, 123, 2, 2, 2, 2, 2, 2 |
 | Leedarson                 | 6A-RC-ZAB-H0                          |  | [2340](../issues/2340)
 | Legrand Netatmo           | Wireless switch 1 Button (0 677 21)   | 13 | Need the gateway to unlock all feature, read [883](../issues/883)
+| LIDL (Livarno Lux)        | HG06323 Remote Control                |  | 
 | Linkind                   | ZS23000178                            |  | [2321](../issues/2321)
 | Lutron                    | Aurora<br>Button, RightTurn, LeftTurn  | <br> 1, 1, 1 | [2305](../issues/2305)
 | Müller Licht              | Tint remote control                   |    | [1209](../issues/1209)
@@ -287,6 +311,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | ubisys                    | Dimmer D1, D1-R                       | 123, 123 |
 | ubisys                    | Switch S1                             | 123
 | ubisys                    | Switch S1-R, S2, S2-R                 | 123, 123
+| Sengled                   | Smart Light Switch E1E-G7F            |  | [3486](../issues/3486)
 | SmartThings               | Button                                | 124 | [993](../issues/993)
 | Sonoff                    | SNZB-01                               |  | [2990](../issues/2990)
 | Trust                     | ZYCT-202<br>On, Up, Down, Off         | 2, 13, 13, 2 |
@@ -346,6 +371,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Climax                 | EMD-1ZBS              | Cp              | [3020](../issues/3020)
 | Develco                | EMIZB-132 <sup>3</sup> | Cp, Pva        | [2127](../issues/2127)
 | Develco                | SMRZB-332             | Cp, Pva         | [2464](../issues/2464)
+| EDP                    | re:dy plug (ZB-SmartPlug-1.0.0) | Cp    | [3926](../issues/3926)
 | Embertec               | BQZ10-AU              | C, Pva          | [2823](../issues/2823)
 | GS (Heiman)            | SKHMP30-I1 Smart Plug | Cp, Pva         | [2453](../issues/2453)
 | Heiman                 | SmartPlug             | Cp, Pva         |
@@ -357,6 +383,8 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Iluminize              | Zigbee 3.0 Schalt-Aktor Mini          | |
 | Legrand Netatmo        | Inwall plug (0 677 25)|                 | Need the gateway to unlock all feature, read [883](../issues/883)
 | Legrand / BTicino      | DIN power consumption module| P         | Need the gateway to unlock all feature, read [883](../issues/883)
+| LIDL (Silvercrest)     | HG06338 Smart USB Extension Lead (EU) | |
+| LIDL (Silvercrest)     | HG06337 Smart plug (EU) | |
 | Lifecontrol            | MCLH-03               | Cp, Pva         | [1541](../issues/1541)
 | MÜLLER-LICHT           | tint Smart Switch (404021) |            |
 | Niko                   | 170-33505             | C, Pva          | [2984](../issues/2984)
@@ -401,9 +429,11 @@ The following smart plugs and switches are *proposed* for integration, for detai
 | - | ---------------------- | --------- | -----------------
 |Axis    | Gear                  | Window Covering | [3057](../issues/3057)
 |Bitron  | 902010/29             | Siren        | [3092](../issues/3092)
+|Bitron  | 902010/32             | Thermostat   |
 |Centralite | 3157100 family     | Thermostat   | [1601](../issues/1601)
 |Danalock| V3                    | Doorlock     | [520](../issues/520)
 |Danfoss | Ally                  | Thermostat   | [2983](../issues/2983)
+|Develco | SIRZB-110             | Siren        | [3350](../issues/3350)
 |eCozy      | Smart Heating Thermostat 1TST | Thermostat   | [2393](../issues/2393)
 |Elko    | ESH Plus Super TR RF PH  | Thermostat | [1291](../issues/1291)
 |Eurotronic    | Spirit ZigBee    | Thermostat    | [1098](../issues/1098)
@@ -416,12 +446,14 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |IKEA     | TRÅDFRI Signal Repeater  | Repeater| [1095](../issues/1095)
 |Keen Home     | Smart Vent    | Ventilation    | [269](../issues/269)
 |Legrand  | ( 0 677 26)  | Shutter switch | [883](../issues/883)
+|OWON     | AC201              | Thermostat   | [3423](../issues/3423)
 |Sage     | Bell               | Doorbell     | [2755](../issues/2755)
 |Schlage  | Connect Smart Deadbolt B3468 | Doorlock     | [3060](../issues/3060)
 |Sercomm  | SZ-SRN12N          | Siren        | [2051](../issues/2051)
 |Sinope   | TH1123ZB           | Thermostat   | [2104](../issues/2104)
 |Sinope   | TH1124ZB           | Thermostat   | [2104](../issues/2104)
 |Sinope   | TH1300ZB           | Thermostat   | [1289](../issues/1289)
+|Stelpro  | SORB Orleans fan   | Thermostat   | [3422](../issues/3422)
 |Stelpro  | ST218 Thermostat   | Thermostat   | [2307](../issues/2307)
 |Stelpro  | STZB402+ Thermostat | Thermostat  | [2945](../issues/2945)
 |Vimar    | 14594.0 (Window_Covering_v1.0) | Window Covering |
