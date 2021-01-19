@@ -142,18 +142,19 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Climax  | LMHT-1ZBS light sensor              | L, T, H, M         |
 | Climax  | LM-1ZBS light sensor                | L                  |
 | Climax  | DC-15ZBS door/window sensor         | Ol                 |
-| Develco  | AQSZB-110 air quality sensor       | QbHT              | [3542](../issues/3542)
+| Develco  | AQSZB-110 air quality sensor       | QbHT               | [3542](../issues/3542)
 | Develco  | SMSZB-120 smoke detector           | AbFlT              | [1534](../issues/1534)
 | Develco  | HESZB-120 heat sensor <sup>3</sup> | AbFlT              | [2100](../issues/2100)
 | Develco  | HMSZB-110 Temp/hum sensor          | bHT                | [3986](../issues/3986)
 | Develco  | WISZB-120 window/door sensor <sup>3</sup> | blOTp              |
 | Develco  | FLSZB-110 water leakage sensor <sup>3</sup> | AblTW              | [1960](../issues/1960)
 | Develco  | MOSZB-130 motion sensor <sup>3</sup> | bdLlMTp            | [2011](../issues/2011)
+| Ecolink | 4655BC0-R Contact sensor            | bOlTp               | [3284](../issues/3284)
 | Elko    | thermostat ESH Plus Super TR RF PH  | T*                 | [1291](../issues/1291)
 | Eurotronic | Spirit Zigbee smart thermostat   | T*                 | [1098](../issues/1098)
-| Feibit | SCA01ZB (FNB56-COS06FB1.7)           | Fblp               | [3168](../issues/3168)
-| Feibit | SGA01ZB (FNB56-GAS05FB1.4)           | Fblp               | [3169](../issues/3169)
-| Feibit | SSA01ZB (FNB56-SMF06FB1.6)           | Fblp               | [3923](../issues/3923)
+| Feibit  | SCA01ZB (FNB56-COS06FB1.7)           | Fblp              | [3168](../issues/3168)
+| Feibit  | SGA01ZB (FNB56-GAS05FB1.4)           | Fblp              | [3169](../issues/3169)
+| Feibit  | SSA01ZB (FNB56-SMF06FB1.6)           | Fblp              | [3923](../issues/3923)
 | Heiman  | HS1MS motion sensor                 | Mblp               |
 | Heiman  | HS1MS-E motion sensor               | Mblp               | [1974](../issues/1974)
 | Heiman  | HS1DS door/window sensor            | Oblp               |
@@ -167,7 +168,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Hive    | Contact sensor                      | Obl                |
 | IKEA    | TRÅDFRI motion sensor               | Md                 |
 | iHorn   | LH05121 smoke detector              | Flp                | [3413](../issues/3413)
-| iHorn   | Temperature and Humidity Sensor<sup>3&thinsp;</sup>     | bHT                | [2406](../issues/2406)
+| iHorn   | Temperature and Humidity Sensor<sup>3&thinsp;</sup>      | bHT                | [2406](../issues/2406)
 | iris    | Contact Sensor v3 1116-S            | blOTp              | [2548](../issues/2548)
 | iris    | Motion Sensor v3 1117-S             | bHlMT              | [2460](../issues/2460)
 | Keen Home | Vent <sup>2</sup>                 | Tb, Pb             |
@@ -304,6 +305,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123 |
 | Philips                   | Hue Smart Button                      | 0123 |
 | Philips                   | Hue Tap<sup>2</sup>                   | custom<sup>1</sup> |
+| RGBgenie                  | ZB-5001                               |     | [1256](../issues/1256)
 | RGBgenie                  | ZB-5121                               |     | [2732](../issues/2732)
 | ubisys                    | Control Unit C4, C4-R                 | 123, 123, 123, 123 |
 | ubisys                    | Dimmer D1, D1-R                       | 123, 123 |
