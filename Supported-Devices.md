@@ -123,8 +123,6 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Vendor  | Name                                | Measured Values    | Issues
 | ------- | ----------------------------------- | -------------------|-----------
 | Aurora  | AONE Smart PIR sensor               | bdLlMTp            | [3503](../issues/3503)
-
-
 | Bitron  | AV2010/21B door/window sensor       | Ol                 | [1100](../issues/1100)
 | Bitron  | 902010/22 motion sensor             | Mpl                |
 | Bitron  | 902010/24 smoke sensor              | Fpl                |
