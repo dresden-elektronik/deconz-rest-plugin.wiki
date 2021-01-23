@@ -24,3 +24,4 @@ This page collects community reports for device support. A report here is just t
 | Vendor  | Product            | Description  | Remark/Issues  
 | ------- | ------------------ | ------------ | -------------
 | tuya | QS-Zigbee-S04-2C-LN | 2 Gang Zigbee Switch Module [aliexpress](http://aliexpress.com/wholesale?SearchText=2+Gang+Zigbee+Switch+Module) | reported manufacturer Heiman, product TS0003, discovered as 2 'light' in phoscon, works as 2 'switch' in HA
+| Merten |MEG1971-3005 |  Wiser Relais-Schalter ready2use System M in Wall switch | reported as Schneider Electric 1GANG/SWITCH/1,  for pairing see:  https://github.com/dresden-elektronik/deconz-rest-plugin/issues/1615#issuecomment-713817648
