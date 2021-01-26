@@ -12,6 +12,7 @@
 | _TYST11_jeaxp72v | eaxp72v | essentials | Thermostat Essentials Premium | x
 | _TYST11_kfvq6avy | fvq6avy| Revolt | NX-4911-675 | x
 | _TZE200_kfvq6avy | TS0601 | Revolt | NX-4911-675 | x
+| _TYST11_zivfvd7h | ivfvd7h | Siterwell | GS361A-H04 | x
 
 #### Covering.   
 
