@@ -19,6 +19,7 @@
 | - | ---------------------- | ------ | --------------|---|
 | _TYST11_wmcdj3aq | mcdj3aq | Zemismart | ZM25TQ | x
 | _TZE200_wmcdj3aq | TS0601 | Zemismart | ZM25TQ | x
+| _TZE200_fzo2pocs | TS0601 | Zemismart | ZM25TQ | x
 | _TYST11_xu1rkty3 | u1rkty3 | | DT82LEMA-1.2N | x
 | _TZE200_xuzcvlku | TS0601 | Zemismart | M515EGB | x
-
+| _TZE200_zah67ekd | TS0601 | MoesHouse / Livolo | Roller Blinds | x
