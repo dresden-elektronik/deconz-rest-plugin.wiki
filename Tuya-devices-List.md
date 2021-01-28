@@ -1,6 +1,6 @@
 #### Thermostat.   
 You can find more information to reconize devices here : https://github.com/zigpy/zigpy/discussions/653   
-Not all devives listed here are supported by deconz.
+Not all devices listed here are supported by deconz.
 
 | Manufacturer Name | Model Id | Manufacturer | Product | Use Tuya Cluster
 | - | ---------------------- | ------ | --------------|---|
@@ -29,8 +29,8 @@ Not all devives listed here are supported by deconz.
 | _TZE200_zah67ekd | TS0601 | MoesHouse / Livolo | Roller Blinds | x
 | _TZE200_nogaemzt | TS0601 | Tuya | YS-MT750 | x
 | _TZE200_zpzndjez | TS0601 | |  | x
-| _TZE200_cowvfni3 | TS0601 | Zemismart|  | x
-| _TZE200_5zbp6j0u | TS0601 | |  | x
+| _TZE200_cowvfni3 | TS0601 | Zemismart| ZM79E-DT | x
+| _TZE200_5zbp6j0u | TS0601 | Tuya/Zemismart| DT82LEMA-1.2N/ZM79E-DT | x
 | _TZE200_fdtjuw7u | TS0601 | |  | x
 | _TZE200_bqcqqjpb | TS0601 | |  | x
 
