@@ -6,6 +6,7 @@
 | _TYST11_KGbxAXL2 | GbxAXL2 | Saswell | SEA801-ZIGBEE TRV | x
 | _TYST11_c88teujp | 88teujp | Saswell | SEA801-ZIGBEE TRV | x
 | _TZE200_c88teujp | TS0601 | Saswell | SEA801-ZIGBEE TRV | x
+| _TZE200_c88teujp | TS0601 | Saswell | SEA801-ZIGBEE TRV | x
 | _TYST11_ckud7u2l | kud7u2l | Tuya | TRV HY369 | x
 | _TZE200_ckud7u2l | TS0601 | Tuya | TRV HY369 | x
 | _TZE200_aoclfnxz | TS0601 | Moes | Thermostat BTH-002 | x
@@ -13,6 +14,7 @@
 | _TYST11_kfvq6avy | fvq6avy| Revolt | NX-4911-675 | x
 | _TZE200_kfvq6avy | TS0601 | Revolt | NX-4911-675 | x
 | _TYST11_zivfvd7h | ivfvd7h | Siterwell | GS361A-H04 | x
+| _TZE200_zivfvd7h | TS0601 | Siterwell | GS361A-H04 | x
 
 #### Covering.   
 
