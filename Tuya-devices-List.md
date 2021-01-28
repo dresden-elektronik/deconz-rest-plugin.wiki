@@ -1,11 +1,11 @@
 #### Thermostat.   
+You can find more information to reconize devices here : https://github.com/zigpy/zigpy/discussions/653
 
 | Manufacturer Name | Model Id | Manufacturer | Product | Use Tuya Cluster
 | - | ---------------------- | ------ | --------------|---|
 | _TYST11_zuhszj9s | uhszj9s | HiHome | WZB-TRVL Thermostat | x
 | _TYST11_KGbxAXL2 | GbxAXL2 | Saswell | SEA801-ZIGBEE TRV | x
 | _TYST11_c88teujp | 88teujp | Saswell | SEA801-ZIGBEE TRV | x
-| _TZE200_c88teujp | TS0601 | Saswell | SEA801-ZIGBEE TRV | x
 | _TZE200_c88teujp | TS0601 | Saswell | SEA801-ZIGBEE TRV | x
 | _TYST11_ckud7u2l | kud7u2l | Tuya | TRV HY369 | x
 | _TZE200_ckud7u2l | TS0601 | Tuya | TRV HY369 | x
