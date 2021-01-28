@@ -26,3 +26,21 @@
 | _TYST11_xu1rkty3 | u1rkty3 | | DT82LEMA-1.2N | x
 | _TZE200_xuzcvlku | TS0601 | Zemismart | M515EGB | x
 | _TZE200_zah67ekd | TS0601 | MoesHouse / Livolo | Roller Blinds | x
+
+#### Wired switch.   
+
+| Manufacturer Name | Model Id | Manufacturer | Product | Use tuya cluster
+| - | ---------------------- | ------ | --------------|---|
+| _TZE200_nkjintbl | TS0601 | Tuya/Moe | | x
+| _TZE200_dhdstcqc | TS0601 | Lerlink/Lonsonho/Zemismart | X711A/X712A/X713A | x
+| _TZE200_wunufsil | TS0601 | Tuya/Moe | | x
+| _TZE200_kyfqmmyl | TS0601 | Tuya/Moe | | x
+| _TZE200_vhy3iakz | TS0601 | Tuya/Moe | | x
+| _TZE200_oisqyl4o | TS0601 | Tuya/Moe | | x
+| _TYZB01_xiuox57i | TS0013 | Lonsonho | X713A | x
+
+#### Other. 
+
+| Manufacturer Name | Model Id | Manufacturer | Product | Use tuya cluster
+| - | ---------------------- | ------ | --------------|---|
+| _TYST11_d0yu2xgi | 0yu2xgi | Tuya | Tuya siren | x
