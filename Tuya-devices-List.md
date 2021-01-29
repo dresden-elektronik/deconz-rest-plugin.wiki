@@ -16,6 +16,7 @@ Not all devices listed here are supported by deconz.
 | _TZE200_kfvq6avy | TS0601 | Revolt | NX-4911-675 | x
 | _TYST11_zivfvd7h | ivfvd7h | Siterwell | GS361A-H04 | x
 | _TZE200_zivfvd7h | TS0601 | Siterwell | GS361A-H04 | x
+| _TYST11_yw7cahqs | w7cahqs | Hama | Smart radiator thermostat | x
 
 #### Covering.   
 
