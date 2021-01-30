@@ -27,14 +27,13 @@ Not all devices listed here are supported by deconz.
 | _TZE200_fzo2pocs | TS0601 | Zemismart | ZM25TQ | x
 | _TYST11_xu1rkty3 | u1rkty3 | | DT82LEMA-1.2N | x
 | _TZE200_xuzcvlku | TS0601 | Zemismart | M515EGB | x
-| _TZE200_zah67ekd | TS0601 | MoesHouse / Livolo | Roller Blinds | x
+| _TZE200_zah67ekd | TS0601 | MoesHouse / Livolo | AM43-0.45-40 Blind drive motor | x
 | _TZE200_nogaemzt | TS0601 | Tuya | YS-MT750 | x
 | _TZE200_zpzndjez | TS0601 | |  | x
 | _TZE200_cowvfni3 | TS0601 | Zemismart| ZM79E-DT | x
 | _TZE200_5zbp6j0u | TS0601 | Tuya/Zemismart| DT82LEMA-1.2N/ZM79E-DT | x
 | _TZE200_fdtjuw7u | TS0601 | |  | x
 | _TZE200_bqcqqjpb | TS0601 | |  | x
-| _TZE200_zah67ekd | TS0601 | Tuya | AM43-0.45-40 Blind drive motor | x
 
 #### Wired switch.   
 
