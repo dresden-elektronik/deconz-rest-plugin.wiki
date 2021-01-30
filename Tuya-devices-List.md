@@ -34,6 +34,7 @@ Not all devices listed here are supported by deconz.
 | _TZE200_5zbp6j0u | TS0601 | Tuya/Zemismart| DT82LEMA-1.2N/ZM79E-DT | x
 | _TZE200_fdtjuw7u | TS0601 | |  | x
 | _TZE200_bqcqqjpb | TS0601 | |  | x
+| _TZE200_zah67ekd | TS0601 | Tuya | AM43-0.45-40 Blind drive motor | x
 
 #### Wired switch.   
 
