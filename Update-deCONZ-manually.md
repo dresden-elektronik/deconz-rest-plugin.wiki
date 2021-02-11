@@ -107,8 +107,8 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
 
 5. [Optional] Update the deCONZ package as well.
 
-    `wget https://deconz.dresden-elektronik.de/ubuntu/beta/deconz-2.05.84-qt5.deb`<br>
-    `sudo dpkg -i deconz-2.05.84-qt5.deb`
+    `wget http://deconz.dresden-elektronik.de/ubuntu/stable/deconz-2.09.03-qt5.deb`<br>
+    `sudo dpkg -i deconz-2.09.03-qt5.deb`
 
 6. Start deCONZ again.<br>
 
