@@ -10,6 +10,7 @@ Not all devices listed here are supported by deconz.
 | _TZE200_c88teujp | TS0601 | Saswell | SEA801-ZIGBEE TRV | x
 | _TYST11_ckud7u2l | kud7u2l | Tuya | TRV HY369 | x
 | _TZE200_ckud7u2l | TS0601 | Tuya | TRV HY369 | x
+| _TZE200_ywdxldoj | TS0601 | MOES / Tuya | TRV HY368 | x
 | _TZE200_aoclfnxz | TS0601 | Moes | Thermostat BTH-002 | x
 | _TYST11_jeaxp72v | eaxp72v | essentials | Thermostat Essentials Premium | x
 | _TYST11_kfvq6avy | fvq6avy| Revolt | NX-4911-675 | x
