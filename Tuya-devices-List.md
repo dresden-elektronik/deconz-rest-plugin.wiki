@@ -51,6 +51,11 @@ Not all devices listed here are supported by deconz.
 | _TZE200_vhy3iakz | TS0601 | Tuya/Moe | | x
 | _TZE200_oisqyl4o | TS0601 | Tuya/Moe | | x
 | _TYZB01_xiuox57i | TS0013 | Lonsonho | X713A | x
+| _TZE200_whpb9yts | TS0601 | Larkkey | (dimmer) ZSTY-SM-1DMZG-EU | x
+| _TZE200_ebwgzdqq | TS0601 | Larkkey | (dimmer) ZSTY-SM-1DMZG-EU | x
+| _TZE200_9i9dt8is | TS0601 | Earda/Tuya | (dimmer) EDM-1ZAA-EU | x
+| _TZE200_dfxkcots | TS0601 | Earda/Tuya | (dimmer) EDM-1ZAA-EU | x
+
 
 #### Other. 
 
