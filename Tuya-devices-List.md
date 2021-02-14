@@ -35,9 +35,10 @@ Not all devices listed here are supported by deconz.
 | _TZE200_5zbp6j0u | TS0601 | Tuya/Zemismart| DT82LEMA-1.2N/ZM79E-DT | x
 | _TZE200_fdtjuw7u | TS0601 | Yushun | YS-MT750 | x
 | _TZE200_bqcqqjpb | TS0601 | Yushun  | YS-MT750 | x
-| _TZ3000_egq7y6pr| TS130F| Lonsonho| 11830304 Switch | 
-| _TZ3000_xzqbrqk1| TS130F| Lonsonho| Zigbee curtain switch | 
-| _TZ3000_vd43bbfq| TS130F| Tuya | QS-Zigbee-C01 Module | 
+| _TZ3000_egq7y6pr | TS130F| Lonsonho| 11830304 Switch | 
+| _TZ3000_xzqbrqk1 | TS130F| Lonsonho| Zigbee curtain switch | 
+| _TZ3000_ltiqubue | TS130F| Tuya | Zigbee curtain switch | 
+| _TZ3000_vd43bbfq | TS130F| Tuya | QS-Zigbee-C01 Module | 
 
 #### Wired switch.   
 
