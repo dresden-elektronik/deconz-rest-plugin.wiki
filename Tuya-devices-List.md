@@ -56,6 +56,22 @@ Not all devices listed here are supported by deconz.
 | _TZE200_9i9dt8is | TS0601 | Earda/Tuya | (dimmer) EDM-1ZAA-EU | x
 | _TZE200_dfxkcots | TS0601 | Earda/Tuya | (dimmer) EDM-1ZAA-EU | x
 
+#### Battery switches.   
+
+| Manufacturer Name | Model Id | Manufacturer | Product | Use tuya cluster
+| - | ---------------------- | ------ | --------------|---|
+| _TZ3000_bi6lpsew | TS0043 | | | 
+| _TZ3400_keyjhapk | TS0043 | | | 
+| _TYZB02_key8kk7r | TS0043 | | | 
+| _TZ3400_keyjqthh | TS0043 | | | 
+| _TZ3400_key8kk7r | TS0043 | | | 
+| _TZ3000_vp6clf9d | TS0043 | | | 
+| _TYZB02_keyjqthh | TS0043 | | | 
+| _TZ3000_peszejy7 | TS0043 | | | 
+| _TZ3000_qzjcsmar | TS0043 | | | 
+| _TZ3000_owgcnkrh | TS0043 | | | 
+| _TZ3000_adkvzooy | TS0043 | | | 
+| _TZ3000_arfwfgoa | TS0043 | | | 
 
 #### Other. 
 
