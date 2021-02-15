@@ -53,12 +53,12 @@ Wired switches are reconized as light too.
 |LEDVANCE SMART+ | Adjustable White MR16 Bulb |	Color temperature light |
 |LEDVANCE SMART+ | Adjustable White Surface Light Fixture | Color temperature light |
 |LEDVANCE SMART+ | Adjustable White 15" Flush Mount Fixture | Color temperature light |
-|Legrand Netatmo | Switch without neutral (0 677 71)| Dimmable light  | Need the gateway to unlock all feature, read [883](../issues/883)
-|Legrand Netatmo | Switch with neutral (0 677 97)| Dimmable light  |
-|Legrand Netatmo | Micro module (0 648 88) | On/Off switch  |
-|Legrand Netatmo | Cable Outlet 3000W (0 648 79) | Cable outlet |
-|Legrand Netatmo | Connected contactor DIN (0 648 79) | Relay |
-|Legrand Netatmo | Modular Remote Control Switch DIN (0 648 79) | Teleruptor |
+|Legrand Netatmo | Switch without neutral (0 677 71)| Dimmable light | Need to use channel 11, read [883](../issues/883)
+|Legrand Netatmo | Switch with neutral (0 677 97)| Dimmable light  | Need to use channel 11, read [883](../issues/883)
+|Legrand Netatmo | Micro module (0 648 88) | On/Off switch  | Need to use channel 11, read [883](../issues/883)
+|Legrand Netatmo | Cable Outlet 3000W (0 648 79) | Cable outlet | Need to use channel 11, read [883](../issues/883)
+|Legrand Netatmo | Connected contactor DIN (0 648 79) | Relay | Need to use channel 11, read [883](../issues/883)
+|Legrand Netatmo | Modular Remote Control Switch DIN (0 648 79) | Teleruptor | Need to use channel 11, read [883](../issues/883)
 | LIDL/Melinera | Xmas light strip | Color dimmable light | See [3716](https://github.com/dresden-elektronik/deconz-rest-plugin/issues/3716#issuecomment-735467996).
 |LIDL (Livarno Lux) | HG06492C CT Light (E27) |   |
 |LIDL (Livarno Lux) | HG06106C RGB Light (E27) |   |
@@ -295,9 +295,9 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | JUNG                      | Hand-held transmitter                 | 123, 123, 2, 2, 2, 2, 2, 2 |
 | JUNG                      | Transmitter module 4-gang             | 123, 123, 2, 2, 2, 2, 2, 2 |
 | Leedarson                 | 6A-RC-ZAB-H0                          |  | [2340](../issues/2340)
-| Legrand Netatmo           | Wireless switch 1 Button (0 677 21)   | 13 | Need the gateway to unlock all feature, read [883](../issues/883)
-| Legrand Netatmo           | Wireless Remote Toggle Switch (0 676 94) |  | 
-| Legrand Netatmo           | Wireless Roller Shutter Switch (0 6776 46) |  | 
+| Legrand Netatmo           | Wireless switch 1 Button (0 677 21)   | 13 | Need to use channel 11, read [883](../issues/883)
+| Legrand Netatmo           | Wireless Remote Toggle Switch (0 676 94) |  | Need to use channel 11, read [883](../issues/883)
+| Legrand Netatmo           | Wireless Roller Shutter Switch (0 6776 46) |  | Need to use channel 11, read [883](../issues/883)
 | LIDL (Livarno Lux)        | HG06323 Remote Control                |  | 
 | Linkind                   | ZS23000178                            |  | [2321](../issues/2321)
 | Lutron                    | Aurora<br>Button, RightTurn, LeftTurn  | <br> 1, 1, 1 | [2305](../issues/2305)
@@ -387,8 +387,8 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | innr                   | SP 220                |                 | [2678](../issues/2678)
 | IKEA                   | Trådfri Smart Plug    |                 | [779](../issues/779)
 | Iluminize              | Zigbee 3.0 Schalt-Aktor Mini          | |
-| Legrand Netatmo        | Inwall plug (0 677 25)|                 | Need the gateway to unlock all feature, read [883](../issues/883)
-| Legrand / BTicino      | DIN power consumption module| P         | Need the gateway to unlock all feature, read [883](../issues/883)
+| Legrand Netatmo        | Inwall plug (0 677 25)|                 | Need to use channel 11, read [883](../issues/883)
+| Legrand / BTicino      | DIN power consumption module| P         | Need to use channel 11, read [883](../issues/883)
 | LIDL (Silvercrest)     | HG06338 Smart USB Extension Lead (EU) | |
 | LIDL (Silvercrest)     | HG06337 Smart plug (EU) | |
 | Lifecontrol            | MCLH-03               | Cp, Pva         | [1541](../issues/1541)
@@ -451,7 +451,7 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |IKEA     | FYRTUR and KADRILJ smart blinds | Window Covering | [1121](../issues/1121)
 |IKEA     | TRÅDFRI Signal Repeater  | Repeater| [1095](../issues/1095)
 |Keen Home     | Smart Vent    | Ventilation    | [269](../issues/269)
-|Legrand  | ( 0 677 26)  | Shutter switch | [883](../issues/883)
+|Legrand  | ( 0 677 26)  | Shutter switch | Need to use channel 11, read [883](../issues/883)
 |OWON     | AC201              | Thermostat   | [3423](../issues/3423)
 |Sage     | Bell               | Doorbell     | [2755](../issues/2755)
 |Schlage  | Connect Smart Deadbolt B3468 | Doorlock     | [3060](../issues/3060)
