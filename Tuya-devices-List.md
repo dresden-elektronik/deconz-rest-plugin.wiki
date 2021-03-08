@@ -85,4 +85,5 @@ Not all devices listed here are supported by deconz.
 
 | Manufacturer Name | Model Id | Manufacturer | Product | Use tuya cluster
 | - | ---------------------- | ------ | --------------|---|
+| _TZE200_d0yu2xgi | TS0601 | Tuya | Tuya siren | x
 | _TYST11_d0yu2xgi | 0yu2xgi | Tuya | Tuya siren | x
