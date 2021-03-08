@@ -68,17 +68,17 @@ Not all devices listed here are supported by deconz.
 
 | Manufacturer Name | Model Id | Manufacturer | Product | Use tuya cluster
 | - | ---------------------- | ------ | --------------|---|
-| _TZ3000_bi6lpsew | TS0043 | | | 
-| _TZ3400_keyjhapk | TS0043 | | | 
+| _TZ3000_bi6lpsew | TS0043 | | 3 gangs | 
+| _TZ3400_keyjhapk | TS0042 | | 2 gangs | 
 | _TYZB02_key8kk7r | TS0043 | | | 
-| _TZ3400_keyjqthh | TS0043 | | | 
-| _TZ3400_key8kk7r | TS0043 | | | 
-| _TZ3000_vp6clf9d | TS0043 | | | 
-| _TYZB02_keyjqthh | TS0043 | | | 
-| _TZ3000_peszejy7 | TS0043 | | | 
+| _TZ3400_keyjqthh | TS0041 | | 1 gangs | 
+| _TZ3400_key8kk7r | TS0043 | | 3 gangs | 
+| _TZ3000_vp6clf9d | TS0044 | | 4 gangs | 
+| _TYZB02_keyjqthh | TS0041 | | 1 gangs | 
+| _TZ3000_peszejy7 | TS0041 | | 1 gangs | 
 | _TZ3000_qzjcsmar | TS0043 | | | 
-| _TZ3000_owgcnkrh | TS0043 | | | 
-| _TZ3000_adkvzooy | TS0043 | | | 
+| _TZ3000_owgcnkrh | TS0042 | | 2 gangs | 
+| _TZ3000_adkvzooy | TS0042 | | 2 gangs | 
 | _TZ3000_arfwfgoa | TS0043 | | | 
 
 #### Other. 
