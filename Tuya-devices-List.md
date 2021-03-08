@@ -35,6 +35,14 @@ Not all devices listed here are supported by deconz.
 | _TZE200_5zbp6j0u | TS0601 | Tuya/Zemismart| DT82LEMA-1.2N/ZM79E-DT | x
 | _TZE200_fdtjuw7u | TS0601 | Yushun | YS-MT750 | x
 | _TZE200_bqcqqjpb | TS0601 | Yushun  | YS-MT750 | x
+| _TZE200_nkoabg8w | TS0601 | Zemismart | ZM25TQ | x
+| _TZE200_4vobcgd3 | TS0601 | | | x
+| _TZE200_pk0sfzvr | TS0601 | | | x
+| _TZE200_rddyvrci | TS0601 | Tuya | Tuya Blind Motor | x
+| _TZE200_nueqqe6k | TS0601 | Zemismart | M515EGB | x
+| _TZE200_sbordckq | TS0601 | Larkkey | ZSTY-SM-1SRZG-EU | x
+| _TZE200_fctwhugx | TS0601 | | | x
+| _TZE200_g5wdnuow | TS0601 | | | x
 | _TZ3000_egq7y6pr | TS130F| Lonsonho| 11830304 Switch | 
 | _TZ3000_xzqbrqk1 | TS130F| Lonsonho| Zigbee curtain switch | 
 | _TZ3000_ltiqubue | TS130F| Tuya | Zigbee curtain switch | 
