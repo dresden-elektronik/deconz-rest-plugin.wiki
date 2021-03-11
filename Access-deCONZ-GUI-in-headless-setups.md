@@ -26,7 +26,7 @@ From now on, when you need to have an app run in GUI-mode, just connect with one
 
 To ensure that deconz-gui opens on your X-window display (not the server display), you may need to override the systemd unit file.  (This may occur if your server also supports a gui.)  To do so, first find out your DISPLAY variable while running X forwaring:
 * If using MobaXServer, open MobaXterm client window and type `echo $DISPLAY`. In this example, it returned `localhost:10.0`
-* If using Xming, first install xterm by running `sudo apt install xterm`, then type `echo $DISPLAY`. Like above, we'll pretend it returned `localhost:10.0`.
+* If using Xming, first install xterm by running `sudo apt install xterm`, then open up xterm in Xming by running `xterm`. Once the xterm windows is opened, type `echo $DISPLAY` inside it. Like above, we'll pretend it returned `localhost:10.0`.
 * Create an override file for the deconz-gui service by running `sudo systemctl edit deconz-gui`. An editor (probably nano or vi) will open, and now you make sure the contents of this file is as follows:
 ```
 [Service]
