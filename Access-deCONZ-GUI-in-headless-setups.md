@@ -22,14 +22,19 @@ From now on, when you need to have an app run in GUI-mode, just connect with one
 
 **One remark though in case a SSH connection is established with a different user than the one designated for running deCONZ.** Copy the .Xauthority file in the user home dir establishing the SSH connection over to the deconz' user home (e.g. `sudo cp /home/pi/.Xauthority /home/deconz/.Xauthority`) and ensure you can 'su' to the deconz user to have it run.
 
-**_Notes on using MobaXServer:_**
+**_Edit the deconz-gui service:_**
 
-To ensure that deconz-gui opens on your X-window display (not the server display), you may need to override the systemd unit file.  (This may occur if your server also supports a gui.)  To do so:
-* Open MobaXterm client window and type `echo $DISPLAY`. In this example, it returned `localhost:10.0`
-* Create or update the override file `/etc/systemd/system/deconz-gui.service.d/override.conf` and ensure it contains:
+To ensure that deconz-gui opens on your X-window display (not the server display), you may need to override the systemd unit file.  (This may occur if your server also supports a gui.)  To do so, first find out your DISPLAY variable while running X forwaring:
+* If using MobaXServer, open MobaXterm client window and type `echo $DISPLAY`. In this example, it returned `localhost:10.0`
+* If using Xming, first install xterm by running `sudo apt install xterm`, then type `echo $DISPLAY`. Like above, we'll pretend it returned `localhost:10.0`.
+* Create an override file for the deconz-gui service by running `sudo systemctl edit deconz-gui`. An editor (probably nano or vi) will open, and now you make sure the contents of this file is as follows:
 ```
 [Service]
 Environment="DISPLAY=localhost:10.0"          # use the display number from the first step
 ```
-* Update the service using `sudo systemctl daemon-reload`
-* Start deconz-gui with `sudo systemctl start deconz-gui`
+* Update the systemd service by running `sudo systemctl daemon-reload`
+* Start deconz-gui by running `sudo systemctl start deconz-gui`
+
+**Notes on using putty**
+
+If using putty, you need to enable X11 forwarding inside putty as well. To do this, go to *Connection* - *SSH* - *X11* and check the X11 forwarding box. 
