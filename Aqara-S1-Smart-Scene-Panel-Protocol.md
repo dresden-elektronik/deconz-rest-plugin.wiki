@@ -230,6 +230,7 @@ This will also update the Indoor temperature of the AC page if configured as the
 
 
 19 aa71 13 44 4c42 0541 10 00158d0005437358 0001 0055 45145000 // The first temperature set
+
 19 aa71 13 44 4d41 0541 10 00158d0005437358 0002 0055 45b5a800 // The first humidity set
 
 19aa7113444c4205411000158d00054373580001005545145000
@@ -239,7 +240,8 @@ This will also update the Indoor temperature of the AC page if configured as the
 ## Update external temperature sensor state
 This will also update the Indoor temperature of the AC page if configured as thermostat without internal temp sensor.
 
-* Param No.: 01=The temperature, 02=The Humidity
+### * Param No.: 01=The temperature, 02=The Humidity
+
 | Data Size |      | Command Size |    |      |      | Params Size |   Sensor Serial  | Param No. |      | The value |
 | --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | --------- | ---- | --------- |
 | 19        | aa71 | 13           | 44 | 3f4f | 0541 | 10          | 00158d0005437358 | 0002      | 0055 | 45aef000  |
