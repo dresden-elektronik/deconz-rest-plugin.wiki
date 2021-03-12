@@ -6,11 +6,10 @@ Will be needed to properly structured and organized.
 
 ## Thermostat
 
-|                      |  AC Serial No.   |          | On/Off | Mode | Fan |   | S.Temp | R.Temp |
-| -------------------- | ---------------- | -------- | ------ | ---- | --- | - | ------ | ------ |
-| 19aa7213847dd0014110 | 000054ef44ca2972 | 0e200055 | 0      | 1    | 3   | f | 12     | 68     |
+|                      |  AC Serial No.   |          | On/Off | Mode | Fan |   | Set Temp | Room Temp (every degree is a jump of 4 in hex counting) |
+| -------------------- | ---------------- | -------- | ------ | ---- | --- | - | -------- | --------- |
+| 19aa7213847dd0014110 | 000054ef44ca2972 | 0e200055 | 0      | 1    | 3   | f | 12       | 68        |
 
-////////////////////////////////////////////On/Off
 19aa7213847dd0014110000054ef44ca29720e200055013f1268 // Off
 19aa7213847dd0014110000054ef44ca29720e200055113f1268 // On
 19aa7213847dd0014110000054ef44ca29720e200055013f1268 // Off
@@ -18,25 +17,21 @@ Will be needed to properly structured and organized.
 13aa710d2414a005410a00000054ef44ca297220
 13aa710d2413a105410a00000054ef44ca297220
 
-                                                Set Temperature
 19aa7213847dd0014110000054ef44ca29720e200055113f1168 // 17
 19aa7213847dd0014110000054ef44ca29720e200055113f1268 // 18
 19aa7213847dd0014110000054ef44ca29720e200055113f1368 // 19
 19aa7213847dd0014110000054ef44ca29720e200055113f1468 // 20
 
-                                             Mode
 19aa7213847dd0014110000054ef44ca29720e200055103f1468 // Heat
 19aa7213847dd0014110000054ef44ca29720e200055123fff68 // Auto
 19aa7213847dd0014110000054ef44ca29720e200055133f1468 // Dry
 19aa7213847dd0014110000054ef44ca29720e200055113f1468 // Cold
 
-                                              Fan
 19aa7213847dd0014110000054ef44ca29720e200055110f1468 // Low
 19aa7213847dd0014110000054ef44ca29720e200055111f1468 // Medium
 19aa7213847dd0014110000054ef44ca29720e200055112f1468 // High
 19aa7213847dd0014110000054ef44ca29720e200055113f1468 // Auto
 
-                                                  Room Temperature (every degree is a jump of 4 in hex counting)
 19aa7213847dd0014110000054ef44ca29720e200055110f1468 // 25
 19aa7213847dd0014110000054ef44ca29720e200055110f146c // 26
 19aa7213847dd0014110000054ef44ca29720e200055110f1470 // 27
@@ -52,26 +47,22 @@ Will be needed to properly structured and organized.
 ——————————————————————Control state of S1——————————————————————
 
 ## Thermostat
-|                      |   AC Serial No.  |          | On/Off | Mode | Fan |   | S.Temp | R.Temp (On internal temp sensor thermostats only, otherwise send 00) |
-| -------------------- | ---------------- | -------- | ------ | ---- | --- | - | ------ | ------ |
-| 19aa711344eba3054110 | 000054ef44ca2972 | 0e200055 | 1      | 1    | 3   | f | 14     | 00     |
+|                      |   AC Serial No.  |          | On/Off | Mode | Fan |   | Set Temp | Room Temp (On internal temp sensor thermostats only, otherwise send 00) |
+| -------------------- | ---------------- | -------- | ------ | ---- | --- | - | -------- | --------- |
+| 19aa711344eba3054110 | 000054ef44ca2972 | 0e200055 | 1      | 1    | 3   | f | 14       | 00        |
 
-                                            On/Off
 19aa711344eba3054110000054ef44ca29720e200055113f1400 // On
 19aa711344eca2054110000054ef44ca29720e200055013f1400 // Off
 19aa711344eda1054110000054ef44ca29720e200055113f1400
 19aa711344eea0054110000054ef44ca29720e200055013f1400
 19aa711344fc92054110000054ef44ca29720e200055013f1200
 
-                                                Temperature
 19aa711344fa94054110000054ef44ca29720e200055113f1300 // 19
 19aa711344fb93054110000054ef44ca29720e200055113f1200 // 18
 
-                                             Mode
 19aa711344008e054110000054ef44ca29720e200055103f1200 // Heat
 19aa711344028c054110000054ef44ca29720e200055113f1200 // Cold
 
-                                              Fan
 19aa7113440688054110000054ef44ca29720e200055110f1200 // Low
 19aa7113440a84054110000054ef44ca29720e200055111f1200 // Medium
 19aa7113440c82054110000054ef44ca29720e200055112f1200 // High
@@ -129,9 +120,9 @@ Will be needed to properly structured and organized.
 39aa7133442648024130604626b90804cf8cdf3c88ced800158d0004054d1308001fa9160a060ab5b1c7b0c6a5c5e4b5c40000000000012e0100
 
 ### Current state
-| Data Size |      | Command Size |    |      |      | Params Size |  AC Serial No.   |          | On/Off | Mode | Fan |   | S.Temp | R.Temp (On internal temperature sensor thermostats only, otherwise send 00) |
-| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | ------ | ---- | --- | - | ------ | -- |
-| 19        | aa71 | 13           | 44 | f599 | 0541 | 10          | 000054ef44ca2972 | 0e200055 | 1      | 1    | 3   | c | 17     | 00 |
+| Data Size |      | Command Size |    |      |      | Params Size |  AC Serial No.   |          | On/Off | Mode | Fan |   | Set Temp | Room Temp (On internal temperature sensor thermostats only, otherwise send 00) |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | ------ | ---- | --- | - | -------- | --------- |
+| 19        | aa71 | 13           | 44 | f599 | 0541 | 10          | 000054ef44ca2972 | 0e200055 | 1      | 1    | 3   | c | 17       | 00        |
 
 #### For external temperature sensor thermostat
 19aa7113443757054110000054ef44ca29720e200055013f1200 
