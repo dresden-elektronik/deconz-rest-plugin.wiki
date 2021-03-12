@@ -5,6 +5,7 @@ Will be needed to properly structured and organized.
 ——————————————————————Control from S1——————————————————————
 
 // Thermostat
+
                      |  AC Serial No.   |          | On/Off | Mode | Fan |   | S.Temp | R.Temp
 19aa7213847dd0014110 | 000054ef44ca2972 | 0e200055 | 0      | 1    | 3   | f | 12     | 68
 
