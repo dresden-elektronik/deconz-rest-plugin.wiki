@@ -85,10 +85,8 @@ Will be needed to properly structured and organized.
 | --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | --- |
 | 3a        | aa71 | 34           | 44 | 313c | 0241 | 31          | 60356df203 | 54ef4410000505b7 | 000054ef44ca2972 | 0e200055 | 17   | 08060abfd5b5f7d1b9cbf5d7b4000000000000012e0000 |
 
-#### With external temperature sensor
-3aaa713444ef7e0241316044f76a0304cf8cdf3c88ced8000054ef44ca29720e2000551708060abfd5b5f7d1b9cbf5d7b4000000000000012e0000
-#### With internal temperature sensor
-38aa713244204f02412f604626b90304cf8cdf3c88ced800158d0004054d130e020055150a0608bfd8d6c6d7b4ccac000000000000012e0000
+3aaa713444ef7e0241316044f76a0304cf8cdf3c88ced8000054ef44ca29720e2000551708060abfd5b5f7d1b9cbf5d7b4000000000000012e0000 // With external temperature sensor
+38aa713244204f02412f604626b90304cf8cdf3c88ced800158d0004054d130e020055150a0608bfd8d6c6d7b4ccac000000000000012e0000 // With internal temperature sensor
 
 ### Seems to configure the Online/Offline state functionality
 | Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |    |
@@ -149,11 +147,8 @@ Will be needed to properly structured and organized.
 | --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | -------- |
 | 19        | aa71 | 13           | 44 | 3856 | 0541 | 10          | 000054ef44ca2972 | 080007fd | 00000001 |
 
-#### Offline
-19aa7113443856054110000054ef44ca2972080007fd00000000
-#### Online
-19aa711344f698054110000054ef44ca2972080007fd00000001
-
+19aa7113443856054110000054ef44ca2972080007fd00000000 // Offline
+19aa711344f698054110000054ef44ca2972080007fd00000001 // Online
 19aa711344286605411000158d0004054d13080007fd00000001
 
 ### The name of the AC
