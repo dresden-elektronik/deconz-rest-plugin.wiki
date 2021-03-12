@@ -1,3 +1,32 @@
+## Aqara S1 Smart Scene Panel (lumi.switch.n4anc4)
+
+### Technical reporting details
+| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
+| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
+| 00F7      | FCC0                          | 1        | Octet String | 64                      |
+| fff2      | FCC0                          | 1        | Octet String | 64                      |
+
+### fff2 is write only and is being reported from the device, this is used as both ways communication.
+### Reported data on fff2
+| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
+| -------- | --------------- | --------- | ----------- | ----- | ----------- |
+| 03 | 28 | Signed 8-bit integer | 17 | 23 | Device Temperature |
+| 05 | 21 | Unsigned 16-bit integer | 1200 | 18 | Power outages |
+| 08 | 21 | Unsigned 16-bit integer | 1402 | 532 | Unknown |
+| 09 | 21 | Unsigned 16-bit integer | 0001 | 256 | Unknown |
+| 0b | 20 | Unsigned 8-bit integer | 00 | 0 | Unknown |
+| 64 | 10 | Boolean | 00 | False | On/off |
+| 95 | 39 | Single precision | 00000000 | 0 | Current |
+| 96 | 39 | Single precision | 90391145 | 2323.59766 | Voltage |
+| 97 | 39 | Single precision | 00000000 | 0 | Consumption |
+| 98 | 39 | Single precision | 00000000 | 0 | Power |
+| 9a | 20 | Unsigned 8-bit integer | 00 | 0 | Unknown |
+
+
+
+
+
+
 ### A Draft with my analysis of this device's protocol
 
 Will be needed to properly structured and organized.
@@ -397,9 +426,9 @@ Bulb No. = A digit of the bulb in the logic order (for example, for slot 0 make 
 Light No. = The slot of the light in the Panel's GUI (seems to have 5 slots available [0-4])
 
 ### Seems to configure the basics and On/Off functionality (This command is longer than 40 [Hex] in size so it separated to 2 commands)
-| Data Size |      | CMD Size | CMD Type | CMD ID |      |      | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |              |
-| --------- | ---- | -------- | -------- | ------ | ---- | ---- | ----------- | -------- | -------- | - | ---------------- | ---------------- | -------- | ---- | ----------------- |
-| 40        | aa71 | 38       | 46       | 6502   | 01ff | 0241 | 40          | 60462b17 | 1        | b | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 04010055 | 26   | 0a0508bfaab9d8d7b4 ccac08bfaab9d8d7b4 ccac08bfaab9d8d7b4 |
+| Data Size |      | CMD Size | CMD Type | CMD ID |      |      | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                                          |
+| --------- | ---- | -------- | -------- | ------ | ---- | ---- | ----------- | -------- | -------- | - | ---------------- | ---------------- | -------- | ---- | -------------------------------------------------------- |
+| 40        | aa71 | 38       | 46       | 6502   | 01ff | 0241 | 40          | 60462b17 | 1        | a | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 04010055 | 26   | 0a0508bfaab9d8d7b4 ccac08bfaab9d8d7b4 ccac08bfaab9d8d7b4 |
 
 ### A continue of the command
 | Data Size |      | CMD Size | CMD Type | CMD ID |      |                   | Light No. |      |
@@ -412,40 +441,40 @@ Light No. = The slot of the light in the Panel's GUI (seems to have 5 slots avai
 13aa710b460202028eccac000000000001513300
 
 ### Seems to configure the Brightness functionality
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size | Light ID |    |   Panel Serial   |   Light Serial   |          | Size |                                           | Light No. |  |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | -------- | -- | ---------------- | ---------------- | -------- | ---- | -- | ------------ | ---- |
-| 3a        | aa71 | 34       | 44       | 6607 | 0241 | 31          | 60462b17 | 1c | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e010055 | 17   | 0a050ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0         | 0400 |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                           | Light No. |      |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | -------- | -------- | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------------- | --------- | ---- |
+| 3a        | aa71 | 34       | 44       | 6607 | 0241 | 31          | 60462b17 | 1        | b | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e010055 | 17   | 0a050ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0         | 0400 |
 
 3aaa713444660702413160462b171c04cf8cdf3c88ced800158d00054e6c160e010055170a050ac1c1b6c8b0d9b7d6b1c800000000000001500400
 3aaa713444036a02413160464ee22204cf8cdf3c88ced800158d00057313660e010055170a050ac1c1b6c8b0d9b7d6b1c800000000000001510400
 
 ### Seems to configure the Color Temperature functionality (I need to send this command to enable the light page, but if i want only see brightness option i can set the Light No. to anything out of the Lights slots range [Light No. + 5] and it will just avoid it and remove the CT options from the screen, i need to inspect how to avoid this need...)
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size | Light ID |    |   Panel Serial   |   Light Serial   |          | Size |                                   | Light No. |   |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | -------- | -- | ---------------- | ---------------- | -------- | ---- | -- | ------------ | ---- |
-| 36        | aa71 | 30       | 44       | 670a | 0241 | 2d          | 60462b17 | 1d | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e020055 | 13   | 0a0506c9abcec2d6b5000000000000015 | 0         | 0300 |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                   | Light No. |      |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | -------- | -------- | - | ---------------- | ---------------- | -------- | ---- | --------------------------------- | --------- | ---- |
+| 36        | aa71 | 30       | 44       | 670a | 0241 | 2d          | 60462b17 | 1        | c | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e020055 | 13   | 0a0506c9abcec2d6b5000000000000015 | 0         | 0300 |
 
 36aa713044670a02412d60462b171d04cf8cdf3c88ced800158d00054e6c160e020055130a0506c9abcec2d6b500000000000001500300
 36aa713044046d02412d60464ee22304cf8cdf3c88ced800158d00057313660e020055130a0506c9abcec2d6b500000000000001510300
 
 ### Seems to configure the Light Name functionality
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size | Light ID |    |   Panel Serial   |   Light Serial   |          | Size |                                     | Light No. |    |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | -------- | -- | ---------------- | ---------------- | -------- | ---- | -- | ------------ | ---- |
-| 37        | aa71 | 31       | 44       | 6907 | 0241 | 2e          | 60462b17 | 1f | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 08001fa5 | 14   | 0a0508c9e8b1b8c3fbb3c60000000000015 | 0         | 0b00 |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                     | Light No. |      |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | -------- | -------- | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | --------- | ---- |
+| 37        | aa71 | 31       | 44       | 6907 | 0241 | 2e          | 60462b17 | 1        | e | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 08001fa5 | 14   | 0a0508c9e8b1b8c3fbb3c60000000000015 | 0         | 0b00 |
 
 37aa713144690702412e60462b171f04cf8cdf3c88ced800158d00054e6c1608001fa5140a0508c9e8b1b8c3fbb3c6000000000001500b00
 37aa713144056b02412e60464ee22504cf8cdf3c88ced800158d000573136608001fa5140a0508c9e8b1b8c3fbb3c6000000000001510b00
 
 ### Seems to configure the Online/Offline state functionality
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size | Light ID |    |   Panel Serial   |   Light Serial   |          | Size |                                         | Light No. |    |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | -------- | -- | ---------------- | ---------------- | -------- | ---- | -- | ------------ | ---- |
-| 39        | aa71 | 33       | 44       | 6a04 | 0241 | 30          | 60462b17 | 20 | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 080007fd | 16   | 0a050ac9e8b1b8d4dacfdfc0eb0000000000015 | 0         | 3d00 |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                         | Light No. |      |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | -------- | -------- | - | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | --------- | ---- |
+| 39        | aa71 | 33       | 44       | 6a04 | 0241 | 30          | 60462b17 | 1        | f | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 080007fd | 16   | 0a050ac9e8b1b8d4dacfdfc0eb0000000000015 | 0         | 3d00 |
 
 39aa7133446a0402413060462b172004cf8cdf3c88ced800158d00054e6c16080007fd160a050ac9e8b1b8d4dacfdfc0eb000000000001503d00
 39aa713344076702413060464ee22604cf8cdf3c88ced800158d0005731366080007fd160a050ac9e8b1b8d4dacfdfc0eb000000000001513d00
 
 ### Light Name
 | Data Size |      | CMD Size | CMD Type |      |      | Params Size |   Light Serial   |          | Name Length | The name                     |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------------- | -------- | ----------- | ---------------------------  |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------------- | -------- | ----------- | ---------------------------- |
 | 24        | aa71 | 1e       | 44       | 7013 | 0541 | 1b          | 00158d00054e6c16 | 08001fa5 | 0e          | 4c4544204c696768742042756c62 |
 
 24aa711e44701305411b00158d00054e6c1608001fa50e4c4544204c696768742042756c62
