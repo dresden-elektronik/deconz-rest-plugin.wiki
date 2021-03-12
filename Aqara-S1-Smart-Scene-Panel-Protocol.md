@@ -1,39 +1,12 @@
-## Aqara S1 Smart Scene Panel (lumi.switch.n4anc4)
-
-### Technical reporting details
-| Attribute | Manufacturer specific cluster | Endpoint | Data type    | Typical length in bytes |
-| --------- | ----------------------------- | -------- | ------------ | ----------------------- |
-| 00F7      | FCC0                          | 1        | Octet String | 64                      |
-| fff2      | FCC0                          | 1        | Octet String | 64                      |
-
-### fff2 is write only and is being reported from the device, this is used as both ways communication.
-### Reported data on fff2
-| Tag (hex)| Data type (hex) | Data type | Value (hex) | Value | Description |
-| -------- | --------------- | --------- | ----------- | ----- | ----------- |
-| 03 | 28 | Signed 8-bit integer | 17 | 23 | Device Temperature |
-| 05 | 21 | Unsigned 16-bit integer | 1200 | 18 | Power outages |
-| 08 | 21 | Unsigned 16-bit integer | 1402 | 532 | Unknown |
-| 09 | 21 | Unsigned 16-bit integer | 0001 | 256 | Unknown |
-| 0b | 20 | Unsigned 8-bit integer | 00 | 0 | Unknown |
-| 64 | 10 | Boolean | 00 | False | On/off |
-| 95 | 39 | Single precision | 00000000 | 0 | Current |
-| 96 | 39 | Single precision | 90391145 | 2323.59766 | Voltage |
-| 97 | 39 | Single precision | 00000000 | 0 | Consumption |
-| 98 | 39 | Single precision | 00000000 | 0 | Power |
-| 9a | 20 | Unsigned 8-bit integer | 00 | 0 | Unknown |
-
-
-
-
-
-
 ### A Draft with my analysis of this device's protocol
 
 Will be needed to properly structured and organized.
 
+## Aqara S1 Smart Scene Panel (lumi.switch.n4anc4)
+
 # General Commands Structure:
 
-## All commands is on attribute 0xfff2 on 0xfcc0 cluster except the device settings and internal relays switches which is described on the bottom of this page.
+## All commands is on attribute 0xfff2 (Octet String which is write only and being reported as responses or triggers on the device) on 0xfcc0 cluster except the device settings and internal relays switches which is described on the bottom of this page.
 
 ### The command is built from an Header and Content:
 The Header: Contains an encapsulation of the data with some metadata info and integrity info and contains: Total ZCL command Size, some type of command (aa71 to device, aa72 from device and aa73 is for all scenes transactions [config and usage]), ZCL command size, ZCL command type (84 from device, 44 to device, 46 to device via multiple commands which adds another field for CMD ID which designate the whole device command for joining it with more ZCL commands) and some counter with length combination.
