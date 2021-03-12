@@ -195,13 +195,14 @@ Will be needed to properly structured and organized.
 
 ## Remove thermostat page
 
-Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   | Erasing data (probably)
-22        | aa71 | 1c           | 44 | 98ed | 0441 | 19          | 6044f0ed03 | 04cf8cdf3c88ced8 | 000000000000000000000000
-22        | aa71 | 1c           | 44 | 99ec | 0441 | 19          | 6044f0ed04 | 04cf8cdf3c88ced8 | 000000000000000000000000
-22        | aa71 | 1c           | 44 | 9aeb | 0441 | 19          | 6044f0ed05 | 04cf8cdf3c88ced8 | 000000000000000000000000
-22        | aa71 | 1c           | 44 | 9bea | 0441 | 19          | 6044f0ed06 | 04cf8cdf3c88ced8 | 000000000000000000000000
-22        | aa71 | 1c           | 44 | 9ce9 | 0441 | 19          | 6044f0ed07 | 04cf8cdf3c88ced8 | 000000000000000000000000
-22        | aa71 | 1c           | 44 | 9de8 | 0441 | 19          | 6044f0ed08 | 04cf8cdf3c88ced8 | 000000000000000000000000
+| Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   | Erasing data (probably)  |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------- | ---------------- | ------------------------ |
+| 22        | aa71 | 1c           | 44 | 98ed | 0441 | 19          | 6044f0ed03 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa71 | 1c           | 44 | 99ec | 0441 | 19          | 6044f0ed04 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa71 | 1c           | 44 | 9aeb | 0441 | 19          | 6044f0ed05 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa71 | 1c           | 44 | 9bea | 0441 | 19          | 6044f0ed06 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa71 | 1c           | 44 | 9ce9 | 0441 | 19          | 6044f0ed07 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa71 | 1c           | 44 | 9de8 | 0441 | 19          | 6044f0ed08 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
 
 22aa711c4498ed0441196044f0ed0304cf8cdf3c88ced8000000000000000000000000
 22aa711c4499ec0441196044f0ed0404cf8cdf3c88ced8000000000000000000000000
@@ -211,49 +212,53 @@ Data Size |      | Command Size |    |      |      | Params Size |            | 
 22aa711c449de80441196044f0ed0804cf8cdf3c88ced8000000000000000000000000
 
 
-################################################### Setup external thermostat ###################################################
+## Setup external temperature sensor
 This will also update the Indoor temperature of the AC page if configured as thermostat without internal temp sensor.
 
-Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |   Sensor Serial  |
-3c        | aa71 | 36           | 44 | 4a21 | 0241 | 33          | 604a55b701 | 04cf8cdf3c88ced8 | 00158d0005437358 | 000100551908023e00640a74656d706572617475720000000000012c0600
+| Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |   Sensor Serial  |                |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------------- |
+| 3c        | aa71 | 36           | 44 | 4a21 | 0241 | 33          | 604a55b701 | 04cf8cdf3c88ced8 | 00158d0005437358 | 000100551908023e00640a74656d706572617475720000000000012c0600 |
 
 3caa7136444a21024133604a55b70104cf8cdf3c88ced800158d0005437358000100551908023e00640a74656d706572617475720000000000012c0600
 
 
-Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |   Sensor Serial  |
-3a        | aa71 | 34           | 44 | 4b22 | 0241 | 31          | 604a55b702 | 04cf8cdf3c88ced8 | 00158d0005437358 | 000200551708021d00640868756d69646974790000000000012c0900
+| Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |   Sensor Serial  |                |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------------- |
+| 3a        | aa71 | 34           | 44 | 4b22 | 0241 | 31          | 604a55b702 | 04cf8cdf3c88ced8 | 00158d0005437358 | 000200551708021d00640868756d69646974790000000000012c0900 |
 
 3aaa7134444b22024131604a55b70204cf8cdf3c88ced800158d0005437358000200551708021d00640868756d69646974790000000000012c0900
 
 
-19 aa71 13 44 4c42 0541 10 00158d0005437358 0001 0055 45145000 // The first temp set
-19 aa71 13 44 4d41 0541 10 00158d0005437358 0002 0055 45b5a800 // The first humid set
+19 aa71 13 44 4c42 0541 10 00158d0005437358 0001 0055 45145000 // The first temperature set
+19 aa71 13 44 4d41 0541 10 00158d0005437358 0002 0055 45b5a800 // The first humidity set
 
 19aa7113444c4205411000158d00054373580001005545145000
 19aa7113444d4105411000158d00054373580002005545b5a800
 
 
-################################################### Update external thermostat state ###################################################
+## Update external temperature sensor state
 This will also update the Indoor temperature of the AC page if configured as thermostat without internal temp sensor.
 
 * Param No.: 01=The temperature, 02=The Humidity
-Data Size |      | Command Size |    |      |      | Params Size |   Sensor Serial  | Param No. |      | The value
-19        | aa71 | 13           | 44 | 3f4f | 0541 | 10          | 00158d0005437358 | 0002      | 0055 | 45aef000
+| Data Size |      | Command Size |    |      |      | Params Size |   Sensor Serial  | Param No. |      | The value |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | --------- | ---- | --------- |
+| 19        | aa71 | 13           | 44 | 3f4f | 0541 | 10          | 00158d0005437358 | 0002      | 0055 | 45aef000  |
 
 f2ff4119aa7113443e5005411000158d0005437358000100554508f000
 f2ff4119aa7113443f4f05411000158d00054373580002005545aef000
 
 
-################################################### Disable external thermostat ###################################################
+## Disable external temperature sensor
 
-Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   | Erasing data (probably)
-22        | aa71 | 1c           | 44 | 483d | 0441 | 19          | 604a556a01 | 04cf8cdf3c88ced8 | 000000000000000000000000
-22        | aa71 | 1c           | 44 | 493c | 0441 | 19          | 604a556a02 | 04cf8cdf3c88ced8 | 000000000000000000000000
+| Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   | Erasing data (probably)  |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------- | ---------------- | ------------------------ |
+| 22        | aa71 | 1c           | 44 | 483d | 0441 | 19          | 604a556a01 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa71 | 1c           | 44 | 493c | 0441 | 19          | 604a556a02 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
 
 22aa711c44483d044119604a556a0104cf8cdf3c88ced8000000000000000000000000
 22aa711c44493c044119604a556a0204cf8cdf3c88ced8000000000000000000000000
 
-################################################### Set/Change/Remove a scene ###################################################
+## Set/Change/Remove a scene
 It seems that the first command sent only if there is unoccupied scene slot, and it becomes shorter as there is more scenes slot being used (simply contains the list of unused slots name/id).
 The rest of the commands seems to be a sequence (one after another, see the trimming and resuming non-fittable long sequences below) of the scenes in this format:
 scene slot name/id, scene serial (hub issued on scene creation - 8 bytes), symbol, name length, name...
@@ -315,98 +320,110 @@ scene slot name/id, scene serial (hub issued on scene creation - 8 bytes), symbo
 40aa73384650030210bb04bbb0000c0841207363656e653260469dc0040b5caad1748050000c0841207363656e653360469dc0050b5caf6c7b7bb0000c08412073
 24aa731c465003032b63656e653460469dc0060b5caf81b4bbb0000c0841207363656e6535
 
-################################################### Set a CT Bulb ###################################################
+## Set a CT Bulb
 
 Light serial = MAC of the bulb
 Bulb No. = A digit of the bulb in the logic order (for example, for slot 0 make this 1 and 1=2, 2=3 etc...)
 Light No. = The slot of the light in the Panel's GUI (seems to have 5 slots available [0-4])
 
-// Seems to configure the basics and On/Off functionality (This command is longer than 40 in size so it seperated to 2 commands)
-Data Size |      | Command Size |    | CMD ID |      |      | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |
-40        | aa71 | 38           | 46 | 6502   | 01ff | 0241 | 40          | 60462b17 | 1        | b | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 04010055 | 26   | 0a0508bfaab9d8d7b4 ccac08bfaab9d8d7b4 ccac08bfaab9d8d7b4
+### Seems to configure the basics and On/Off functionality (This command is longer than 40 [Hex] in size so it separated to 2 commands)
+| Data Size |      | Command Size |    | CMD ID |      |      | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |              |
+| --------- | ---- | ------------ | -- | ------ | ---- | ---- | ----------- | -------- | -------- | - | ---------------- | ---------------- | -------- | ---- | ----------------- |
+| 40        | aa71 | 38           | 46 | 6502   | 01ff | 0241 | 40          | 60462b17 | 1        | b | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 04010055 | 26   | 0a0508bfaab9d8d7b4 ccac08bfaab9d8d7b4 ccac08bfaab9d8d7b4 |
 
-// A continue of the command
-Data Size |      | Command Size |    | CMD ID |      |                   | Light No. |
-13        | aa71 | 0b           | 46 | 6502   | 022b | ccac0000000000015 | 0         | 3300
+### A continue of the command
+| Data Size |      | Command Size |    | CMD ID |      |                   | Light No. |      |
+| --------- | ---- | ------------ | -- | ------ | ---- | ----------------- | --------- | ---- |
+| 13        | aa71 | 0b           | 46 | 6502   | 022b | ccac0000000000015 | 0         | 3300 |
 
 40aa713846650201ff02414060462b171b04cf8cdf3c88ced800158d00054e6c1604010055260a0508bfaab9d8d7b4ccac08bfaab9d8d7b4ccac08bfaab9d8d7b4
 13aa710b466502022bccac000000000001503300
 40aa7138460202016202414060464ee22104cf8cdf3c88ced800158d000573136604010055260a0508bfaab9d8d7b4ccac08bfaab9d8d7b4ccac08bfaab9d8d7b4
 13aa710b460202028eccac000000000001513300
 
-// Seems to configure the Brightness functionality
-Data Size |      | Command Size |    |      |      | Params Size | Light ID |    |   Panel Serial   |   Light Serial   |          | Size |                                           | Light No. |
-3a        | aa71 | 34           | 44 | 6607 | 0241 | 31          | 60462b17 | 1c | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e010055 | 17   | 0a050ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0         | 0400
+### Seems to configure the Brightness functionality
+| Data Size |      | Command Size |    |      |      | Params Size | Light ID |    |   Panel Serial   |   Light Serial   |          | Size |                                           | Light No. |  |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | -------- | -- | ---------------- | ---------------- | -------- | ---- | -- | ------------ | ---- |
+| 3a        | aa71 | 34           | 44 | 6607 | 0241 | 31          | 60462b17 | 1c | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e010055 | 17   | 0a050ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0         | 0400 |
 
 3aaa713444660702413160462b171c04cf8cdf3c88ced800158d00054e6c160e010055170a050ac1c1b6c8b0d9b7d6b1c800000000000001500400
 3aaa713444036a02413160464ee22204cf8cdf3c88ced800158d00057313660e010055170a050ac1c1b6c8b0d9b7d6b1c800000000000001510400
 
-// Seems to configure the Color Temperature functionality (I need to send this command to enable the light page, but if i want only see brightness option i can set the Light No. to anything out of the Lights slots range [Light No. + 5] and it will just avoid it and remove the CT options from the screen, i need to inspect how to avoid this need...)
-Data Size |      | Command Size |    |      |      | Params Size | Light ID |    |   Panel Serial   |   Light Serial   |          | Size |                                   | Light No. |
-36        | aa71 | 30           | 44 | 670a | 0241 | 2d          | 60462b17 | 1d | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e020055 | 13   | 0a0506c9abcec2d6b5000000000000015 | 0         | 0300
+### Seems to configure the Color Temperature functionality (I need to send this command to enable the light page, but if i want only see brightness option i can set the Light No. to anything out of the Lights slots range [Light No. + 5] and it will just avoid it and remove the CT options from the screen, i need to inspect how to avoid this need...)
+| Data Size |      | Command Size |    |      |      | Params Size | Light ID |    |   Panel Serial   |   Light Serial   |          | Size |                                   | Light No. |   |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | -------- | -- | ---------------- | ---------------- | -------- | ---- | -- | ------------ | ---- |
+| 36        | aa71 | 30           | 44 | 670a | 0241 | 2d          | 60462b17 | 1d | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e020055 | 13   | 0a0506c9abcec2d6b5000000000000015 | 0         | 0300 |
 
 36aa713044670a02412d60462b171d04cf8cdf3c88ced800158d00054e6c160e020055130a0506c9abcec2d6b500000000000001500300
 36aa713044046d02412d60464ee22304cf8cdf3c88ced800158d00057313660e020055130a0506c9abcec2d6b500000000000001510300
 
-// Seems to configure the Light Name functionality
-Data Size |      | Command Size |    |      |      | Params Size | Light ID |    |   Panel Serial   |   Light Serial   |          | Size |                                     | Light No. |
-37        | aa71 | 31           | 44 | 6907 | 0241 | 2e          | 60462b17 | 1f | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 08001fa5 | 14   | 0a0508c9e8b1b8c3fbb3c60000000000015 | 0         | 0b00
+### Seems to configure the Light Name functionality
+| Data Size |      | Command Size |    |      |      | Params Size | Light ID |    |   Panel Serial   |   Light Serial   |          | Size |                                     | Light No. |    |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | -------- | -- | ---------------- | ---------------- | -------- | ---- | -- | ------------ | ---- |
+| 37        | aa71 | 31           | 44 | 6907 | 0241 | 2e          | 60462b17 | 1f | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 08001fa5 | 14   | 0a0508c9e8b1b8c3fbb3c60000000000015 | 0         | 0b00 |
 
 37aa713144690702412e60462b171f04cf8cdf3c88ced800158d00054e6c1608001fa5140a0508c9e8b1b8c3fbb3c6000000000001500b00
 37aa713144056b02412e60464ee22504cf8cdf3c88ced800158d000573136608001fa5140a0508c9e8b1b8c3fbb3c6000000000001510b00
 
-// Seems to configure the Online/Offline state functionality
-Data Size |      | Command Size |    |      |      | Params Size | Light ID |    |   Panel Serial   |   Light Serial   |          | Size |                                         | Light No. |
-39        | aa71 | 33           | 44 | 6a04 | 0241 | 30          | 60462b17 | 20 | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 080007fd | 16   | 0a050ac9e8b1b8d4dacfdfc0eb0000000000015 | 0         | 3d00
+### Seems to configure the Online/Offline state functionality
+| Data Size |      | Command Size |    |      |      | Params Size | Light ID |    |   Panel Serial   |   Light Serial   |          | Size |                                         | Light No. |    |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | -------- | -- | ---------------- | ---------------- | -------- | ---- | -- | ------------ | ---- |
+| 39        | aa71 | 33           | 44 | 6a04 | 0241 | 30          | 60462b17 | 20 | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 080007fd | 16   | 0a050ac9e8b1b8d4dacfdfc0eb0000000000015 | 0         | 3d00 |
 
 39aa7133446a0402413060462b172004cf8cdf3c88ced800158d00054e6c16080007fd160a050ac9e8b1b8d4dacfdfc0eb000000000001503d00
 39aa713344076702413060464ee22604cf8cdf3c88ced800158d0005731366080007fd160a050ac9e8b1b8d4dacfdfc0eb000000000001513d00
 
-// Light Name
-Data Size |      | Command Size |    |      |      | Params Size |   Light Serial   |          | Name Length | The name
-24        | aa71 | 1e           | 44 | 7013 | 0541 | 1b          | 00158d00054e6c16 | 08001fa5 | 0e          | 4c4544204c696768742042756c62
+### Light Name
+| Data Size |      | Command Size |    |      |      | Params Size |   Light Serial   |          | Name Length | The name                     |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | ----------- | ---------------------------  |
+| 24        | aa71 | 1e           | 44 | 7013 | 0541 | 1b          | 00158d00054e6c16 | 08001fa5 | 0e          | 4c4544204c696768742042756c62 |
 
 24aa711e44701305411b00158d00054e6c1608001fa50e4c4544204c696768742042756c62
 26aa7120440b7605411d00158d000573136608001fa5104c4544204c696768742042756c622d31
 
-// On/Off
-Data Size |      | Command Size |    |      |      | Params Size |   Light Serial   |          | On/Off
-19        | aa71 | 13           | 44 | 6826 | 0541 | 10          | 00158d00054e6c16 | 04010055 | 00000001
+### On/Off
+| Data Size |      | Command Size |    |      |      | Params Size |   Light Serial   |          | On/Off   |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa71 | 13           | 44 | 6826 | 0541 | 10          | 00158d00054e6c16 | 04010055 | 00000001 |
 
 19aa711344682605411000158d00054e6c160401005500000001
 19aa711344068805411000158d00057313660401005500000001
 
-// Brightness (00-64[0-100])
-Data Size |      | Command Size |    |      |      | Params Size |   Light Serial   |          | Brightness
-19        | aa71 | 13           | 44 | 6b23 | 0541 | 10          | 00158d00054e6c16 | 0e010055 | 00000057
+### Brightness (00-64[0-100])
+| Data Size |      | Command Size |    |      |      | Params Size |   Light Serial   |          | Brightness |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | ---------- |
+| 19        | aa71 | 13           | 44 | 6b23 | 0541 | 10          | 00158d00054e6c16 | 0e010055 | 00000057   |
 
 19aa7113446b2305411000158d00054e6c160e01005500000057
 19aa711344088605411000158d00057313660e01005500000064
 
-// Color temperature (9a[154]-172[370])
-Data Size |      | Command Size |    |      |      | Params Size |   Light Serial   |          | Color Temperature
-19        | aa71 | 13           | 44 | 6d21 | 0541 | 10          | 00158d00054e6c16 | 0e020055 | 00000100
+### Color temperature (9a[154]-172[370])
+| Data Size |      | Command Size |    |      |      | Params Size |   Light Serial   |          | Color Temperature |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | ----------------- |
+| 19        | aa71 | 13           | 44 | 6d21 | 0541 | 10          | 00158d00054e6c16 | 0e020055 | 00000100          |
 
 19aa7113446d2105411000158d00054e6c160e02005500000100
 19aa711344098505411000158d00057313660e02005500000099
 
-// Online/Offline (Same as Thermostats)
-Data Size |      | Command Size |    |      |      | Params Size |   Light Serial   |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode)
-19        | aa71 | 13           | 44 | 6f1f | 0541 | 10          | 00158d00054e6c16 | 080007fd | 00000001
+### Online/Offline (Same as Thermostats)
+| Data Size |      | Command Size |    |      |      | Params Size |   Light Serial   |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa71 | 13           | 44 | 6f1f | 0541 | 10          | 00158d00054e6c16 | 080007fd | 00000001 |
 
 19aa7113446f1f05411000158d00054e6c16080007fd00000001 // Online
 19aa7113440c8205411000158d0005731366080007fd00000000 // Offline
 
 
-################################################### Remove a CT Bulb ###################################################
+## Remove a CT Bulb
 It seems that the first command (per bulb) is enough to just disable and remove its page from the panel...
 
-Data Size |      | Command Size |    | CMD ID |      | Params Size |          | Bulb No. |   |   Panel Serial   | Erasing data (probably)
-22        | aa71 | 1c           | 44 | 4441   | 0441 | 19          | 6046aee4 | 1        | a | 04cf8cdf3c88ced8 | 000000000000000000000000
-22        | aa71 | 1c           | 44 | 4540   | 0441 | 19          | 6046aee4 | 1        | b | 04cf8cdf3c88ced8 | 000000000000000000000000
-22        | aa71 | 1c           | 44 | 463f   | 0441 | 19          | 6046aee4 | 1        | c | 04cf8cdf3c88ced8 | 000000000000000000000000
-22        | aa71 | 1c           | 44 | 473e   | 0441 | 19          | 6046aee4 | 1        | e | 04cf8cdf3c88ced8 | 000000000000000000000000
-22        | aa71 | 1c           | 44 | 483d   | 0441 | 19          | 6046aee4 | 1        | f | 04cf8cdf3c88ced8 | 000000000000000000000000
+| Data Size |      | Command Size |    |      |      | Params Size |          | Bulb No. |   |   Panel Serial   | Erasing data (probably)  |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | -------- | -------- | - | ---------------- | ------------------------ |
+| 22        | aa71 | 1c           | 44 | 4441 | 0441 | 19          | 6046aee4 | 1        | a | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa71 | 1c           | 44 | 4540 | 0441 | 19          | 6046aee4 | 1        | b | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa71 | 1c           | 44 | 463f | 0441 | 19          | 6046aee4 | 1        | c | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa71 | 1c           | 44 | 473e | 0441 | 19          | 6046aee4 | 1        | e | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa71 | 1c           | 44 | 483d | 0441 | 19          | 6046aee4 | 1        | f | 04cf8cdf3c88ced8 | 000000000000000000000000 |
 
 22aa711c4444410441196046aee41a04cf8cdf3c88ced8000000000000000000000000
 22aa711c4445400441196046aee41b04cf8cdf3c88ced8000000000000000000000000
@@ -415,7 +432,7 @@ Data Size |      | Command Size |    | CMD ID |      | Params Size |          | 
 22aa711c44483d0441196046aee41f04cf8cdf3c88ced8000000000000000000000000
 
 
-################################################### Configure the switches ###################################################
+## Configure the switches
 // Set available switches
 0: No Switches (No page shown)
 1: Switch No. 1
@@ -427,13 +444,14 @@ Data Size |      | Command Size |    | CMD ID |      | Params Size |          | 
 7: All Switches (1 to 3)
 
 // Set name and Icon (01-0b available)
-Params Size | Icon Index | The name
-08          | 02         | 4d617374657232
+| Params Size | Icon Index | The name       |
+| ----------- | ---------- | -------------- |
+| 08          | 02         | 4d617374657232 |
 
 08024d617374657232
 
 
-################################################### Configure the settings ###################################################
+## Configure the settings
 There is many configurations available on the cluster (via seperate attributes), so here's only a comments on their limits and how to use them.
 
 Standby Time: In seconds. Never = 65535 (Notice you can set the standby setting to off regardless if this)
