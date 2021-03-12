@@ -4,7 +4,7 @@ Will be needed to properly structured and organized.
 
 ——————————————————————Control from S1——————————————————————
 
-// Thermostat
+## Thermostat
 
 |                      |  AC Serial No.   |          | On/Off | Mode | Fan |   | S.Temp | R.Temp |
 | -------------------- | ---------------- | -------- | ------ | ---- | --- | - | ------ | ------ |
@@ -43,7 +43,7 @@ Will be needed to properly structured and organized.
 19aa7213847dd0014110000054ef44ca29720e200055110f1474 // 28
 
 
-// Scene 1 activated
+## Scene 1 activated
 19aa731384a0ac034110b70505001044ef540b410575da405000
 19aa731384a1ab034110b70505001044ef540b410575da405000
 19aa731384a2aa034110b70505001044ef540b410575da405000
@@ -51,9 +51,10 @@ Will be needed to properly structured and organized.
 
 ——————————————————————Control state of S1——————————————————————
 
-// Thermostat
-                     |   AC Serial No.  |	         | On/Off | Mode | Fan |   | S.Temp | R.Temp (On internal temp sensor thermostats only, otherwise send 00)
-19aa711344eba3054110 | 000054ef44ca2972 |	0e200055 | 1      | 1    | 3   | f | 14     | 00
+## Thermostat
+|                      |   AC Serial No.  |          | On/Off | Mode | Fan |   | S.Temp | R.Temp (On internal temp sensor thermostats only, otherwise send 00) |
+| -------------------- | ---------------- | -------- | ------ | ---- | --- | - | ------ | ------ |
+| 19aa711344eba3054110 | 000054ef44ca2972 | 0e200055 | 1      | 1    | 3   | f | 14     | 00     |
 
                                             On/Off
 19aa711344eba3054110000054ef44ca29720e200055113f1400 // On
@@ -78,93 +79,118 @@ Will be needed to properly structured and organized.
 
 
 ——————————————————————Configure S1——————————————————————
-################################################### Set thermostat page available ###################################################
-// Seems to configure the type of thermostat (for example if the thermostat includes internal temperature sensor and its basic state structure)
-Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |
-3a        | aa71 | 34           | 44 | 313c | 0241 | 31          | 60356df203 | 54ef4410000505b7 | 000054ef44ca2972 | 0e200055 | 17   | 08060abfd5b5f7d1b9cbf5d7b4000000000000012e0000
-3aaa713444ef7e0241316044f76a0304cf8cdf3c88ced8000054ef44ca29720e2000551708060abfd5b5f7d1b9cbf5d7b4000000000000012e0000 // With external temperature sensor
-38aa713244204f02412f604626b90304cf8cdf3c88ced800158d0004054d130e020055150a0608bfd8d6c6d7b4ccac000000000000012e0000 // With internal temperature sensor
+## Set thermostat page available
+### Seems to configure the type of thermostat (for example if the thermostat includes internal temperature sensor and its basic state structure)
+| Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | --- |
+| 3a        | aa71 | 34           | 44 | 313c | 0241 | 31          | 60356df203 | 54ef4410000505b7 | 000054ef44ca2972 | 0e200055 | 17   | 08060abfd5b5f7d1b9cbf5d7b4000000000000012e0000 |
 
-// Seems to configure the Online/Offline state functionality
-Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |
-39        | aa71 | 33           | 44 | 323c | 0241 | 30          | 60356df204 | 54ef4410000505b7 | 000054ef44ca2972 | 080007fd | 16   | 08060ac9e8b1b8d4dacfdfc0eb0000000000012e6400
+#### With external temperature sensor
+3aaa713444ef7e0241316044f76a0304cf8cdf3c88ced8000054ef44ca29720e2000551708060abfd5b5f7d1b9cbf5d7b4000000000000012e0000
+#### With internal temperature sensor
+38aa713244204f02412f604626b90304cf8cdf3c88ced800158d0004054d130e020055150a0608bfd8d6c6d7b4ccac000000000000012e0000
+
+### Seems to configure the Online/Offline state functionality
+| Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |    |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | --- |
+| 39        | aa71 | 33           | 44 | 323c | 0241 | 30          | 60356df204 | 54ef4410000505b7 | 000054ef44ca2972 | 080007fd | 16   | 08060ac9e8b1b8d4dacfdfc0eb0000000000012e6400 |
+
 39aa713344f07e0241306044f76a0404cf8cdf3c88ced8000054ef44ca2972080007fd1608060ac9e8b1b8d4dacfdfc0eb0000000000012e6400
 39aa713344214d024130604626b90404cf8cdf3c88ced800158d0004054d13080007fd160a060ac9e8b1b8d4dacfdfc0eb0000000000012e6400
 
-// Seems to configure the AC Name functionality
-Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |
-37        | aa71 | 31           | 44 | 333d | 0241 | 2e          | 60356df205 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa5 | 14   | 080608c9e8b1b8c3fbb3c60000000000012e1300
+### Seems to configure the AC Name functionality
+| Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |    |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | --- |
+| 37        | aa71 | 31           | 44 | 333d | 0241 | 2e          | 60356df205 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa5 | 14   | 080608c9e8b1b8c3fbb3c60000000000012e1300 |
+
 37aa713144f17f02412e6044f76a0504cf8cdf3c88ced8000054ef44ca297208001fa514080608c9e8b1b8c3fbb3c60000000000012e1300
 37aa713144224e02412e604626b90504cf8cdf3c88ced800158d0004054d1308001fa5140a0608c9e8b1b8c3fbb3c60000000000012e1300
 
-// Seems to configure the available modes config functionality
-Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |
-39        | aa71 | 33           | 44 | 343a | 0241 | 30          | 60356df206 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa7 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e1000
+### Seems to configure the available modes config functionality
+| Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |    |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | --- |
+| 39        | aa71 | 33           | 44 | 343a | 0241 | 30          | 60356df206 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa7 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e1000 |
+
 39aa713344f27c0241306044f76a0604cf8cdf3c88ced8000054ef44ca297208001fa71608060ab5b1c7b0c6a5c5e4b5c40000000000012e1000
 39aa713344244a024130604626b90604cf8cdf3c88ced800158d0004054d1308001fa7160a060ab5b1c7b0c6a5c5e4b5c40000000000012e1000
 
-// Seems to configure the available fan modes functionality
-Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |
-39        | aa71 | 33           | 44 | 3539 | 0241 | 30          | 60356df207 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa8 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e1100
+### Seems to configure the available fan modes functionality
+| Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |    |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | --- |
+| 39        | aa71 | 33           | 44 | 3539 | 0241 | 30          | 60356df207 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa8 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e1100 |
+
 39aa713344f37b0241306044f76a0704cf8cdf3c88ced8000054ef44ca297208001fa81608060ab5b1c7b0c6a5c5e4b5c40000000000012e1100
 39aa7133442549024130604626b90704cf8cdf3c88ced800158d0004054d1308001fa8160a060ab5b1c7b0c6a5c5e4b5c40000000000012e1100
 
-// Seems to configure the Unknown yet... functionality
-Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |
-39        | aa71 | 33           | 44 | 3638 | 0241 | 30          | 60356df208 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa9 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e0100
+### Seems to configure the Unknown yet... functionality
+| Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |    |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | --- |
+| 39        | aa71 | 33           | 44 | 3638 | 0241 | 30          | 60356df208 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa9 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e0100 |
+
 39aa713344f47a0241306044f76a0804cf8cdf3c88ced8000054ef44ca297208001fa91608060ab5b1c7b0c6a5c5e4b5c40000000000012e0100
 39aa7133442648024130604626b90804cf8cdf3c88ced800158d0004054d1308001fa9160a060ab5b1c7b0c6a5c5e4b5c40000000000012e0100
 
-// Current state
-Data Size |      | Command Size |    |      |      | Params Size |  AC Serial No.   |          | On/Off | Mode | Fan |   | S.Temp | R.Temp (On internal temperature sensor thermostats only, otherwise send 00)
-19        | aa71 | 13           | 44 | f599 | 0541 | 10          | 000054ef44ca2972 | 0e200055 | 1      | 1    | 3   | c | 17     | 00
+### Current state
+| Data Size |      | Command Size |    |      |      | Params Size |  AC Serial No.   |          | On/Off | Mode | Fan |   | S.Temp | R.Temp (On internal temperature sensor thermostats only, otherwise send 00) |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | ------ | ---- | --- | - | ------ | -- |
+| 19        | aa71 | 13           | 44 | f599 | 0541 | 10          | 000054ef44ca2972 | 0e200055 | 1      | 1    | 3   | c | 17     | 00 |
 
-// For external temperature sensor thermostat
+#### For external temperature sensor thermostat
 19aa7113443757054110000054ef44ca29720e200055013f1200 
 19aa711344f599054110000054ef44ca29720e200055113c1700
-// For internal temperature sensor thermostat
+#### For internal temperature sensor thermostat
 19aa711344216d05411000158d0004054d130e0200550000135c
 19aa711344276705411000158d0004054d130e02005500001454
 
-// Online state
-               Command Header               |                                    Command Content
-Data Size |      | Command Size |    |      |      | Params Size |    AC Serial     |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode)
-19        | aa71 | 13           | 44 | 3856 | 0541 | 10          | 000054ef44ca2972 | 080007fd | 00000001
+### Online state
+               Command Header                 |                                    Command Content                                       
 
-19aa7113443856054110000054ef44ca2972080007fd00000000 // Offline
-19aa711344f698054110000054ef44ca2972080007fd00000001 // Online
+| Data Size |      | Command Size |    |      |      | Params Size |    AC Serial     |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa71 | 13           | 44 | 3856 | 0541 | 10          | 000054ef44ca2972 | 080007fd | 00000001 |
+
+#### Offline
+19aa7113443856054110000054ef44ca2972080007fd00000000
+#### Online
+19aa711344f698054110000054ef44ca2972080007fd00000001
+
 19aa711344286605411000158d0004054d13080007fd00000001
 
-// The name of the AC
-Data Size |      | Command Size |    |      |      | Params Size |    AC Serial     |          | Name Length | The name
-28        | aa71 | 22           | 44 | f788 | 0541 | 1f          | 000054ef44ca2972 | 08001fa5 | 12          | 41432d436f6e74726f6c6c65722d32393732
+### The name of the AC
+| Data Size |      | Command Size |    |      |      | Params Size |    AC Serial     |          | Name Length | The name   |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | ----------- | ---------- |
+| 28        | aa71 | 22           | 44 | f788 | 0541 | 1f          | 000054ef44ca2972 | 08001fa5 | 12          | 41432d436f6e74726f6c6c65722d32393732 |
 
 28aa712244394605411f000054ef44ca297208001fa51241432d436f6e74726f6c6c65722d32393732
 28aa712244f78805411f000054ef44ca297208001fa51241432d436f6e74726f6c6c65722d32393732
 34aa712e442b4805412b00158d0004054d1308001fa51e41697220436f6e646974696f6e696e6720436f6e74726f6c6c6572205332
 
-// The available modes config (Max 5 modes: 00=Cold,01=Heat,02=Auto,03=Fan[The device writes FUN hahaha],04=Dry) *Command Size = the size from the 0541 (including) - the size of the whole Command Content section.
-               Command Header               |                                    Command Content
-Data Size |      | Command Size |    |      |      | Params Size |    AC Serial     |          | Modes Count | Available Modes (each 2 digits indicates a mode ID)
-1b        | aa71 | 15           | 44 | f894 | 0541 | 12          | 000054ef44ca2972 | 08001fa7 | 05          | 0001020304
+### The available modes config (Max 5 modes: 00=Cold,01=Heat,02=Auto,03=Fan[The device writes FUN hahaha],04=Dry) *Command Size = the size from the 0541 (including) - the size of the whole Command Content section.
+               Command Header                 |                                    Command Content
+
+| Data Size |      | Command Size |    |      |      | Params Size |    AC Serial     |          | Modes Count | Available Modes (each 2 digits indicates a mode ID) |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | ----------- | ---------- |
+| 1b        | aa71 | 15           | 44 | f894 | 0541 | 12          | 000054ef44ca2972 | 08001fa7 | 05          | 0001020304 |
 
 18aa711244256a05410f000054ef44ca297208001fa7020001
 1aaa7114443a53054111000054ef44ca297208001fa70400010204
 1baa711544f894054112000054ef44ca297208001fa7050001020304
 18aa7112442a6505410f00158d0004054d1308001fa7020001
 
-// The available fan modes (Max 4 modes: 00=Auto,01=Low,02=Medium,03=High)
-Data Size |      | Command Size |    |      |      | Params Size |    AC Serial     |          | Modes Count | Available Modes (each 2 digits indicates a mode ID)
-1a        | aa71 | 14           | 44 | 3b52 | 0541 | 11          | 000054ef44ca2972 | 08001fa8 | 04          | 00010203
+### The available fan modes (Max 4 modes: 00=Auto,01=Low,02=Medium,03=High)
+| Data Size |      | Command Size |    |      |      | Params Size |    AC Serial     |          | Modes Count | Available Modes (each 2 digits indicates a mode ID) |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | ----------- | -------- |
+| 1a        | aa71 | 14           | 44 | 3b52 | 0541 | 11          | 000054ef44ca2972 | 08001fa8 | 04          | 00010203 |
 
 1aaa7114443b52054111000054ef44ca297208001fa80401000302
 1aaa711444fb92054111000054ef44ca297208001fa80401000302
 1aaa711444296405411100158d0004054d1308001fa80400010203
 
-// Unknown yet...
-Data Size |      | Command Size |    |      |      | Params Size |    AC Serial     |          | 
-22        | aa71 | 1c           | 44 | 3c49 | 0541 | 19          | 000054ef44ca2972 | 08001fa9 | 0c00111e01111e02111e04111e
-25        | aa71 | 1f           | 44 | f989 | 0541 | 1c          | 000054ef44ca2972 | 08001fa9 | 0f00101e01101e02000003101e04101e
+### Unknown yet...
+| Data Size |      | Command Size |    |      |      | Params Size |    AC Serial     |          |          |
+| --------- | ---- | ------------ | -- | ---- | ---- | ----------- | ---------------- | -------- | -------- |
+| 22        | aa71 | 1c           | 44 | 3c49 | 0541 | 19          | 000054ef44ca2972 | 08001fa9 | 0c00111e01111e02111e04111e |
+| 25        | aa71 | 1f           | 44 | f989 | 0541 | 1c          | 000054ef44ca2972 | 08001fa9 | 0f00101e01101e02000003101e04101e |
 
 22aa71443c49054119000054ef44ca297208001fa90c00111e01111e02111e04111e
 22aa711c443c49054119000054ef44ca297208001fa90c00111e01111e02111e04111e
@@ -172,7 +198,7 @@ Data Size |      | Command Size |    |      |      | Params Size |    AC Serial 
 1caa7116442c5f05411300158d0004054d1308001fa90600111e01111e
 
 
-################################################### Remove thermostat page ###################################################
+## Remove thermostat page
 
 Data Size |      | Command Size |    |      |      | Params Size |            |   Panel Serial   | Erasing data (probably)
 22        | aa71 | 1c           | 44 | 98ed | 0441 | 19          | 6044f0ed03 | 04cf8cdf3c88ced8 | 000000000000000000000000
