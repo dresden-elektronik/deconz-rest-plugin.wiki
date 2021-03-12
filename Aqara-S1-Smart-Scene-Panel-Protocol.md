@@ -4,8 +4,32 @@ Will be needed to properly structured and organized.
 
 # General Commands Structure:
 
-### * CMD Type = The type of command: 84=Single ZCL attribute report as command (for example user change state of a Bulb or AC on the Panel itself), 44=Single ZCL command for complete command, 46=Multiple ZCL commands for complete command (and includes additional CMD ID field for joining next messages, command is finished once the commands with the same CMD ID has reach the size of Params Size of the first ZCL command).
+## All commands is on attribute 0xfff2 on 0xfcc0 cluster except the device settings and internal relays switches which is described on the bottom of this page.
 
+### The command is built from an Header and Content:
+The Header: Contains an encapsulation of the data with some metadata info and integrity info and contains: Total ZCL command Size, some type of command (aa71 to device, aa72 from device and aa73 is for all scenes transactions [config and usage]), ZCL command size, ZCL command type (84 from device, 44 to device, 46 to device via multiple commands which adds another field for CMD ID which designate the whole device command for joining it with more ZCL commands) and some counter with length combination.
+The Content: Contains the relevant data for the device to process and contains: Command Cluster, Parameters Size, and the parameters themself.
+
+### *Data Size: The total size of the ZCL Command regardless the device command size, as device command longer than 40[64] bytes will be splitted to multiple ZCL commands by using CMD Type 46.
+
+### *CMD Size: The size of the Content section of the ZCL command (from the Command cluster point onwards).
+
+### *CMD Type = The type of command:
+#### 84: Single ZCL attribute report as command (for example user change state of a Bulb or AC on the Panel itself).
+#### 44: Single ZCL command for complete command.
+#### 46: Multiple ZCL commands for complete command (and includes additional CMD ID field for joining more commands until all commands with the same CMD ID has reach the size of Params Size of the first ZCL command with that CMD ID), see below this type of command to understand its structure.
+
+### *CMD ID (Only on CMD Type 46): A 2 byte unique ID to designate more ZCL commands as a continuation of the command data.
+
+### *Counter And Integrity: The first byte is a counter, while the second byte is related to the size of the ZCL command size.
+
+## From here its the Content section of the command.
+
+### *CMD Cluster: The cluster on which this command content will be sent to.
+
+### *Params Size: The total size of the content itself which is a set of params.
+
+## From here its a command's content which is a set of params as described below, and the structure is defined by the CMD Cluster it being sent to.
 
 ——————————————————————Control from S1——————————————————————
 
@@ -42,10 +66,13 @@ Will be needed to properly structured and organized.
 
 
 ## Scene 1 activated
-19aa731384a0ac034110b70505001044ef540b410575da405000
-19aa731384a1ab034110b70505001044ef540b410575da405000
-19aa731384a2aa034110b70505001044ef540b410575da405000
-19aa731384a3a9034110b70505001044ef540b410575da405000
+
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |                  |   Scene Serial   |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------------- | ---------------- |
+| 19        | aa73 | 13       | 84       | a0ac | 0341 | 10          | b70505001044ef54 | 0b410575da405000 |
+| 19        | aa73 | 13       | 84       | a1ab | 0341 | 10          | b70505001044ef54 | 0b410575da405000 |
+| 19        | aa73 | 13       | 84       | a2aa | 0341 | 10          | b70505001044ef54 | 0b410575da405000 |
+| 19        | aa73 | 13       | 84       | a3a9 | 0341 | 10          | b70505001044ef54 | 0b410575da405000 |
 
 
 ——————————————————————Control state of S1——————————————————————
@@ -76,48 +103,48 @@ Will be needed to properly structured and organized.
 ——————————————————————Configure S1——————————————————————
 ## Set thermostat page available
 ### Seems to configure the type of thermostat (for example if the thermostat includes internal temperature sensor and its basic state structure)
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | --- |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                                |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | ---------------------------------------------- |
 | 3a        | aa71 | 34       | 44       | 313c | 0241 | 31          | 60356df203 | 54ef4410000505b7 | 000054ef44ca2972 | 0e200055 | 17   | 08060abfd5b5f7d1b9cbf5d7b4000000000000012e0000 |
 
 3aaa713444ef7e0241316044f76a0304cf8cdf3c88ced8000054ef44ca29720e2000551708060abfd5b5f7d1b9cbf5d7b4000000000000012e0000 // With external temperature sensor
 38aa713244204f02412f604626b90304cf8cdf3c88ced800158d0004054d130e020055150a0608bfd8d6c6d7b4ccac000000000000012e0000 // With internal temperature sensor
 
 ### Seems to configure the Online/Offline state functionality
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |    |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | --- |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                              |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------- |
 | 39        | aa71 | 33       | 44       | 323c | 0241 | 30          | 60356df204 | 54ef4410000505b7 | 000054ef44ca2972 | 080007fd | 16   | 08060ac9e8b1b8d4dacfdfc0eb0000000000012e6400 |
 
 39aa713344f07e0241306044f76a0404cf8cdf3c88ced8000054ef44ca2972080007fd1608060ac9e8b1b8d4dacfdfc0eb0000000000012e6400
 39aa713344214d024130604626b90404cf8cdf3c88ced800158d0004054d13080007fd160a060ac9e8b1b8d4dacfdfc0eb0000000000012e6400
 
 ### Seems to configure the AC Name functionality
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |    |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | --- |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                          |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | ---------------------------------------- |
 | 37        | aa71 | 31       | 44       | 333d | 0241 | 2e          | 60356df205 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa5 | 14   | 080608c9e8b1b8c3fbb3c60000000000012e1300 |
 
 37aa713144f17f02412e6044f76a0504cf8cdf3c88ced8000054ef44ca297208001fa514080608c9e8b1b8c3fbb3c60000000000012e1300
 37aa713144224e02412e604626b90504cf8cdf3c88ced800158d0004054d1308001fa5140a0608c9e8b1b8c3fbb3c60000000000012e1300
 
 ### Seems to configure the available modes config functionality
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |    |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | --- |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                              |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------- |
 | 39        | aa71 | 33       | 44       | 343a | 0241 | 30          | 60356df206 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa7 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e1000 |
 
 39aa713344f27c0241306044f76a0604cf8cdf3c88ced8000054ef44ca297208001fa71608060ab5b1c7b0c6a5c5e4b5c40000000000012e1000
 39aa713344244a024130604626b90604cf8cdf3c88ced800158d0004054d1308001fa7160a060ab5b1c7b0c6a5c5e4b5c40000000000012e1000
 
 ### Seems to configure the available fan modes functionality
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |    |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | --- |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                              |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------- |
 | 39        | aa71 | 33       | 44       | 3539 | 0241 | 30          | 60356df207 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa8 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e1100 |
 
 39aa713344f37b0241306044f76a0704cf8cdf3c88ced8000054ef44ca297208001fa81608060ab5b1c7b0c6a5c5e4b5c40000000000012e1100
 39aa7133442549024130604626b90704cf8cdf3c88ced800158d0004054d1308001fa8160a060ab5b1c7b0c6a5c5e4b5c40000000000012e1100
 
 ### Seems to configure the Unknown yet... functionality
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |    |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | --- |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                              |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------- |
 | 39        | aa71 | 33       | 44       | 3638 | 0241 | 30          | 60356df208 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa9 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e0100 |
 
 39aa713344f47a0241306044f76a0804cf8cdf3c88ced8000054ef44ca297208001fa91608060ab5b1c7b0c6a5c5e4b5c40000000000012e0100
@@ -136,8 +163,6 @@ Will be needed to properly structured and organized.
 19aa711344276705411000158d0004054d130e02005500001454
 
 ### Online state
-               Command Header                 |                                    Command Content                                       
-
 | Data Size |      | CMD Size | CMD Type |      |      | Params Size |    AC Serial     |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
 | --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------------- | -------- | -------- |
 | 19        | aa71 | 13       | 44       | 3856 | 0541 | 10          | 000054ef44ca2972 | 080007fd | 00000001 |
@@ -147,20 +172,18 @@ Will be needed to properly structured and organized.
 19aa711344286605411000158d0004054d13080007fd00000001
 
 ### The name of the AC
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size |    AC Serial     |          | Name Length | The name   |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------------- | -------- | ----------- | ---------- |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |    AC Serial     |          | Name Length | The name                             |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------------- | -------- | ----------- | ------------------------------------ |
 | 28        | aa71 | 22       | 44       | f788 | 0541 | 1f          | 000054ef44ca2972 | 08001fa5 | 12          | 41432d436f6e74726f6c6c65722d32393732 |
 
 28aa712244394605411f000054ef44ca297208001fa51241432d436f6e74726f6c6c65722d32393732
 28aa712244f78805411f000054ef44ca297208001fa51241432d436f6e74726f6c6c65722d32393732
 34aa712e442b4805412b00158d0004054d1308001fa51e41697220436f6e646974696f6e696e6720436f6e74726f6c6c6572205332
 
-### The available modes config (Max 5 modes: 00=Cold,01=Heat,02=Auto,03=Fan[The device writes FUN hahaha],04=Dry) *Command Size = the size from the 0541 (including) - the size of the whole Command Content section.
-               Command Header                 |                                    Command Content
-
+### The available modes config (Max 5 modes: 00=Cold,01=Heat,02=Auto,03=Fan[The device writes FUN hahaha],04=Dry)
 | Data Size |      | CMD Size | CMD Type |      |      | Params Size |    AC Serial     |          | Modes Count | Available Modes (each 2 digits indicates a mode ID) |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------------- | -------- | ----------- | ---------- |
-| 1b        | aa71 | 15       | 44       | f894 | 0541 | 12          | 000054ef44ca2972 | 08001fa7 | 05          | 0001020304 |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------------- | -------- | ----------- | --------------------------------------------------- |
+| 1b        | aa71 | 15       | 44       | f894 | 0541 | 12          | 000054ef44ca2972 | 08001fa7 | 05          | 0001020304                                          |
 
 18aa711244256a05410f000054ef44ca297208001fa7020001
 1aaa7114443a53054111000054ef44ca297208001fa70400010204
@@ -169,17 +192,17 @@ Will be needed to properly structured and organized.
 
 ### The available fan modes (Max 4 modes: 00=Auto,01=Low,02=Medium,03=High)
 | Data Size |      | CMD Size | CMD Type |      |      | Params Size |    AC Serial     |          | Modes Count | Available Modes (each 2 digits indicates a mode ID) |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------------- | -------- | ----------- | -------- |
-| 1a        | aa71 | 14       | 44       | 3b52 | 0541 | 11          | 000054ef44ca2972 | 08001fa8 | 04          | 00010203 |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------------- | -------- | ----------- | --------------------------------------------------- |
+| 1a        | aa71 | 14       | 44       | 3b52 | 0541 | 11          | 000054ef44ca2972 | 08001fa8 | 04          | 00010203                                            |
 
 1aaa7114443b52054111000054ef44ca297208001fa80401000302
 1aaa711444fb92054111000054ef44ca297208001fa80401000302
 1aaa711444296405411100158d0004054d1308001fa80400010203
 
 ### Unknown yet...
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size |    AC Serial     |          |          |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------------- | -------- | -------- |
-| 22        | aa71 | 1c       | 44       | 3c49 | 0541 | 19          | 000054ef44ca2972 | 08001fa9 | 0c00111e01111e02111e04111e |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |    AC Serial     |          |                                  |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------------- | -------- | -------------------------------- |
+| 22        | aa71 | 1c       | 44       | 3c49 | 0541 | 19          | 000054ef44ca2972 | 08001fa9 | 0c00111e01111e02111e04111e       |
 | 25        | aa71 | 1f       | 44       | f989 | 0541 | 1c          | 000054ef44ca2972 | 08001fa9 | 0f00101e01101e02000003101e04101e |
 
 22aa71443c49054119000054ef44ca297208001fa90c00111e01111e02111e04111e
@@ -210,15 +233,15 @@ Will be needed to properly structured and organized.
 ## Setup external temperature sensor
 This will also update the Indoor temperature of the AC page if configured as thermostat without internal temp sensor.
 
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |   Sensor Serial  |                |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------------- |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |   Sensor Serial  |                                                              |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | ------------------------------------------------------------ |
 | 3c        | aa71 | 36       | 44       | 4a21 | 0241 | 33          | 604a55b701 | 04cf8cdf3c88ced8 | 00158d0005437358 | 000100551908023e00640a74656d706572617475720000000000012c0600 |
 
 3caa7136444a21024133604a55b70104cf8cdf3c88ced800158d0005437358000100551908023e00640a74656d706572617475720000000000012c0600
 
 
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |   Sensor Serial  |                |
-| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------------- |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |            |   Panel Serial   |   Sensor Serial  |                                                          |
+| --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ---------- | ---------------- | ---------------- | -------------------------------------------------------- |
 | 3a        | aa71 | 34       | 44       | 4b22 | 0241 | 31          | 604a55b702 | 04cf8cdf3c88ced8 | 00158d0005437358 | 000200551708021d00640868756d69646974790000000000012c0900 |
 
 3aaa7134444b22024131604a55b70204cf8cdf3c88ced800158d0005437358000200551708021d00640868756d69646974790000000000012c0900
@@ -262,7 +285,7 @@ The rest of the commands seems to be a sequence (one after another, see the trim
 Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon, Name length, Name...
 
 ### 0 scenes set
-| Data Size |      | CMD Size | CMD Type |      |      | Params Size |                          Not Used Scene IDs                       |
+| Data Size |      | CMD Size | CMD Type |      |      | Params Size |                         Not Used Scene IDs                        |
 | --------- | ---- | -------- | -------- | ---- | ---- | ----------- | ----------------------------------------------------------------- |
 | 27        | aa73 | 21       | 44       | 0d71 | 0241 | 1e          | 603f539a01 603f539a02 603f539a03 603f539a04 603f539a05 603f539a06 |
 
