@@ -315,7 +315,9 @@ scene slot name/id, scene serial (hub issued on scene creation - 8 bytes), symbo
 ## Set a CT Bulb
 
 Light serial = MAC of the bulb
+
 Bulb No. = A digit of the bulb in the logic order (for example, for slot 0 make this 1 and 1=2, 2=3 etc...)
+
 Light No. = The slot of the light in the Panel's GUI (seems to have 5 slots available [0-4])
 
 ### Seems to configure the basics and On/Off functionality (This command is longer than 40 [Hex] in size so it separated to 2 commands)
