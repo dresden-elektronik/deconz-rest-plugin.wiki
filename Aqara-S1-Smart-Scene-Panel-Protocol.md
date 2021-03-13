@@ -12,7 +12,7 @@ Will be needed to properly structured and organized.
 #### The Header Section Contains:
 ### * Data Size: The total size of the ZCL Command regardless the device command size, as device command longer than 40[64] bytes will be splitted to multiple ZCL commands by using CMD Type 46.
 
-### * Some type of command (aa71 to device, aa72 from device and aa73 is for all scenes transactions [config and usage]), needs to firther identify this.
+### * Some type of command (aa71 to device, aa72 from device and aa73 is for all scenes transactions [config and usage]), needs to further identify this.
 
 ### * CMD Size: The size of the Content section of the ZCL command (from the Command cluster point onwards).
 
