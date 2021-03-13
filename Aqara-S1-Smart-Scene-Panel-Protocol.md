@@ -531,7 +531,7 @@ It seems that the first command (per bulb) is enough to just disable and remove 
 
 
 ## Configure the settings
-###There is many configurations available on the cluster (via seperate attributes), so here's only a comments on their limits and how to use them.
+### There is many configurations available on the cluster (via separate attributes), so here's only a comments on their limits and how to use them.
 
 #### Settings Passowrd (0x020f, Octet String): Need to inspect how this is working... TODO!!!
 #### Language (0x0210, u8): 0=Chinese, 1=English
