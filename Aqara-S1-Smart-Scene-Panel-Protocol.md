@@ -298,9 +298,9 @@ Will be needed to properly structured and organized.
 	22aa711c44493c044119604a556a0204cf8cdf3c88ced8000000000000000000000000
 
 ## Set/Change/Remove a scene
-#### It seems that the first command sent only if there is unoccupied scene slot, and it becomes shorter as there is more scenes slot being used (simply contains the list of unused slots name/id).
-#### The rest of the commands seems to be a sequence (one after another, see the trimming and resuming non-fittable long sequences below) of the scenes in this format:
-Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon, Name length, Name...
+#### It seems that the first command sent only if there is unoccupied scene slot, and it becomes shorter as there is more scenes slot being used (simply contains the list of unused Scene IDs).
+#### The rest of the commands seems to be a sequence (one after another, see the splitting longer than 40[64] bytes commmands below) of the scenes in this format:
+Scene ID, Scene Serial (Hub issued on scene creation - 8 bytes), Icon Index, Name Size, Name...
 
 ### 0 scenes set
 | Data Size |      | CMD Size | CMD Type | Counter |165 | Action | Data Type | Params Size |                          Unused Scene IDs                         |
