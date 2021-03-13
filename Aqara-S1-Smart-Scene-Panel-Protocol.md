@@ -504,8 +504,32 @@ It seems that the first command (per bulb) is enough to just disable and remove 
 22aa711c44483d0441196046aee41f04cf8cdf3c88ced8000000000000000000000000
 
 
-## Configure the switches
-### Set available switches: 0x022b
+## Configure the settings
+### There is many configurations available on the cluster (via separate attributes), so here's a comments on their limits and how to use them.
+
+| Attribute | Type    | Description            | Comments/Options                                                                                      |
+| --------- | ------- | ---------------------- | ----------------------------------------------------------------------------------------------------- |
+| 0x020f    | ostring | Settings Passowrd      | Need to inspect how this is working... TODO!!!                                                        |
+| 0x0210    | u8      | Language               | 0=Chinese, 1=English                                                                                  |
+| 0x0211    | u8      | LCD Brightness         | 1 to 100                                                                                              |
+| 0x0212    | u8      | Beep Volume            | 0=Muted, 1, 2 and 3 volumes                                                                           |
+| 0x0213    | bool    | Standby Enabled        | True/False                                                                                            |
+| 0x0214    | u8      | Screen Saver Style     | 1 and 2 available only                                                                                |
+| 0x0215    | u8      | Theme                  | 0 and 1 available only                                                                                |
+| 0x0216    | u32     | Standby Time           | In seconds. Never = 65535 (Notice you can set the standby setting [0x0213] to off regardless if this) |
+| 0x0217    | u8      | Font Size              | 3, 4 and 5 available only                                                                             |
+| 0x0218    | bool    | LCD Auto Brightness    | True/False                                                                                            |
+| 0x0219    | u8      | Homepage               | 0=Scene Page, 1=Feel Page (Date, time and temperature), 2=Thermostat, 3=Switches                      |
+| 0x0220    | Unknown | Unknown                | (Gesture? Some devcies don't have this, looks light first production units)                           |
+| 0x0221    | bool    | Screen Saver Enabled   | True/False                                                                                            |
+| 0x0222    | u8      | Standby LCD Brightness | 1 to 100                                                                                              |
+| 0x0223    | ostring | Switch 1 Text and Icon | See below                                                                                             |
+| 0x0224    | ostring | Switch 2 Text and Icon | See below                                                                                             |
+| 0x0225    | ostring | Switch 3 Text and Icon | See below                                                                                             |
+| 0x022b    | u8      | Available Switches     | See below                                                                                             |
+
+### Configure the switches (Attribute 0x022b)
+
 | Int | Available Switches          |
 | --- | --------------------------- |
 | 0   | No Switches (No page shown) |
@@ -518,32 +542,11 @@ It seems that the first command (per bulb) is enough to just disable and remove 
 | 7   | All Switches                |
 
 
-### Set name and Icon (01-0b available)
-#### Switch 1 Config: 0x0223
-#### Switch 2 Config: 0x0224
-#### Switch 3 Config: 0x0225
+### Set a switch Text and Icon (Attributes 0x0223, 0x0224 and 0x0225)
+#### 01-0b icons available
 
 | Params Size | Icon Index | The name       |
 | ----------- | ---------- | -------------- |
 | 08          | 02         | 4d617374657232 |
 
 08024d617374657232
-
-
-## Configure the settings
-### There is many configurations available on the cluster (via separate attributes), so here's only a comments on their limits and how to use them.
-
-#### Settings Passowrd (0x020f, Octet String): Need to inspect how this is working... TODO!!!
-#### Language (0x0210, u8): 0=Chinese, 1=English
-#### LCD Brightness (0x0211, u8): 1 to 100
-#### Beep Volume (0x0212, u8): 0=Muted, 1, 2 and 3 volumes
-#### Standby Enabled (0x0213, bool): True/False
-#### Screen Saver Style (0x0214, u8): 1 and 2 available only
-#### Theme (0x0215, u8): 0 and 1 available only
-#### Standby Time (0x0216, u32): In seconds. Never = 65535 (Notice you can set the standby setting [0x0213] to off regardless if this)
-#### Font Size (0x0217, u8): 3, 4 and 5 available only
-#### LCD Auto Brightness (0x0218, bool): True/False
-#### Homepage (0x0219, u8): 0=Scene Page, 1=Feel Page (Date, time and temperature), 2=Thermostat, 3=Switches
-#### Unknown (Gesture? Some devcies don't have this, looks light first production units) (0x0220): 
-#### Screen Saver Enabled (0x0221, bool): True/False
-#### Standby LCD Brightness (0x0222): 1 to 100
