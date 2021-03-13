@@ -9,27 +9,27 @@ Will be needed to properly structured and organized.
 ## All commands is on attribute 0xfff2 (Octet String which is write only and being reported as responses or triggers on the device) on 0xfcc0 cluster except the device settings and internal relays switches which is described on the bottom of this page.
 
 ### The command is built from an Header and Content:
-The Header: Contains an encapsulation of the data with some metadata info and integrity info and contains: Total ZCL command Size, some type of command (aa71 to device, aa72 from device and aa73 is for all scenes transactions [config and usage]), ZCL command size, ZCL command type (84 from device, 44 to device, 46 to device via multiple commands which adds another field for CMD ID which designate the whole device command for joining it with more ZCL commands) and some counter with length combination.
-The Content: Contains the relevant data for the device to process and contains: Command Cluster, Parameters Size, and the parameters themself.
+#### The Header: Contains an encapsulation of the data with some metadata info and integrity info and contains: Total ZCL command Size, some type of command (aa71 to device, aa72 from device and aa73 is for all scenes transactions [config and usage]), ZCL command size, ZCL command type (84 from device, 44 to device, 46 to device via multiple commands which adds another field for CMD ID which designate the whole device command for joining it with more ZCL commands) and some counter with length combination.
+#### The Content: Contains the relevant data for the device to process and contains: Command Cluster, Parameters Size, and the parameters themself.
 
-### *Data Size: The total size of the ZCL Command regardless the device command size, as device command longer than 40[64] bytes will be splitted to multiple ZCL commands by using CMD Type 46.
+### * Data Size: The total size of the ZCL Command regardless the device command size, as device command longer than 40[64] bytes will be splitted to multiple ZCL commands by using CMD Type 46.
 
-### *CMD Size: The size of the Content section of the ZCL command (from the Command cluster point onwards).
+### * CMD Size: The size of the Content section of the ZCL command (from the Command cluster point onwards).
 
-### *CMD Type = The type of command:
+### * CMD Type = The type of command:
 #### 84: Single ZCL attribute report as command (for example user change state of a Bulb or AC on the Panel itself).
 #### 44: Single ZCL command for complete command.
 #### 46: Multiple ZCL commands for complete command (and includes additional CMD ID field for joining more commands until all commands with the same CMD ID has reach the size of Params Size of the first ZCL command with that CMD ID), see below this type of command to understand its structure.
 
-### *CMD ID (Only on CMD Type 46): A 2 byte unique ID to designate more ZCL commands as a continuation of the command data.
+### * CMD ID (Only on CMD Type 46): A 2 byte unique ID to designate more ZCL commands as a continuation of the command data.
 
-### *Counter And Integrity: The first byte is a counter, while the second byte is related to the size of the ZCL command size.
+### * Counter And Integrity: The first byte is a counter, while the second byte is related to the size of the ZCL command size.
 
 ## From here its the Content section of the command.
 
-### *CMD Cluster: The cluster on which this command content will be sent to.
+### * CMD Cluster: The cluster on which this command content will be sent to.
 
-### *Params Size: The total size of the content itself which is a set of params.
+### * Params Size: The total size of the content itself which is a set of params.
 
 ## From here its a command's content which is a set of params as described below, and the structure is defined by the CMD Cluster it being sent to.
 
