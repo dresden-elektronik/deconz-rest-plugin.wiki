@@ -512,10 +512,10 @@ It seems that the first command (per bulb) is enough to just disable and remove 
 | 0x020f    | ostring | Settings Passowrd      | Need to inspect how this is working... TODO!!!                                                        |
 | 0x0210    | u8      | Language               | 0=Chinese, 1=English                                                                                  |
 | 0x0211    | u8      | LCD Brightness         | 1 to 100                                                                                              |
-| 0x0212    | u8      | Beep Volume            | 0=Muted, 1, 2 and 3 volumes                                                                           |
+| 0x0212    | u8      | Beep Volume            | 0=Muted, 1=Low, 2=Medium, 3=High                                                                      |
 | 0x0213    | bool    | Standby Enabled        | True/False                                                                                            |
-| 0x0214    | u8      | Screen Saver Style     | 1 and 2 available only                                                                                |
-| 0x0215    | u8      | Theme                  | 0 and 1 available only                                                                                |
+| 0x0214    | u8      | Screen Saver Style     | 1=Classic, 2=Analog Clock                                                                             |
+| 0x0215    | u8      | Theme                  | 0=Classic, 1=Concise                                                                                  |
 | 0x0216    | u32     | Standby Time           | In seconds. Never = 65535 (Notice you can set the standby setting [0x0213] to off regardless if this) |
 | 0x0217    | u8      | Font Size              | 3, 4 and 5 available only                                                                             |
 | 0x0218    | bool    | LCD Auto Brightness    | True/False                                                                                            |
@@ -528,7 +528,7 @@ It seems that the first command (per bulb) is enough to just disable and remove 
 | 0x0225    | ostring | Switch 3 Text and Icon | See below                                                                                             |
 | 0x022b    | u8      | Available Switches     | See below                                                                                             |
 
-### Configure the switches (Attribute 0x022b)
+### Configure the available switches (Attribute 0x022b)
 
 | Int | Available Switches          |
 | --- | --------------------------- |
