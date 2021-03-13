@@ -27,7 +27,7 @@ Will be needed to properly structured and organized.
 
 ### * Part # (Only on CMD Type 46): The part which this command is in the whole command.
 
-### * Integrity: Seems to be related to the size of the ZCL command size + Counter + This Number, there's seems to be few sums for this calculation (165, 167, 423, 358, 357), i need to find out the protocol of this. (Anyone?)
+### * Integrity: Seems to be related to the size of the ZCL command size + Counter (+ Parts Count + Part Number [For CMD Type 46]) + This Number. There's seems to be few sums for this calculation (165, 167, 423, 358, 357, etc. and i saw that is a command is bigger than 1a[26] on the same command, it goes from 167 to 423), i need to find out the protocol of this. (Anyone?)
 
 #### From here its the Content Section of the command which contains:
 ### * CMD Action:
@@ -338,11 +338,11 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | -------------------------------- |
 | 18        | aa73 | 12       | 44       | 43      | 4a | 02     | 41        | 0f          | 6046974d04 6046974d05 6046974d06 |
 
-| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |    | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
+| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |165 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
 | --------- | ---- | -------- | -------- | ------- | ----- | ------ | -- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | --------------------- |
 | 40        | aa73 | 38       | 46       | 44      | 02    | 01     | 1e | 01     | 41        | 44          | 6046974d01 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 6046974d02 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 | 6046974d03 | 0b5caa                |
 
-| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |    | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     |
+| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |165 | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     |
 | --------- | ---- | -------- | -------- | ------- | ----- | ------ | -- | --------------------- | ------------------ | ----------------- | ---------------- |
 | 17        | aa73 | 0f       | 46       | 44      | 02    | 02     | 46 | bb04bbb000            | 0c                 | 08                | 41207363656e6532 |
 
@@ -351,15 +351,15 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 	17aa730f4644020246bb04bbb0000c0841207363656e6532
 
 ### 4 scenes set
-| Data Size |      | CMD Size | CMD Type | Counter |    | Action | Data Type | Params Size |    Unused Scene IDs   |
+| Data Size |      | CMD Size | CMD Type | Counter |165 | Action | Data Type | Params Size |    Unused Scene IDs   |
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | --------------------- |
 | 13        | aa73 | 0d       | 44       | 47      | 4b | 02     | 41        | 0a          | 6046990605 6046990606 |
 
-| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |    | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
+| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |165 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
 | --------- | ---- | -------- | -------- | ------- | ----- | ------ | -- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | --------------------- |
 | 40        | aa73 | 38       | 46       | 48      | 02    | 01     | 1a | 01     | 41        | 5b          | 6046990601 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 6046990602 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 | 6046990603 | 0b5caa                |
 
-| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |    | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     | Scene 4 ID | Scene 4 Serial   | Scene 4 Icon Index | Scene 4 Name Size | Scene 4 Name     |
+| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |165 | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     | Scene 4 ID | Scene 4 Serial   | Scene 4 Icon Index | Scene 4 Name Size | Scene 4 Name     |
 | --------- | ---- | -------- | -------- | ------- | ----- | ------ | -- | --------------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- |
 | 2e        | aa73 | 26       | 46       | 48      | 02    | 02     | 2b | bb04bbb000            | 0c                 | 08                | 41207363656e6532 | 6046990604 | 0b5caad174805000 | 0c                 | 08                | 41207363656e6533 |
 
@@ -368,19 +368,19 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 	2eaa7326464802022bbb04bbb0000c0841207363656e653260469906040b5caad1748050000c0841207363656e6533
 
 ### 5 scenes set
-| Data Size |      | CMD Size | CMD Type | Counter |    | Action | Data Type | Params Size | Unused Scene IDs |
+| Data Size |      | CMD Size | CMD Type | Counter |165 | Action | Data Type | Params Size | Unused Scene IDs |
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | ---------------- |
 | 0e        | aa73 | 08       | 44       | 49      | 4e | 02     | 41        | 05          | 60469c2606       |
 
-| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |    | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
+| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |165 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
 | --------- | ---- | -------- | -------- | ------- | ----- | ------ | -- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | --------------------- |
 | 40        | aa73 | 38       | 46       | 4a      | 03    | 01     | 17 | 01     | 41        | 72          | 60469c2601 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 60469c2602 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 | 60469c2603 | 0b5caa                |
 
-| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |    | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     | Scene 4 ID | Scene 4 Serial   | Scene 4 Icon Index | Scene 4 Name Size | Scene 4 Name     | Scene 5 ID | Scene 5 Serial   | Scene 5 Icon Index | Scene 5 Name Size | Scene 5 Name Part 1 |
+| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |165 | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     | Scene 4 ID | Scene 4 Serial   | Scene 4 Icon Index | Scene 4 Name Size | Scene 4 Name     | Scene 5 ID | Scene 5 Serial   | Scene 5 Icon Index | Scene 5 Name Size | Scene 5 Name Part 1 |
 | --------- | ---- | -------- | -------- | ------- | ----- | ------ | -- | --------------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ------------------- |
 | 40        | aa73 | 38       | 46       | 4a      | 03    | 02     | 16 | bb04bbb000            | 0c                 | 08                | 41207363656e6532 | 60469c2604 | 0b5caad174805000 | 0c                 | 08                | 41207363656e6533 | 60469c2605 | 0b5caf6c7b7bb000 | 0c                 | 08                | 412073              |
 
-| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |    | Scene 5 Name Part 2 |
+| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |165 | Scene 5 Name Part 2 |
 | --------- | ---- | -------- | -------- | ------- | ----- | ------ | -- | ------------------- |
 | 0d        | aa73 | 05       | 46       | 4a      | 03    | 03     | 48 | 63656e6534          |
 
