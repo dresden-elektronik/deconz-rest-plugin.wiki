@@ -505,17 +505,24 @@ It seems that the first command (per bulb) is enough to just disable and remove 
 
 
 ## Configure the switches
-// Set available switches
-0: No Switches (No page shown)
-1: Switch No. 1
-2: Switch No. 2
-3: Switches No. 1 and 2
-4: Switch No. 3
-5: Switches No. 1 and 3
-6: Switches No. 2 and 3
-7: All Switches (1 to 3)
+### Set available switches: 0x022b
+| Int | Available Switches          |
+| --- | --------------------------- |
+| 0   | No Switches (No page shown) |
+| 1   | 1                           |
+| 2   | 2                           |
+| 3   | 1 and 2                     |
+| 4   | 3                           |
+| 5   | 1 and 3                     |
+| 6   | 2 and 3                     |
+| 7   | All Switches                |
 
-// Set name and Icon (01-0b available)
+
+### Set name and Icon (01-0b available)
+#### Switch 1 Config: 0x0223
+#### Switch 2 Config: 0x0224
+#### Switch 3 Config: 0x0225
+
 | Params Size | Icon Index | The name       |
 | ----------- | ---------- | -------------- |
 | 08          | 02         | 4d617374657232 |
@@ -524,13 +531,19 @@ It seems that the first command (per bulb) is enough to just disable and remove 
 
 
 ## Configure the settings
-There is many configurations available on the cluster (via seperate attributes), so here's only a comments on their limits and how to use them.
+###There is many configurations available on the cluster (via seperate attributes), so here's only a comments on their limits and how to use them.
 
-Standby Time: In seconds. Never = 65535 (Notice you can set the standby setting to off regardless if this)
-Homepage: 0=Scene Page, 1=Feel Page (Date, time and temperature), 2=Thermostat, 3=Switches
-Font Size: 3, 4 and 5 available only
-Theme: 0 and 1 available only
-Screen Saver Style: 1 and 2 available only
-Language: 0=Chinese, 1=English
-Beep Volume: 0=Muted, 1, 2 and 3 volumes
-LCD Brightness (Standby also): 1 to 100
+#### Settings Passowrd (0x020f, Octet String): Need to inspect how this is working... TODO!!!
+#### Language (0x0210, u8): 0=Chinese, 1=English
+#### LCD Brightness (0x0211, u8): 1 to 100
+#### Beep Volume (0x0212, u8): 0=Muted, 1, 2 and 3 volumes
+#### Standby Enabled (0x0213, bool): True/False
+#### Screen Saver Style (0x0214, u8): 1 and 2 available only
+#### Theme (0x0215, u8): 0 and 1 available only
+#### Standby Time (0x0216, u32): In seconds. Never = 65535 (Notice you can set the standby setting [0x0213] to off regardless if this)
+#### Font Size (0x0217, u8): 3, 4 and 5 available only
+#### LCD Auto Brightness (0x0218, bool): True/False
+#### Homepage (0x0219, u8): 0=Scene Page, 1=Feel Page (Date, time and temperature), 2=Thermostat, 3=Switches
+#### Unknown (Gesture? Some devcies don't have this, looks light first production units) (0x0220): 
+#### Screen Saver Enabled (0x0221, bool): True/False
+#### Standby LCD Brightness (0x0222): 1 to 100
