@@ -39,8 +39,6 @@ Will be needed to properly structured and organized.
 
 ### * Data type: Always 41 which is Octet String.
 
-### * CMD Cluster: The cluster on which this command content will be sent to.
-
 ### * Params Size: The total size of the content itself which is a set of params.
 
 ### * Params: From here its a command's content which is a set of params as described below, and the structure is defined by the CMD Cluster it being sent to.
