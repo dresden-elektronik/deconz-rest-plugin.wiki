@@ -27,7 +27,7 @@ Will be needed to properly structured and organized.
 
 ### * Part # (Only on CMD Type 46): The part which this command is in the whole command.
 
-### * Integrity: Seems to be related to the size of the ZCL command size + Counter (+ Parts Count + Part Number [For CMD Type 46]) + This Number. There's seems to be few sums for this calculation (165, 167, 423, 358, 357, etc. and i saw that is a command is bigger than 1a[26] on the same command, it goes from 167 to 423), i need to find out the protocol of this. (Anyone?)
+### * Integrity: Seems to be related to the size of the ZCL command size + Counter (+ Parts Count + Part Number [For CMD Type 46]) + This Number. There's seems to be few sums for this calculation (165, 167, 423, 358, 357, etc. and i saw that if a command is bigger than 1a[26] on the same command, it goes from 167 to 423), i need to find out the protocol of this. (Anyone?)
 
 #### From here its the Content Section of the command which contains:
 ### * CMD Action:
