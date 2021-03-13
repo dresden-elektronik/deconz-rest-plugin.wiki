@@ -21,10 +21,15 @@ Will be needed to properly structured and organized.
 #### 44: Single ZCL command for complete command.
 #### 46: Multiple ZCL commands for complete command (which adds additional CMD ID field which designate the whole device command for joining more ZCL commands until all ZCL commands with the same CMD ID has reach the size of Params Size of the first ZCL command with that CMD ID), see below this type of command to understand its structure.
 
-### * CMD ID (Only on CMD Type 46): A 2 byte unique ID to designate more ZCL commands as a continuation of the command data.
+### * Counter: Just a counter, the device doesn't really rejects commands which is not keeping the couter value, but the integrity value will have to work together with this number.
 
-### * Counter And Integrity: The first byte is a counter, while the second byte is related to the size of the ZCL command size.
+### * Parts Count (Only on CMD Type 46): The amount of parts for a complete command data.
 
+### * Part # (Only on CMD Type 46): The part which this command is in the whole command.
+
+### * Integrity: Seems to be related to the size of the ZCL command size + Counter + This Number, there's seems to be few sums for this calculation (165, 167, 423, 358, 357), i need to find out the protocol of this. (Anyone?)
+
+#### From here its the Content Section of the command which contains:
 ### * CMD Action:
 #### 01: State of a thing reported (only available on reporting) and Scenes configuration commands
 #### 02: Thing Configuration and Scenes Removal commands
@@ -34,7 +39,6 @@ Will be needed to properly structured and organized.
 
 ### * Data type: Always 41 which is Octet String.
 
-#### From here its the Content Section of the command which contains:
 ### * CMD Cluster: The cluster on which this command content will be sent to.
 
 ### * Params Size: The total size of the content itself which is a set of params.
@@ -386,15 +390,15 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 	0daa7305464a03034863656e6534
 
 ### 6 scenes set
-| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # | a5 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
+| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |165 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
 | --------- | ---- | -------- | -------- | ------- | ----- | ------ | -- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | --------------------- |
 | 40        | aa73 | 38       | 46       | 50      | 03    | 01     | 11 | 01     | 41        | 89          | 60469dc001 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 60469dc002 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 | 60469dc003 | 0b5caa                |
 
-| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # | a5 | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     | Scene 4 ID | Scene 4 Serial   | Scene 4 Icon Index | Scene 4 Name Size | Scene 4 Name     | Scene 5 ID | Scene 5 Serial   | Scene 5 Icon Index | Scene 5 Name Size | Scene 5 Name Part 1 |
+| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |165 | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     | Scene 4 ID | Scene 4 Serial   | Scene 4 Icon Index | Scene 4 Name Size | Scene 4 Name     | Scene 5 ID | Scene 5 Serial   | Scene 5 Icon Index | Scene 5 Name Size | Scene 5 Name Part 1 |
 | --------- | ---- | -------- | -------- | ------- | ----- | ------ | -- | --------------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ------------------- |
 | 40        | aa73 | 38       | 46       | 50      | 03    | 02     | 10 | bb04bbb000            | 0c                 | 08                | 41207363656e6532 | 60469dc004 | 0b5caad174805000 | 0c                 | 08                | 41207363656e6533 | 60469dc005 | 0b5caf6c7b7bb000 | 0c                 | 08                | 412073              |
 
-| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # | a5 | Scene 5 Name Part 2 | Scene 6 ID | Scene 6 Serial   | Scene 6 Icon Index | Scene 6 Name Size | Scene 6 Name     |
+| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |165 | Scene 5 Name Part 2 | Scene 6 ID | Scene 6 Serial   | Scene 6 Icon Index | Scene 6 Name Size | Scene 6 Name     |
 | --------- | ---- | -------- | -------- | ------- | ----- | ------ | -- | ------------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- |
 | 24        | aa73 | 1c       | 46       | 50      | 03    | 03     | 2b | 63656e6534          | 60469dc006 | 0b5caf81b4bbb000 | 0c                 | 08                | 41207363656e6535 |
 
@@ -409,12 +413,12 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 #### Light No. = The slot of the light in the Panel's GUI (seems to have 5 slots available [0-4])
 
 ### Seems to configure the basics and On/Off functionality (This command is longer than 40 [Hex] in size so it separated to 2 commands)
-| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |    | Action | Data Type | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                                          |
+| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |423 | Action | Data Type | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                                          |
 | --------- | ---- | -------- | -------- | ------- | ----- | ------ | -- | ------ | --------- | ----------- | -------- | -------- | - | ---------------- | ---------------- | -------- | ---- | -------------------------------------------------------- |
 | 40        | aa71 | 38       | 46       | 65      | 02    | 01     | ff | 02     | 41        | 40          | 60462b17 | 1        | a | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 04010055 | 26   | 0a0508bfaab9d8d7b4 ccac08bfaab9d8d7b4 ccac08bfaab9d8d7b4 |
 
 ### A continue of the command
-| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |    |                   | Light No. |      |
+| Data Size |      | CMD Size | CMD Type | Counter | Parts | Part # |167 |                   | Light No. |      |
 | --------- | ---- | -------- | -------- | ------- | ----- | ------ | -- | ----------------- | --------- | ---- |
 | 13        | aa71 | 0b       | 46       | 65      | 02    | 02     | 2b | ccac0000000000015 | 0         | 3300 |
 
@@ -425,7 +429,7 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 	13aa710b460202028eccac000000000001513300
 
 ### Seems to configure the Brightness functionality
-| Data Size |      | CMD Size | CMD Type | Counter |    | Action | Data Type | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                           | Light No. |      |
+| Data Size |      | CMD Size | CMD Type | Counter |167 | Action | Data Type | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                           | Light No. |      |
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | -------- | -------- | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------------- | --------- | ---- |
 | 3a        | aa71 | 34       | 44       | 66      | 07 | 02     | 41        | 31          | 60462b17 | 1        | b | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e010055 | 17   | 0a050ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0         | 0400 |
 
@@ -433,7 +437,7 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 	3aaa713444036a02413160464ee22204cf8cdf3c88ced800158d00057313660e010055170a050ac1c1b6c8b0d9b7d6b1c800000000000001510400
 
 ### Seems to configure the Color Temperature functionality (I need to send this command to enable the light page, but if i want only see brightness option i can set the Light No. to anything out of the Lights slots range [Light No. + 5] and it will just avoid it and remove the CT options from the screen, i need to inspect how to avoid this need...)
-| Data Size |      | CMD Size | CMD Type | Counter |    | Action | Data Type | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                   | Light No. |      |
+| Data Size |      | CMD Size | CMD Type | Counter |167 | Action | Data Type | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                   | Light No. |      |
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | -------- | -------- | - | ---------------- | ---------------- | -------- | ---- | --------------------------------- | --------- | ---- |
 | 36        | aa71 | 30       | 44       | 67      | 0a | 02     | 41        | 2d          | 60462b17 | 1        | c | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e020055 | 13   | 0a0506c9abcec2d6b5000000000000015 | 0         | 0300 |
 
@@ -441,7 +445,7 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 	36aa713044046d02412d60464ee22304cf8cdf3c88ced800158d00057313660e020055130a0506c9abcec2d6b500000000000001510300
 
 ### Seems to configure the Light Name functionality
-| Data Size |      | CMD Size | CMD Type | Counter |    | Action | Data Type | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                     | Light No. |      |
+| Data Size |      | CMD Size | CMD Type | Counter |167 | Action | Data Type | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                     | Light No. |      |
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | -------- | -------- | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | --------- | ---- |
 | 37        | aa71 | 31       | 44       | 69      | 07 | 02     | 41        | 2e          | 60462b17 | 1        | e | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 08001fa5 | 14   | 0a0508c9e8b1b8c3fbb3c60000000000015 | 0         | 0b00 |
 
@@ -449,7 +453,7 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 	37aa713144056b02412e60464ee22504cf8cdf3c88ced800158d000573136608001fa5140a0508c9e8b1b8c3fbb3c6000000000001510b00
 
 ### Seems to configure the Online/Offline state functionality
-| Data Size |      | CMD Size | CMD Type | Counter |    | Action | Data Type | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                         | Light No. |      |
+| Data Size |      | CMD Size | CMD Type | Counter |167 | Action | Data Type | Params Size |          | Bulb No. |   |   Panel Serial   |   Light Serial   |          | Size |                                         | Light No. |      |
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | -------- | -------- | - | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | --------- | ---- |
 | 39        | aa71 | 33       | 44       | 6a      | 04 | 02     | 41        | 30          | 60462b17 | 1        | f | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 080007fd | 16   | 0a050ac9e8b1b8d4dacfdfc0eb0000000000015 | 0         | 3d00 |
 
@@ -459,7 +463,7 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 ## Control Bulb current state
 
 ### Light Name
-| Data Size |      | CMD Size | CMD Type | Counter |    | Action | Data Type | Params Size |   Light Serial   |          | Name Length | The name                     |
+| Data Size |      | CMD Size | CMD Type | Counter |167 | Action | Data Type | Params Size |   Light Serial   |          | Name Length | The name                     |
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | ---------------- | -------- | ----------- | ---------------------------- |
 | 24        | aa71 | 1e       | 44       | 70      | 13 | 05     | 41        | 1b          | 00158d00054e6c16 | 08001fa5 | 0e          | 4c4544204c696768742042756c62 |
 
@@ -467,7 +471,7 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 	26aa7120440b7605411d00158d000573136608001fa5104c4544204c696768742042756c622d31
 
 ### On/Off
-| Data Size |      | CMD Size | CMD Type | Counter |    | Action | Data Type | Params Size |   Light Serial   |          | On/Off   |
+| Data Size |      | CMD Size | CMD Type | Counter |167 | Action | Data Type | Params Size |   Light Serial   |          | On/Off   |
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
 | 19        | aa71 | 13       | 44       | 68      | 26 | 05     | 41        | 10          | 00158d00054e6c16 | 04010055 | 00000001 |
 
@@ -475,7 +479,7 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 	19aa711344068805411000158d00057313660401005500000001
 
 ### Brightness (00-64[0-100])
-| Data Size |      | CMD Size | CMD Type | Counter |    | Action | Data Type | Params Size |   Light Serial   |          | Brightness |
+| Data Size |      | CMD Size | CMD Type | Counter |167 | Action | Data Type | Params Size |   Light Serial   |          | Brightness |
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | ---------------- | -------- | ---------- |
 | 19        | aa71 | 13       | 44       | 6b      | 23 | 05     | 41        | 10          | 00158d00054e6c16 | 0e010055 | 00000057   |
 
@@ -483,7 +487,7 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 	19aa711344088605411000158d00057313660e01005500000064
 
 ### Color temperature (9a[154]-172[370])
-| Data Size |      | CMD Size | CMD Type | Counter |    | Action | Data Type | Params Size |   Light Serial   |          | Color Temperature |
+| Data Size |      | CMD Size | CMD Type | Counter |167 | Action | Data Type | Params Size |   Light Serial   |          | Color Temperature |
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | ---------------- | -------- | ----------------- |
 | 19        | aa71 | 13       | 44       | 6d      | 21 | 05     | 41        | 10          | 00158d00054e6c16 | 0e020055 | 00000100          |
 
@@ -491,7 +495,7 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 	19aa711344098505411000158d00057313660e02005500000099
 
 ### Online/Offline (Same as Thermostats)
-| Data Size |      | CMD Size | CMD Type | Counter |    | Action | Data Type | Params Size |   Light Serial   |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
+| Data Size |      | CMD Size | CMD Type | Counter |167 | Action | Data Type | Params Size |   Light Serial   |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
 | 19        | aa71 | 13       | 44       | 6f      | 1f | 05     | 41        | 10          | 00158d00054e6c16 | 080007fd | 00000001 |
 
@@ -502,7 +506,7 @@ Scene slot name/id, Scene serial (hub issued on scene creation - 8 bytes), Icon,
 ## Remove a CT Bulb
 #### It seems that the first command (per bulb) is enough to just disable and remove its page from the panel...
 
-| Data Size |      | CMD Size | CMD Type | Counter |    | Action | Data Type | Params Size |          | Bulb No. |   |   Panel Serial   | Erasing data (probably)  |
+| Data Size |      | CMD Size | CMD Type | Counter |167 | Action | Data Type | Params Size |          | Bulb No. |   |   Panel Serial   | Erasing data (probably)  |
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | -------- | -------- | - | ---------------- | ------------------------ |
 | 22        | aa71 | 1c       | 44       | 44      | 41 | 04     | 41        | 19          | 6046aee4 | 1        | a | 04cf8cdf3c88ced8 | 000000000000000000000000 |
 | 22        | aa71 | 1c       | 44       | 45      | 40 | 04     | 41        | 19          | 6046aee4 | 1        | b | 04cf8cdf3c88ced8 | 000000000000000000000000 |
