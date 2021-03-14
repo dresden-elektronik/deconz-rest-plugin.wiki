@@ -564,7 +564,7 @@ Scene ID, Scene Serial (Hub issued on scene creation - 8 bytes), Icon Index, Nam
 | 0x0213    | bool    | Standby Enabled        | True/False                                                                                            |
 | 0x0214    | u8      | Screen Saver Style     | 1=Classic, 2=Analog Clock                                                                             |
 | 0x0215    | u8      | Theme                  | 0=Classic, 1=Concise                                                                                  |
-| 0x0216    | u32     | Standby Time           | In seconds. Never = 65535 (Notice you can set the standby setting [0x0213] to off regardless if this) |
+| 0x0216    | u32     | Standby Time           | In seconds. Never = 65535 (Notice you can set the standby setting [0x0213] to off regardless of this) |
 | 0x0217    | u8      | Font Size              | 3, 4 and 5 available only                                                                             |
 | 0x0218    | bool    | LCD Auto Brightness    | True/False                                                                                            |
 | 0x0219    | u8      | Homepage               | 0=Scene Page, 1=Feel Page (Date, time and temperature), 2=Thermostat, 3=Switches                      |
