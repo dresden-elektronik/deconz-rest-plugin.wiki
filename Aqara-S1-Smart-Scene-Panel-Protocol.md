@@ -574,7 +574,7 @@ Scene ID, Scene Serial (Hub issued on scene creation - 8 bytes), Icon Index, Nam
 | 0x0224    | ostring | Switch 2 Text and Icon | See below                                                                                             |
 | 0x0225    | ostring | Switch 3 Text and Icon | See below                                                                                             |
 | 0x022b    | u8      | Available Switches     | See below                                                                                             |
-| 0x023c    | u8      | Gesture                | 0, 1 (Some devcies is not responding to this and sets to 255 at boot, maybe early production units)   |
+| 0x023c    | u8      | Gestures Enabled       | 0 and 1 (Some devcies is not responding to this and sets to 255 at boot, maybe early production units)|
 
 ### Configure the available switches (Attribute 0x022b)
 
