@@ -27,7 +27,7 @@ Will be needed to properly structured and organized.
 
 ### * Part # (Only on CMD Type 46): The part which this command is in the whole command.
 
-### * Integrity: Seems to be related to the size of the ZCL command size + Counter (+ Parts Count + Part Number [For CMD Type 46]) + This Number. There's seems to be few sums for this calculation (165, 167, 423, 358, 357, etc. and i saw that if a command is bigger than 1a[26] on the same command, it goes from 167 to 423), i need to find out the protocol of this. (Anyone?)
+### * Integrity: Seems to be related to the size of the ZCL command size + The some command type (71/72/73) + Counter (+ Parts Count + Part Number [For CMD Type 46]) + This Number. There's seems to be few sums for this calculation (280, 423, 358, 357, etc. and i saw that if a command is bigger than 1a[26] on the same command, it goes from 280 to 423), i need to find out the protocol of this. (Anyone?)
 
 #### From here its the Content Section of the command which contains:
 ### * CMD Action:
@@ -46,7 +46,7 @@ Will be needed to properly structured and organized.
 # Attribute reports from device
 
 ## Thermostat
-
+### Current operation state
 | Data Size |      | CMD Size | CMD Type | Counter |358 | Action | Data Type | Params Size |  AC Serial No.   |          | On/Off | Mode | Fan |   | Set Temp | Room Temp (every degree is a jump of 4 in hex counting) |
 | --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | ---------------- | -------- | ------ | ---- | --- | - | -------- | --------- |
 | 19        | aa72 | 13       | 84       | 7d      | d0 | 01     | 41        | 10          | 000054ef44ca2972 | 0e200055 | 0      | 1    | 3   | f | 12       | 68        |
@@ -82,14 +82,45 @@ Will be needed to properly structured and organized.
 	19aa7213847dd0014110000054ef44ca29720e200055110f1474 // 28
 
 
+## Light Bulb
+### On/Off
+| Data Size |      | CMD Size | CMD Type | Counter |102 | Action | Data Type | Params Size |   Bulb Serial    |          | On/Off   |
+| --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa72 | 13       | 84       | 00      | 4d | 01     | 41        | 10          | 00158d00054e6c21 | 04010055 | 00000001 |
+
+	19aa721384004d01411000158d00054e6c210401005500000001
+	19aa721384004d01411000158d00054e6c210401005500000000
+	19aa721384004d01411000158d00054e6c220401005500000001
+
+### Brightness
+| Data Size |      | CMD Size | CMD Type | Counter |102 | Action | Data Type | Params Size |   Bulb Serial    |          | Brightness |
+| --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | ---------------- | -------- | ---------- |
+| 19        | aa72 | 13       | 84       | 00      | 4d | 01     | 41        | 10          | 00158d00054e6c21 | 0e010055 | 00000064   |
+
+	19aa721384004d01411000158d00054e6c210e01005500000001
+	19aa721384004d01411000158d00054e6c210e01005500000060
+	19aa721384004d01411000158d00054e6c210e01005500000064
+	19aa721384004d01411000158d00054e6c220e0100550000004f
+
+### Color Temperature
+| Data Size |      | CMD Size | CMD Type | Counter |102 | Action | Data Type | Params Size |   Bulb Serial    |          | Color Temp |
+| --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | ---------------- | -------- | ---------- |
+| 19        | aa72 | 13       | 84       | 00      | 4d | 01     | 41        | 10          | 00158d00054e6c22 | 0e020055 | 00000167   |
+
+	19aa721384004d01411000158d00054e6c220e02005500000167
+	19aa721384004d01411000158d00054e6c220e020055000000dd
+
+
 ## Scene activated
 
-| Data Size |      | CMD Size | CMD Type | Counter |357 | Action | Data Type | Params Size |                  |   Scene Serial   |
-| --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | ---------------- | ---------------- |
-| 19        | aa73 | 13       | 84       | a0      | ac | 03     | 41        | 10          | b70505001044ef54 | 0b410575da405000 |
-| 19        | aa73 | 13       | 84       | a1      | ab | 03     | 41        | 10          | b70505001044ef54 | 0b410575da405000 |
-| 19        | aa73 | 13       | 84       | a2      | aa | 03     | 41        | 10          | b70505001044ef54 | 0b410575da405000 |
-| 19        | aa73 | 13       | 84       | a3      | a9 | 03     | 41        | 10          | b70505001044ef54 | 0b410575da405000 |
+| Data Size |      | CMD Size | CMD Type | Counter |357 | Action | Data Type | Params Size | Panel Serial (Reversed) |   Scene Serial   |
+| --------- | ---- | -------- | -------- | ------- | -- | ------ | --------- | ----------- | ----------------------- | ---------------- |
+| 19        | aa73 | 13       | 84       | a0      | ac | 03     | 41        | 10          | b70505001044ef54        | 0b410575da405000 |
+
+	19aa731384a0ac034110b70505001044ef540b410575da405000
+	19aa731384a1ab034110b70505001044ef540b410575da405000
+	19aa731384a2aa034110b70505001044ef540b410575da405000
+	19aa731384a3a9034110b70505001044ef540b410575da405000
 
 
 # Device configuration
