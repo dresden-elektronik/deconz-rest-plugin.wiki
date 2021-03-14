@@ -439,10 +439,10 @@ Scene ID, Scene Serial (Hub issued on scene creation - 8 bytes), Icon Index, Nam
 
 ## Setup a CT Bulb Page
 
-#### 5 Bulbs can be controlled, each bulb have its own page.
+#### 5 Bulbs can be controlled, each bulb have its own page, needs to be configured with a unique Light Serial, a correct Bulb IDX and Bulb # per bulb.
 #### Light serial = MAC of the bulb.
-#### Bulb IDX = The slot of the light in the Panel's GUI (seems to have 5 slots available [0-4])
-#### Bulb # = The bulb number in the logic order (for example, for slot 0 make this 1 and 1=2, 2=3 etc...)
+#### Bulb IDX = The slot of the light in the Panel's GUI (seems to have 5 slots available [0-4]).
+#### Bulb # = The bulb number in the logic order (for example, for slot 0 make this 1 and 1=2, 2=3 etc...).
 
 ### Seems to configure the basics and On/Off functionality (This command is longer than 40 [Hex] in size so it separated to 2 commands)
 | Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                                          |
