@@ -29,7 +29,7 @@ Will be needed to properly structured and organized.
 
 ### * Part # (Only on CMD Type 46): The part which this command is in the whole command.
 
-### * Integrity (=512): This is a signed Int8 (Thx a lot to @Smanar) which adds to all bytes since the Command Start (aa) and will needs to sum 512. Command Start (aa) + CMD Category (71/72/73) + CMD Size + CMD Type (44/46/84) + Counter (+ Parts Count + Part Number [For CMD Type 46]) + This Number as signed int8, needs to equal 512.
+### * Integrity (=512): This is a signed Int8 (Thx a lot to @Smanar) which adds to all bytes since the Command Start (aa) and will needs to sum 512 in decimal. Command Start (aa) + CMD Category (71/72/73) + CMD Size + CMD Type (44/46/84) + Counter (+ Parts Count + Part Number [For CMD Type 46]) + This Number as signed int8, needs to equal 512 in decimal.
 
 #### From here its the Content Section of the command which contains:
 ### * CMD Action:
