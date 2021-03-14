@@ -19,11 +19,11 @@ Will be needed to properly structured and organized.
 ### * CMD Size: The size of the Content Section of the ZCL command (from the CMD Action point onwards).
 
 ### * CMD Type = The type of command:
-#### 84: Single ZCL attribute report as command (for example user change state of a Bulb or AC on the Panel itself).
-#### 44: Single ZCL command for complete command.
-#### 46: Multiple ZCL commands for complete command (which adds additional CMD ID field which designate the whole device command for joining more ZCL commands until all ZCL commands with the same CMD ID has reach the size of Params Size of the first ZCL command with that CMD ID), see below this type of command to understand its structure.
+#### 84: Single ZCL attribute report (for example user change state of a Bulb or AC on the Panel itself).
+#### 44: Single ZCL command for complete device command.
+#### 46: Multiple ZCL commands for complete device command (which adds additional fields for the parts count and the part number. In addition, the Counter value must stay the same as the first ZCL command on all parts ZCL commands), see below this type of command to understand its structure.
 
-### * Counter: Just a counter, the device doesn't really rejects commands which is not keeping the couter value, but the integrity value will have to work together with this number.
+### * Counter: Just a counter, the device doesn't really rejects commands which is not keeping the couter sequence value, but the integrity value will have to work together with this number and for CMD type 46 all parts have to use the same value of this field.
 
 ### * Parts Count (Only on CMD Type 46): The amount of parts for a complete command data.
 
