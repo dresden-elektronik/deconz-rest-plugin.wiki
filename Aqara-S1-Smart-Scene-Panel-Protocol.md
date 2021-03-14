@@ -568,13 +568,13 @@ Scene ID, Scene Serial (Hub issued on scene creation - 8 bytes), Icon Index, Nam
 | 0x0217    | u8      | Font Size              | 3, 4 and 5 available only                                                                             |
 | 0x0218    | bool    | LCD Auto Brightness    | True/False                                                                                            |
 | 0x0219    | u8      | Homepage               | 0=Scene Page, 1=Feel Page (Date, time and temperature), 2=Thermostat, 3=Switches                      |
-| 0x0220    | Unknown | Unknown                | (Gesture? Some devcies don't have this, looks light first production units)                           |
 | 0x0221    | bool    | Screen Saver Enabled   | True/False                                                                                            |
 | 0x0222    | u8      | Standby LCD Brightness | 1 to 100                                                                                              |
 | 0x0223    | ostring | Switch 1 Text and Icon | See below                                                                                             |
 | 0x0224    | ostring | Switch 2 Text and Icon | See below                                                                                             |
 | 0x0225    | ostring | Switch 3 Text and Icon | See below                                                                                             |
 | 0x022b    | u8      | Available Switches     | See below                                                                                             |
+| 0x023c    | u8      | Gesture                | 0, 1 (Some devcies is not responding to this and sets to 255 at boot, maybe early production units)   |
 
 ### Configure the available switches (Attribute 0x022b)
 
