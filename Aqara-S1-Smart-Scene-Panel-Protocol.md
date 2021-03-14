@@ -14,7 +14,7 @@ Will be needed to properly structured and organized.
 
 ### * Some type of command (aa71 to device, aa72 from device and aa73 is for all scenes transactions [config and usage]), needs to further identify this.
 
-### * CMD Size: The size of the Content section of the ZCL command (from the Command cluster point onwards).
+### * CMD Size: The size of the Content Section of the ZCL command (from the CMD Action point onwards).
 
 ### * CMD Type = The type of command:
 #### 84: Single ZCL attribute report as command (for example user change state of a Bulb or AC on the Panel itself).
@@ -39,7 +39,7 @@ Will be needed to properly structured and organized.
 
 ### * Data type: Always 41 which is Octet String.
 
-### * Params Size: The total size of the content itself which is a set of params.
+### * Params Size: The total size of the content itself which is a set of params (In CMD Type 46 this size is the total size of the all ZCL commands parts of the command).
 
 ### * Params: From here its a command's content which is a set of params as described below, and the structure is defined by the CMD Cluster it being sent to.
 
