@@ -41,7 +41,7 @@ Will be needed to properly structured and organized.
 
 ### * Params Size: The total size of the content itself which is a set of params (In CMD Type 46 this size is the total size of the all ZCL commands which is the parts of the command).
 
-### * Params: From here its a command's content which is a set of params as described below, and the structure is defined by the CMD Cluster it being sent to.
+### * Params: From here its a command's content which is a set of params as described below, and the structure is defined by the CMD Action it being sent to.
 
 # Attribute reports from device
 
