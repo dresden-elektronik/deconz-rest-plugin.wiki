@@ -289,32 +289,35 @@ Will be needed to properly structured and organized.
 
 ## Setup external temperature sensor
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   |   Sensor Serial  |                                                              |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ---------------- | ------------------------------------------------------------ |
-| 3c        | aa | 71 | 36       | 44       | 4a      | 21   | 02     | 41        | 33          | 604a55b701 | 04cf8cdf3c88ced8 | 00158d0005437358 | 000100551908023e00640a74656d706572617475720000000000012c0600 |
+### Seems to configure the Temperature functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   |   Sensor Serial  |          | Size |                                                    |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------------- |
+| 3c        | aa | 71 | 36       | 44       | 4a      | 21   | 02     | 41        | 33          | 604a55b701 | 04cf8cdf3c88ced8 | 00158d0005437358 | 00010055 | 19   | 08023e00640a74656d706572617475720000000000012c0600 |
 
 	3caa7136444a21024133604a55b70104cf8cdf3c88ced800158d0005437358000100551908023e00640a74656d706572617475720000000000012c0600
 
-
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   |   Sensor Serial  |                                                          |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ---------------- | -------------------------------------------------------- |
-| 3a        | aa | 71 | 34       | 44       | 4b      | 22   | 02     | 41        | 31          | 604a55b702 | 04cf8cdf3c88ced8 | 00158d0005437358 | 000200551708021d00640868756d69646974790000000000012c0900 |
+### Seems to configure the Humidity functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   |   Sensor Serial  |          | Size |                                                |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | ---------------------------------------------- |
+| 3a        | aa | 71 | 34       | 44       | 4b      | 22   | 02     | 41        | 31          | 604a55b702 | 04cf8cdf3c88ced8 | 00158d0005437358 | 00020055 | 17   | 08021d00640868756d69646974790000000000012c0900 |
 
 	3aaa7134444b22024131604a55b70204cf8cdf3c88ced800158d0005437358000200551708021d00640868756d69646974790000000000012c0900
 
-
-## Update external temperature sensor state
+## Contol external temperature sensor state
 #### This will also update the Indoor temperature of the AC page if configured as thermostat without internal temp sensor.
 
-### * Param No.: 01=The temperature, 02=The Humidity
+### Temperature, 02=The Humidity
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Sensor Serial  |          | Temperature |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ----------- |
+| 19        | aa | 71 | 13       | 44       | 4c      | 42   | 05     | 41        | 10          | 00158d0005437358 | 00020055 | 45145000    |
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Sensor Serial  | Param No. |      | The value |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | --------- | ---- | --------- |
-| 19        | aa | 71 | 13       | 44       | 3f      | 4f   | 05     | 41        | 10          | 00158d0005437358 | 0002      | 0055 | 45aef000  |
-
-	19aa7113443e5005411000158d0005437358000100554508f000
-	19aa7113443f4f05411000158d00054373580002005545aef000
 	19aa7113444c4205411000158d00054373580001005545145000
+
+### Humidity
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Sensor Serial  |          | Humidity |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa | 71 | 13       | 44       | 4d      | 41   | 05     | 41        | 10          | 00158d0005437358 | 00020055 | 45b5a800 |
+	
 	19aa7113444d4105411000158d00054373580002005545b5a800
 
 
@@ -328,114 +331,89 @@ Will be needed to properly structured and organized.
 	22aa711c44483d044119604a556a0104cf8cdf3c88ced8000000000000000000000000
 	22aa711c44493c044119604a556a0204cf8cdf3c88ced8000000000000000000000000
 
-## Set/Change/Remove a scene
-#### It seems that the first command sent only if there is unoccupied scene slot, and it becomes shorter as there is more scenes slot being used (simply contains the list of unused Scene IDs).
-#### The rest of the commands seems to be a sequence (one after another, see the splitting longer than 40[64] bytes commmands below) of the scenes in this format:
-Scene ID, Scene Serial (Hub issued on scene creation - 8 bytes), Icon Index, Name Size, Name...
 
-### 0 scenes set
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |                          Unused Scene IDs                         |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ----------------------------------------------------------------- |
-| 27        | aa | 73 | 21       | 44       | 0d      | 71   | 02     | 41        | 1e          | 603f539a01 603f539a02 603f539a03 603f539a04 603f539a05 603f539a06 |
+## Setup Dimming Light Page
 
-	27aa7321440d7102411e603f539a01603f539a02603f539a03603f539a04603f539a05603f539a06
+### Seems to configure the basics and On/Off functionality (This command is longer than 40 [Hex] in size so it separated to 2 commands)
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                                          |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | -------------------------------------------------------- |
+| 40        | aa | 71 | 38       | 46       | 8c      | 02    | 01     | d8   | 02     | 41        | 40          | 604f7448 | 1      | b | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 04010055 | 26   | 0a0408bfaab9d8d7b4 ccac08bfaab9d8d7b4 ccac08bfaab9d8d7b4 |
 
-### 1 scene set
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |                      Unused Scene IDs                  |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ------------------------------------------------------ |
-| 22        | aa | 73 | 1c       | 44       | 0d      | 76   | 02     | 41        | 19          | 603f539a02 603f539a03 603f539a04 603f539a05 603f539a06 |
+### A continue of the command
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 |                   | Bulb IDX |      |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ----------------- | -------- | ---- |
+| 13        | aa | 71 | 0b       | 46       | 8c      | 02    | 02     | 04   | ccac0000000000015 | 0        | 3300 |
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name     |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- |
-| 20        | aa | 73 | 1a       | 44       | 0e      | 77   | 01     | 41        | 17          | 603f539a01 | 0b410575da405000 | 05                 | 08                | 41207363656e6531 |
+	40aa7138468c0201d8024140604f74481b04cf8cdf3c88ced804cf8cdf3c7eb5ea04010055260a0408bfaab9d8d7b4ccac08bfaab9d8d7b4ccac08bfaab9d8d7b4
+	13aa710b468c020204ccac000000000001503300
 
-	22aa731c440d76024119603f539a02603f539a03603f539a04603f539a05603f539a06
-	20aa731a440e77014117603f539a010b410575da405000050841207363656e6531
+### Seems to configure the Brightness functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                           | Bulb IDX |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------------- | -------- | ---- |
+| 3a        | aa | 71 | 34       | 44       | 8d      | e0   | 02     | 41        | 31          | 604f7448 | 1      | c | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 0e010055 | 17   | 0a040ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0        | 0400 |
 
-### 2 scenes set
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |              Unused Scene IDs               |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ------------------------------------------- |
-| 1d        | aa | 73 | 17       | 44       | 41      | 47   | 02     | 41        | 14          | 604696aa03 604696aa04 604696aa05 604696aa06 |
+3aaa7134448de0024131604f74481c04cf8cdf3c88ced804cf8cdf3c7eb5ea0e010055170a040ac1c1b6c8b0d9b7d6b1c800000000000001500400
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- |
-| 36        | aa | 73 | 30       | 44       | 42      | 2d   | 01     | 41        | 2d          | 604696aa01 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 604696aa02 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 |
+### Seems to configure the Light Name functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                     | Bulb IDX |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | -------- | ---- |
+| 37        | aa | 71 | 31       | 44       | 8e      | e2   | 02     | 41        | 2e          | 604f7448 | 1      | f | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 08001fa5 | 14   | 0a0408c9e8b1b8c3fbb3c60000000000015 | 0        | 0b00 |
 
-	1daa7317444147024114604696aa03604696aa04604696aa05604696aa06
-	36aa733044422d01412d604696aa010b410575da4050000c0741207363656e65604696aa020b5caa3c0bbbb0000c0841207363656e6531
+37aa7131448ee202412e604f74481f04cf8cdf3c88ced804cf8cdf3c7eb5ea08001fa5140a0408c9e8b1b8c3fbb3c6000000000001500b00
 
-### 3 scenes set
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |         Unused Scene IDs         |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------------------------------- |
-| 18        | aa | 73 | 12       | 44       | 43      | 4a   | 02     | 41        | 0f          | 6046974d04 6046974d05 6046974d06 |
+### Seems to configure the Online/Offline state functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                         | Bulb IDX |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | -------- | ---- |
+| 39        | aa | 71 | 33       | 44       | 8f      | df   | 02     | 41        | 30          | 604f7448 | 2      | 0 | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 080007fd | 16   | 0a040ac9e8b1b8d4dacfdfc0eb0000000000015 | 0        | 3d00 |
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | --------------------- |
-| 40        | aa | 73 | 38       | 46       | 44      | 02    | 01     | 1e   | 01     | 41        | 44          | 6046974d01 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 6046974d02 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 | 6046974d03 | 0b5caa                |
+39aa7133448fdf024130604f74482004cf8cdf3c88ced804cf8cdf3c7eb5ea080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001503d00
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | --------------------- | ------------------ | ----------------- | ---------------- |
-| 17        | aa | 73 | 0f       | 46       | 44      | 02    | 02     | 46   | bb04bbb000            | 0c                 | 08                | 41207363656e6532 |
+## Control Bulb current state
 
-	18aa731244434a02410f6046974d046046974d056046974d06
-	40aa7338464402011e0141446046974d010b410575da4050000c0741207363656e656046974d020b5caa3c0bbbb0000c0841207363656e65316046974d030b5caa
-	17aa730f4644020246bb04bbb0000c0841207363656e6532
+### On/Off
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | On/Off   |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa | 71 | 13       | 44       | 90      | fe   | 05     | 41        | 10          | 04cf8cdf3c7eb5ea | 04010055 | 00000001 |
 
-### 4 scenes set
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |    Unused Scene IDs   |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | --------------------- |
-| 13        | aa | 73 | 0d       | 44       | 47      | 4b   | 02     | 41        | 0a          | 6046990605 6046990606 |
+	19aa71134490fe05411004cf8cdf3c7eb5ea0401005500000001
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | --------------------- |
-| 40        | aa | 73 | 38       | 46       | 48      | 02    | 01     | 1a   | 01     | 41        | 5b          | 6046990601 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 6046990602 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 | 6046990603 | 0b5caa                |
+### Brightness (00-64[0-100])
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | Brightness |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ---------- |
+| 19        | aa | 71 | 13       | 44       | 91      | fd   | 05     | 41        | 10          | 04cf8cdf3c7eb5ea | 0e010055 | 00000064   |
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     | Scene 4 ID | Scene 4 Serial   | Scene 4 Icon Index | Scene 4 Name Size | Scene 4 Name     |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | --------------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- |
-| 2e        | aa | 73 | 26       | 46       | 48      | 02    | 02     | 2b   | bb04bbb000            | 0c                 | 08                | 41207363656e6532 | 6046990604 | 0b5caad174805000 | 0c                 | 08                | 41207363656e6533 |
+	19aa71134491fd05411004cf8cdf3c7eb5ea0e01005500000064
 
-	13aa730d44474b02410a60469906056046990606
-	40aa7338464802011a01415b60469906010b410575da4050000c0741207363656e6560469906020b5caa3c0bbbb0000c0841207363656e653160469906030b5caa
-	2eaa7326464802022bbb04bbb0000c0841207363656e653260469906040b5caad1748050000c0841207363656e6533
+### Light Name
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | Name Length | The name                                                               |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ----------- | ---------------------------------------------------------------------- |
+| 39        | aa | 71 | 33       | 44       | 94      | da   | 05     | 41        | 30          | 04cf8cdf3c7eb5ea | 08001fa5 | 23          | 536d6172742020436f6e7374616e742043757272656e74204472697665722054312d31 |
 
-### 5 scenes set
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size | Unused Scene IDs |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- |
-| 0e        | aa | 73 | 08       | 44       | 49      | 4e   | 02     | 41        | 05          | 60469c2606       |
+	39aa71334494da05413004cf8cdf3c7eb5ea08001fa523536d6172742020436f6e7374616e742043757272656e74204472697665722054312d31
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | --------------------- |
-| 40        | aa | 73 | 38       | 46       | 4a      | 03    | 01     | 17   | 01     | 41        | 72          | 60469c2601 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 60469c2602 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 | 60469c2603 | 0b5caa                |
+### Online/Offline (Same as Thermostats)
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa | 71 | 13       | 44       | 95      | f9   | 05     | 41        | 10          | 04cf8cdf3c7eb5ea | 080007fd | 00000001 |
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     | Scene 4 ID | Scene 4 Serial   | Scene 4 Icon Index | Scene 4 Name Size | Scene 4 Name     | Scene 5 ID | Scene 5 Serial   | Scene 5 Icon Index | Scene 5 Name Size | Scene 5 Name Part 1 |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | --------------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ------------------- |
-| 40        | aa | 73 | 38       | 46       | 4a      | 03    | 02     | 16   | bb04bbb000            | 0c                 | 08                | 41207363656e6532 | 60469c2604 | 0b5caad174805000 | 0c                 | 08                | 41207363656e6533 | 60469c2605 | 0b5caf6c7b7bb000 | 0c                 | 08                | 412073              |
+	19aa71134495f905411004cf8cdf3c7eb5ea080007fd00000001
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Scene 5 Name Part 2 |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------------------- |
-| 0d        | aa | 73 | 05       | 46       | 4a      | 03    | 03     | 48   | 63656e6534          |
 
-	0eaa730844494e02410560469c2606
-	40aa7338464a03011701417260469c26010b410575da4050000c0741207363656e6560469c26020b5caa3c0bbbb0000c0841207363656e653160469c26030b5caa
-	40aa7338464a030216bb04bbb0000c0841207363656e653260469c26040b5caad1748050000c0841207363656e653360469c26050b5caf6c7b7bb0000c08412073
-	0daa7305464a03034863656e6534
+## Remove a Dimming Light Page
+#### It seems that the first command (per light) is enough to just disable and remove its page from the panel...
 
-### 6 scenes set
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | --------------------- |
-| 40        | aa | 73 | 38       | 46       | 50      | 03    | 01     | 11   | 01     | 41        | 89          | 60469dc001 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 60469dc002 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 | 60469dc003 | 0b5caa                |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   | Erasing data (probably)  |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ------------------------ |
+| 22        | aa | 71 | 1c       | 44       | 9c      | e9   | 04     | 41        | 19          | 604f788a | 1      | b | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 9d      | e8   | 04     | 41        | 19          | 604f788a | 1      | c | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 9e      | e7   | 04     | 41        | 19          | 604f788a | 1      | f | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 9f      | e6   | 04     | 41        | 19          | 604f788a | 2      | 0 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     | Scene 4 ID | Scene 4 Serial   | Scene 4 Icon Index | Scene 4 Name Size | Scene 4 Name     | Scene 5 ID | Scene 5 Serial   | Scene 5 Icon Index | Scene 5 Name Size | Scene 5 Name Part 1 |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | --------------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ------------------- |
-| 40        | aa | 73 | 38       | 46       | 50      | 03    | 02     | 10   | bb04bbb000            | 0c                 | 08                | 41207363656e6532 | 60469dc004 | 0b5caad174805000 | 0c                 | 08                | 41207363656e6533 | 60469dc005 | 0b5caf6c7b7bb000 | 0c                 | 08                | 412073              |
+	22aa711c449ce9044119604f788a1b04cf8cdf3c88ced8000000000000000000000000
+	22aa711c449de8044119604f788a1c04cf8cdf3c88ced8000000000000000000000000
+	22aa711c449ee7044119604f788a1f04cf8cdf3c88ced8000000000000000000000000
+	22aa711c449fe6044119604f788a2004cf8cdf3c88ced8000000000000000000000000
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Scene 5 Name Part 2 | Scene 6 ID | Scene 6 Serial   | Scene 6 Icon Index | Scene 6 Name Size | Scene 6 Name     |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- |
-| 24        | aa | 73 | 1c       | 46       | 50      | 03    | 03     | 2b   | 63656e6534          | 60469dc006 | 0b5caf81b4bbb000 | 0c                 | 08                | 41207363656e6535 |
-
-	40aa7338465003011101418960469dc0010b410575da4050000c0741207363656e6560469dc0020b5caa3c0bbbb0000c0841207363656e653160469dc0030b5caa
-	40aa73384650030210bb04bbb0000c0841207363656e653260469dc0040b5caad1748050000c0841207363656e653360469dc0050b5caf6c7b7bb0000c08412073
-	24aa731c465003032b63656e653460469dc0060b5caf81b4bbb0000c0841207363656e6535
 
 ## Setup a CT Bulb Page
 
@@ -551,6 +529,294 @@ Scene ID, Scene Serial (Hub issued on scene creation - 8 bytes), Icon Index, Nam
 	22aa711c44463f0441196046aee41c04cf8cdf3c88ced8000000000000000000000000
 	22aa711c44473e0441196046aee41e04cf8cdf3c88ced8000000000000000000000000
 	22aa711c44483d0441196046aee41f04cf8cdf3c88ced8000000000000000000000000
+
+
+## Setup a color Bulb
+
+#### It seems that only 2 color bulbs can be controlled a the first 2 bulb slots i need to check if this is a limit  in the UI of the aqara app or also on the device.
+
+### Seems to configure the basics and On/Off functionality (This command is longer than 40 [Hex] in size so it separated to 2 commands)
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                                          |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | -------------------------------------------------------- |
+| 40        | aa | 71 | 38       | 46       | 21      | 02    | 01     | 43   | 02     | 41        | 40          | 604f3b56 | 1      | b | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 04010055 | 26   | 0a0508bfaab9d8d7b4 ccac08bfaab9d8d7b4 ccac08bfaab9d8d7b4 |
+
+### A continue of the command
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 |                   | Bulb IDX |      |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ----------------- | -------- | ---- |
+| 13        | aa | 71 | 0b       | 46       | 21      | 02    | 02     | 6f   | ccac0000000000015 | 0        | 3200 |
+
+	40aa71384621020143024140604f3b561b04cf8cdf3c88ced804cf8cdf3c87f71f04010055260a0508bfaab9d8d7b4ccac08bfaab9d8d7b4ccac08bfaab9d8d7b4
+	13aa710b462102026fccac000000000001503200
+
+### Seems to configure the Brightness functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                           | Bulb IDX |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------------- | -------- | ---- |
+| 3a        | aa | 71 | 34       | 44       | 22      | 4b   | 02     | 41        | 31          | 604f3b56 | 1      | c | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 0e010055 | 17   | 0a050ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0        | 0200 |
+
+	3aaa713444224b024131604f3b561c04cf8cdf3c88ced804cf8cdf3c87f71f0e010055170a050ac1c1b6c8b0d9b7d6b1c800000000000001500200
+	
+### Seems to configure the Color functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                   | Bulb IDX |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | --------------------------------- | -------- | ---- |
+| 36        | aa | 71 | 30       | 44       | 23      | 4e   | 02     | 41        | 2d          | 604f3b56 | 1      | e | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 0e080055 | 13   | 0a0506d1d5c9ab7879000000000000015 | 0        | 0100 |
+	
+	36aa713044234e02412d604f3b561e04cf8cdf3c88ced804cf8cdf3c87f71f0e080055130a0506d1d5c9ab787900000000000001500100
+
+### Seems to configure the Light Name functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                     | Bulb IDX |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | -------- | ---- |
+| 37        | aa | 71 | 31       | 44       | 24      | 4c   | 02     | 41        | 2e          | 604f3b56 | 1      | f | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 08001fa5 | 14   | 0a0508c9e8b1b8c3fbb3c60000000000015 | 0        | 0a00 |
+
+	37aa713144244c02412e604f3b561f04cf8cdf3c88ced804cf8cdf3c87f71f08001fa5140a0508c9e8b1b8c3fbb3c6000000000001500a00
+
+### Seems to configure the Online/Offline state functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                         | Bulb IDX |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | -------- | ---- |
+| 39        | aa | 71 | 33       | 44       | 25      | 49   | 02     | 41        | 30          | 604f3b56 | 2      | 0 | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 080007fd | 16   | 0a050ac9e8b1b8d4dacfdfc0eb0000000000015 | 0        | 3c00 |
+	
+	39aa7133442549024130604f3b562004cf8cdf3c88ced804cf8cdf3c87f71f080007fd160a050ac9e8b1b8d4dacfdfc0eb000000000001503c00
+
+## Control Bulb current state
+
+### On/Off
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | On/Off   |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa | 71 | 13       | 44       | 26      | 68   | 05     | 41        | 10          | 04cf8cdf3c87f71f | 04010055 | 00000001 |
+
+	19aa711344266805411004cf8cdf3c87f71f0401005500000001
+
+### Brightness (00-64[0-100])
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | Brightness |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ---------- |
+| 19        | aa | 71 | 13       | 44       | 27      | 67   | 05     | 41        | 10          | 04cf8cdf3c87f71f | 0e010055 | 00000064   |
+	
+	19aa711344276705411004cf8cdf3c87f71f0e01005500000064
+
+### Color ()
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | Color    |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa | 71 | 13       | 44       | 28      | 66   | 05     | 41        | 10          | 04cf8cdf3c87f71f | 0e080055 | 500c5439 |
+	
+	19aa711344286605411004cf8cdf3c87f71f0e080055500c5439
+	19aa711344296505411004cf8cdf3c87f71f0e080055500c5439
+
+### Light Name
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | Name Length | The name                                                         |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ----------- | ---------------------------------------------------------------- |
+| 36        | aa | 71 | 30       | 44       | 2a      | 47   | 05     | 41        | 2d          | 04cf8cdf3c87f71f | 08001fa5 | 20          | 417161726120536d6172742044696d6d657220436f6e74726f6c6c6572205431 |
+	
+	36aa7130442a4705412d04cf8cdf3c87f71f08001fa520417161726120536d6172742044696d6d657220436f6e74726f6c6c6572205431
+
+### Online/Offline (Same as Thermostats)
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa | 71 | 13       | 44       | 2b      | 63   | 05     | 41        | 10          | 04cf8cdf3c87f71f | 080007fd | 00000001 |
+	
+	19aa7113442b6305411004cf8cdf3c87f71f080007fd00000001
+	
+
+## Remove a Color Bulb
+#### It seems that the first command (per bulb) is enough to just disable and remove its page from the panel...
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   | Erasing data (probably)  |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ------------------------ |
+| 22        | aa | 71 | 1c       | 44       | 3a      | 4b   | 04     | 41        | 19          | 604f4269 | 1      | b | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 3b      | 4a   | 04     | 41        | 19          | 604f4269 | 1      | c | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 3c      | 49   | 04     | 41        | 19          | 604f4269 | 1      | e | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 3d      | 48   | 04     | 41        | 19          | 604f4269 | 1      | f | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 3e      | 47   | 04     | 41        | 19          | 604f4269 | 2      | 0 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+
+22aa711c443a4b044119604f42691b04cf8cdf3c88ced8000000000000000000000000
+22aa711c443b4a044119604f42691c04cf8cdf3c88ced8000000000000000000000000
+22aa711c443c49044119604f42691e04cf8cdf3c88ced8000000000000000000000000
+22aa711c443d48044119604f42691f04cf8cdf3c88ced8000000000000000000000000
+22aa711c443e47044119604f42692004cf8cdf3c88ced8000000000000000000000000
+
+
+## Setup a curtains
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Curtain # |   |   Panel Serial   |  Curtain Serial  |          | Size |                                               | Curtain IDX |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | --------- | - | ---------------- | ---------------- | -------- | ---- | --------------------------------------------- | ----------- | ---- |
+| 3c        | aa | 71 | 36       | 44       | fe      | 6d   | 02     | 41        | 33          | 604f651f | 0         | a | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 01010055 | 19   | 0a040000010ab4b0c1b1b4f2bfaab0d90000000000014 | 6           | 0c00 |
+
+	3caa713644fe6d024133604f651f0a04cf8cdf3c88ced800158d0002ad8d4c01010055190a040000010ab4b0c1b1b4f2bfaab0d9000000000001460c00
+	3caa7136441a51024133604f6a8d1004cf8cdf3c88ced800158d0002ad8d4c01010055190a040000010ab4b0c1b1b4f2bfaab0d9000000000001470c00
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Curtain # |   |   Panel Serial   |  Curtain Serial  |          | Size |                                         | Curtain IDX |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | --------- | - | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | ----------- | ---- |
+| 39        | aa | 71 | 33       | 44       | ff      | 6f   | 02     | 41        | 30          | 604f651f | 0         | b | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 080007fd | 16   | 0a040ac9e8b1b8d4dacfdfc0eb0000000000014 | 6           | 3c00 |
+
+	39aa713344ff6f024130604f651f0b04cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001463c00
+	39aa7133441b53024130604f6a8d1104cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001473c00
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Curtain # |   |   Panel Serial   |  Curtain Serial  |          | Size |                                     | Curtain IDX |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | --------- | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | ----------- | ---- |
+| 37        | aa | 71 | 31       | 44       | 00      | 70   | 02     | 41        | 2e          | 604f651f | 0         | c | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 08001fa5 | 14   | 0a0408c9e8b1b8c3fbb3c60000000000014 | 6           | 0a00 |
+
+	37aa713144007002412e604f651f0c04cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001460a00
+	37aa7131441c5402412e604f6a8d1204cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001470a00
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Curtain # |   |   Panel Serial   |  Curtain Serial  |          | Size |                                       | Curtain IDX |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | --------- | - | ---------------- | ---------------- | -------- | ---- | ------------------------------------- | ----------- | ---- |
+| 38        | aa | 71 | 32       | 44       | 01      | 6e   | 02     | 41        | 2f          | 604f651f | 0         | 9 | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 0e020055 | 15   | 0a0408b4b0c1b1d7b4ccac000000000000014 | 6           | 3200 |
+
+	38aa713244016e02412f604f651f0904cf8cdf3c88ced800158d0002ad8d4c0e020055150a0408b4b0c1b1d7b4ccac00000000000001463200
+	38aa713244195602412f604f6a8d0f04cf8cdf3c88ced800158d0002ad8d4c0e020055150a0408b4b0c1b1d7b4ccac00000000000001473200
+
+## Control Curtain current state
+
+### 
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          |    |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa | 71 | 13       | 44       | 02      | 8c   | 05     | 41        | 10          | 00158d0002ad8d4c | 01010055 | 00000000 |
+
+	19aa711344028c05411000158d0002ad8d4c0101005500000000
+
+### Online/Offline
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa | 71 | 13       | 44       | 03      | 8b   | 05     | 41        | 10          | 00158d0002ad8d4c | 080007fd | 00000001 |
+
+	19aa711344038b05411000158d0002ad8d4c080007fd00000001
+
+### Curtain Name
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          | Name Length | The name                             |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ----------- | ------------------------------------ |
+| 28        | aa | 71 | 22       | 44       | 04      | 7b   | 05     | 41        | 1f          | 00158d0002ad8d4c | 08001fa5 | 12          | 4375727461696e20436f6e74726f6c6c6572 |
+
+	28aa712244047b05411f00158d0002ad8d4c08001fa5124375727461696e20436f6e74726f6c6c6572
+	
+### 
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          |    |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa | 71 | 13       | 44       | 05      | 89   | 05     | 41        | 10          | 00158d0002ad8d4c | 0e020055 | 00000000 |
+
+	19aa711344058905411000158d0002ad8d4c0e02005500000000
+
+
+## Remove a Curtain
+#### It seems that the first command (per curtain) is enough to just disable and remove its page from the panel...
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Curtain # |   |   Panel Serial   | Erasing data (probably)  |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | --------- | - | ---------------- | ------------------------ |
+| 22        | aa | 71 | 1c       | 44       | 10      | 75   | 04     | 41        | 19          | 604f6998 | 0         | a | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 11      | 74   | 04     | 41        | 19          | 604f6998 | 0         | b | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 12      | 73   | 04     | 41        | 19          | 604f6998 | 0         | c | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 13      | 72   | 04     | 41        | 19          | 604f6998 | 0         | 9 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+
+	22aa711c441075044119604f69980a04cf8cdf3c88ced8000000000000000000000000
+	22aa711c441174044119604f69980b04cf8cdf3c88ced8000000000000000000000000
+	22aa711c441273044119604f69980c04cf8cdf3c88ced8000000000000000000000000
+	22aa711c441372044119604f69980904cf8cdf3c88ced8000000000000000000000000
+
+
+## Set/Change/Remove a scene
+#### It seems that the first command sent only if there is unoccupied scene slot, and it becomes shorter as there is more scenes slot being used (simply contains the list of unused Scene IDs).
+#### The rest of the commands seems to be a sequence (one after another, see the splitting longer than 40[64] bytes commmands below) of the scenes in this format:
+Scene ID, Scene Serial (Hub issued on scene creation - 8 bytes), Icon Index, Name Size, Name...
+
+### 0 scenes set
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |                          Unused Scene IDs                         |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ----------------------------------------------------------------- |
+| 27        | aa | 73 | 21       | 44       | 0d      | 71   | 02     | 41        | 1e          | 603f539a01 603f539a02 603f539a03 603f539a04 603f539a05 603f539a06 |
+
+	27aa7321440d7102411e603f539a01603f539a02603f539a03603f539a04603f539a05603f539a06
+
+### 1 scene set
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |                      Unused Scene IDs                  |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ------------------------------------------------------ |
+| 22        | aa | 73 | 1c       | 44       | 0d      | 76   | 02     | 41        | 19          | 603f539a02 603f539a03 603f539a04 603f539a05 603f539a06 |
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name     |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- |
+| 20        | aa | 73 | 1a       | 44       | 0e      | 77   | 01     | 41        | 17          | 603f539a01 | 0b410575da405000 | 05                 | 08                | 41207363656e6531 |
+
+	22aa731c440d76024119603f539a02603f539a03603f539a04603f539a05603f539a06
+	20aa731a440e77014117603f539a010b410575da405000050841207363656e6531
+
+### 2 scenes set
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |              Unused Scene IDs               |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ------------------------------------------- |
+| 1d        | aa | 73 | 17       | 44       | 41      | 47   | 02     | 41        | 14          | 604696aa03 604696aa04 604696aa05 604696aa06 |
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- |
+| 36        | aa | 73 | 30       | 44       | 42      | 2d   | 01     | 41        | 2d          | 604696aa01 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 604696aa02 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 |
+
+	1daa7317444147024114604696aa03604696aa04604696aa05604696aa06
+	36aa733044422d01412d604696aa010b410575da4050000c0741207363656e65604696aa020b5caa3c0bbbb0000c0841207363656e6531
+
+### 3 scenes set
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |         Unused Scene IDs         |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------------------------------- |
+| 18        | aa | 73 | 12       | 44       | 43      | 4a   | 02     | 41        | 0f          | 6046974d04 6046974d05 6046974d06 |
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | --------------------- |
+| 40        | aa | 73 | 38       | 46       | 44      | 02    | 01     | 1e   | 01     | 41        | 44          | 6046974d01 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 6046974d02 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 | 6046974d03 | 0b5caa                |
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | --------------------- | ------------------ | ----------------- | ---------------- |
+| 17        | aa | 73 | 0f       | 46       | 44      | 02    | 02     | 46   | bb04bbb000            | 0c                 | 08                | 41207363656e6532 |
+
+	18aa731244434a02410f6046974d046046974d056046974d06
+	40aa7338464402011e0141446046974d010b410575da4050000c0741207363656e656046974d020b5caa3c0bbbb0000c0841207363656e65316046974d030b5caa
+	17aa730f4644020246bb04bbb0000c0841207363656e6532
+
+### 4 scenes set
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |    Unused Scene IDs   |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | --------------------- |
+| 13        | aa | 73 | 0d       | 44       | 47      | 4b   | 02     | 41        | 0a          | 6046990605 6046990606 |
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | --------------------- |
+| 40        | aa | 73 | 38       | 46       | 48      | 02    | 01     | 1a   | 01     | 41        | 5b          | 6046990601 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 6046990602 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 | 6046990603 | 0b5caa                |
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     | Scene 4 ID | Scene 4 Serial   | Scene 4 Icon Index | Scene 4 Name Size | Scene 4 Name     |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | --------------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- |
+| 2e        | aa | 73 | 26       | 46       | 48      | 02    | 02     | 2b   | bb04bbb000            | 0c                 | 08                | 41207363656e6532 | 6046990604 | 0b5caad174805000 | 0c                 | 08                | 41207363656e6533 |
+
+	13aa730d44474b02410a60469906056046990606
+	40aa7338464802011a01415b60469906010b410575da4050000c0741207363656e6560469906020b5caa3c0bbbb0000c0841207363656e653160469906030b5caa
+	2eaa7326464802022bbb04bbb0000c0841207363656e653260469906040b5caad1748050000c0841207363656e6533
+
+### 5 scenes set
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size | Unused Scene IDs |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- |
+| 0e        | aa | 73 | 08       | 44       | 49      | 4e   | 02     | 41        | 05          | 60469c2606       |
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | --------------------- |
+| 40        | aa | 73 | 38       | 46       | 4a      | 03    | 01     | 17   | 01     | 41        | 72          | 60469c2601 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 60469c2602 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 | 60469c2603 | 0b5caa                |
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     | Scene 4 ID | Scene 4 Serial   | Scene 4 Icon Index | Scene 4 Name Size | Scene 4 Name     | Scene 5 ID | Scene 5 Serial   | Scene 5 Icon Index | Scene 5 Name Size | Scene 5 Name Part 1 |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | --------------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ------------------- |
+| 40        | aa | 73 | 38       | 46       | 4a      | 03    | 02     | 16   | bb04bbb000            | 0c                 | 08                | 41207363656e6532 | 60469c2604 | 0b5caad174805000 | 0c                 | 08                | 41207363656e6533 | 60469c2605 | 0b5caf6c7b7bb000 | 0c                 | 08                | 412073              |
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Scene 5 Name Part 2 |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------------------- |
+| 0d        | aa | 73 | 05       | 46       | 4a      | 03    | 03     | 48   | 63656e6534          |
+
+	0eaa730844494e02410560469c2606
+	40aa7338464a03011701417260469c26010b410575da4050000c0741207363656e6560469c26020b5caa3c0bbbb0000c0841207363656e653160469c26030b5caa
+	40aa7338464a030216bb04bbb0000c0841207363656e653260469c26040b5caad1748050000c0841207363656e653360469c26050b5caf6c7b7bb0000c08412073
+	0daa7305464a03034863656e6534
+
+### 6 scenes set
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size | Scene 1 ID | Scene 1 Serial   | Scene 1 Icon Index | Scene 1 Name Size | Scene 1 Name   | Scene 2 ID | Scene 2 Serial   | Scene 2 Icon Index | Scene 2 Name Size | Scene 2 Name     | Scene 3 ID | Scene 3 Serial Part 1 |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------ | ----------------- | -------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | --------------------- |
+| 40        | aa | 73 | 38       | 46       | 50      | 03    | 01     | 11   | 01     | 41        | 89          | 60469dc001 | 0b410575da405000 | 0c                 | 07                | 41207363656e65 | 60469dc002 | 0b5caa3c0bbbb000 | 0c                 | 08                | 41207363656e6531 | 60469dc003 | 0b5caa                |
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Scene 3 Serial Part 2 | Scene 3 Icon Index | Scene 3 Name Size | Scene 3 Name     | Scene 4 ID | Scene 4 Serial   | Scene 4 Icon Index | Scene 4 Name Size | Scene 4 Name     | Scene 5 ID | Scene 5 Serial   | Scene 5 Icon Index | Scene 5 Name Size | Scene 5 Name Part 1 |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | --------------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- | ---------- | ---------------- | ------------------ | ----------------- | ------------------- |
+| 40        | aa | 73 | 38       | 46       | 50      | 03    | 02     | 10   | bb04bbb000            | 0c                 | 08                | 41207363656e6532 | 60469dc004 | 0b5caad174805000 | 0c                 | 08                | 41207363656e6533 | 60469dc005 | 0b5caf6c7b7bb000 | 0c                 | 08                | 412073              |
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Scene 5 Name Part 2 | Scene 6 ID | Scene 6 Serial   | Scene 6 Icon Index | Scene 6 Name Size | Scene 6 Name     |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------------------- | ---------- | ---------------- | ------------------ | ----------------- | ---------------- |
+| 24        | aa | 73 | 1c       | 46       | 50      | 03    | 03     | 2b   | 63656e6534          | 60469dc006 | 0b5caf81b4bbb000 | 0c                 | 08                | 41207363656e6535 |
+
+	40aa7338465003011101418960469dc0010b410575da4050000c0741207363656e6560469dc0020b5caa3c0bbbb0000c0841207363656e653160469dc0030b5caa
+	40aa73384650030210bb04bbb0000c0841207363656e653260469dc0040b5caad1748050000c0841207363656e653360469dc0050b5caf6c7b7bb0000c08412073
+	24aa731c465003032b63656e653460469dc0060b5caf81b4bbb0000c0841207363656e6535
 
 
 ## Configure the settings
