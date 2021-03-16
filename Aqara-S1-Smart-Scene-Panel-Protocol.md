@@ -471,21 +471,21 @@ Will be needed to properly structured and organized.
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ----------------------------------------- | ------- | ---- |
 | 3a        | aa | 71 | 34       | 44       | 8d      | e0   | 02     | 41        | 31          | 604f7448 | #+1  | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 0e010055 | 17   | 0a040ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0       | 0400 |
 
-3aaa7134448de0024131604f74481c04cf8cdf3c88ced804cf8cdf3c7eb5ea0e010055170a040ac1c1b6c8b0d9b7d6b1c800000000000001500400
+	3aaa7134448de0024131604f74481c04cf8cdf3c88ced804cf8cdf3c7eb5ea0e010055170a040ac1c1b6c8b0d9b7d6b1c800000000000001500400
 
 ### Seems to configure the Light Name functionality
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                     | Light # |      |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | ------- | ---- |
 | 37        | aa | 71 | 31       | 44       | 8e      | e2   | 02     | 41        | 2e          | 604f7448 | #+4  | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 08001fa5 | 14   | 0a0408c9e8b1b8c3fbb3c60000000000015 | 0       | 0b00 |
 
-37aa7131448ee202412e604f74481f04cf8cdf3c88ced804cf8cdf3c7eb5ea08001fa5140a0408c9e8b1b8c3fbb3c6000000000001500b00
+	37aa7131448ee202412e604f74481f04cf8cdf3c88ced804cf8cdf3c7eb5ea08001fa5140a0408c9e8b1b8c3fbb3c6000000000001500b00
 
 ### Seems to configure the Online/Offline state functionality
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                         | Light # |      |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | ------- | ---- |
 | 39        | aa | 71 | 33       | 44       | 8f      | df   | 02     | 41        | 30          | 604f7448 | #+5  | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 080007fd | 16   | 0a040ac9e8b1b8d4dacfdfc0eb0000000000015 | 0       | 3d00 |
 
-39aa7133448fdf024130604f74482004cf8cdf3c88ced804cf8cdf3c7eb5ea080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001503d00
+	39aa7133448fdf024130604f74482004cf8cdf3c88ced804cf8cdf3c7eb5ea080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001503d00
 
 ## Control Bulb current state
 
