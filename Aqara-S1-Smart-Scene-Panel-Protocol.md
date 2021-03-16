@@ -154,7 +154,7 @@ Will be needed to properly structured and organized.
 
 ## Contol external temperature sensor state
 
-#### This will also update the Indoor temperature of the AC page if configured as thermostat without internal temp sensor.
+#### This will also update the Indoor temperature of the AC page if configured as thermostat without internal temperature sensor.
 
 ### Temperature
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Sensor Serial  |          | Temperature |
@@ -487,7 +487,7 @@ Will be needed to properly structured and organized.
 
 	39aa7133448fdf024130604f74482004cf8cdf3c88ced804cf8cdf3c7eb5ea080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001503d00
 
-## Control Bulb current state
+## Control a dimming light current state
 
 ### On/Off
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | On/Off   |
@@ -585,7 +585,7 @@ Will be needed to properly structured and organized.
 	39aa7133446a0402413060462b172004cf8cdf3c88ced800158d00054e6c16080007fd160a050ac9e8b1b8d4dacfdfc0eb000000000001503d00
 	39aa713344076702413060464ee22604cf8cdf3c88ced800158d0005731366080007fd160a050ac9e8b1b8d4dacfdfc0eb000000000001513d00
 
-## Control Bulb current state
+## Control a color temperature light current state
 
 ### Light Name
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | Name Length | The name                     |
@@ -690,7 +690,7 @@ Will be needed to properly structured and organized.
 	
 	39aa7133442549024130604f3b562004cf8cdf3c88ced804cf8cdf3c87f71f080007fd160a050ac9e8b1b8d4dacfdfc0eb000000000001503c00
 
-## Control Bulb current state
+## Control a color light current state
 
 ### On/Off
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | On/Off   |
@@ -729,7 +729,7 @@ Will be needed to properly structured and organized.
 	19aa7113442b6305411004cf8cdf3c87f71f080007fd00000001
 	
 
-## Remove a Color Bulb
+## Remove a color light
 
 #### It seems that the first command (per bulb) is enough to just disable and remove its page from the panel...
 
