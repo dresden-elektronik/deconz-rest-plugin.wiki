@@ -143,7 +143,7 @@ R: 13 aa 71 0d 24 68 4c 05 41 0a 00 00158d0005437358 01 // Seems to ACK the data
 
 ## Configuration Addresses/Slots
 ### Each device page uses range of addresses/slots to store its configuration of the functionalties it has.
-### This table indicates the range of addresses/slots for each device. On each device configuration there is a field for this addresses/slots which will be indicated as the first address/slot in the range + some offset. 
+### This table indicates the range of addresses/slots for each device. On each device configuration there is a field for this addresses/slots which will be indicated as the first address/slot in the range + some offset within the range of that device. 
 
 | Temp Sensor | AC Page | Curtain 1 | Curtain 2 | Curtain 3 | Light 1 | Light 2 | Light 3 | Light 4 | Light 5 |
 | ----------- | ------- | --------- | --------- | --------- | ------- | ------- | ------- | ------- | ------- |
