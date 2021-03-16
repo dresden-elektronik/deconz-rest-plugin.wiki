@@ -127,11 +127,67 @@ Will be needed to properly structured and organized.
 
 # Device configuration
 
-## Set thermostat page available
+## Configuration Addresses/Slots
+### Each device page uses range of addresses/slots to store its configuration of the functionalties it has.
+### This table indicates the range of addresses/slots for each device. On each device configuration there is a field for this addresses/slots which will be indicated as the first byte in the range + some difference. 
+
+| Temp Sensor | AC Page | Curtain 1 | Curtain 2 | Curtain 3 | Light 1 | Light 2 | Light 3 | Light 4 | Light 5 |
+| ----------- | ------- | --------- | --------- | --------- | ------- | ------- | ------- | ------- | ------- |
+| 01-02       | 03-08   | 09-1c     | 1f-12     | 15-18     | 1b-20   | 21-26   | 27-2c   | 2d-32   | 33-38   |
+
+
+## Setup external temperature sensor
+
+### Seems to configure the Temperature functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Sensor Serial  |          | Size |                                                    |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------------- |
+| 3c        | aa | 71 | 36       | 44       | 4a      | 21   | 02     | 41        | 33          | 604a55b7 | 01   | 04cf8cdf3c88ced8 | 00158d0005437358 | 00010055 | 19   | 08023e00640a74656d706572617475720000000000012c0600 |
+
+	3caa7136444a21024133604a55b70104cf8cdf3c88ced800158d0005437358000100551908023e00640a74656d706572617475720000000000012c0600
+
+### Seems to configure the Humidity functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Sensor Serial  |          | Size |                                                |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ---------------------------------------------- |
+| 3a        | aa | 71 | 34       | 44       | 4b      | 22   | 02     | 41        | 31          | 604a55b7 | 02   | 04cf8cdf3c88ced8 | 00158d0005437358 | 00020055 | 17   | 08021d00640868756d69646974790000000000012c0900 |
+
+	3aaa7134444b22024131604a55b70204cf8cdf3c88ced800158d0005437358000200551708021d00640868756d69646974790000000000012c0900
+
+## Contol external temperature sensor state
+
+#### This will also update the Indoor temperature of the AC page if configured as thermostat without internal temp sensor.
+
+### Temperature
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Sensor Serial  |          | Temperature |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ----------- |
+| 19        | aa | 71 | 13       | 44       | 4c      | 42   | 05     | 41        | 10          | 00158d0005437358 | 00010055 | 45145000    |
+
+	19aa7113444c4205411000158d00054373580001005545145000
+
+### Humidity
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Sensor Serial  |          | Humidity |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa | 71 | 13       | 44       | 4d      | 41   | 05     | 41        | 10          | 00158d0005437358 | 00020055 | 45b5a800 |
+	
+	19aa7113444d4105411000158d00054373580002005545b5a800
+
+
+## Disable external temperature sensor
+
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   | Erasing data (probably)  |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ------------------------ |
+| 22        | aa | 71 | 1c       | 44       | 48      | 3d   | 04     | 41        | 19          | 604a556a | 01   | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 49      | 3c   | 04     | 41        | 19          | 604a556a | 02   | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+
+	22aa711c44483d044119604a556a0104cf8cdf3c88ced8000000000000000000000000
+	22aa711c44493c044119604a556a0204cf8cdf3c88ced8000000000000000000000000
+	
+
+## Configure AC control
+
 ### Seems to configure the type of thermostat (for example if the thermostat includes internal temperature sensor and its basic state structure)
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                                |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | ---------------------------------------------- |
-| 3a        | aa | 71 | 34       | 44       | 31      | 3c   | 02     | 41        | 31          | 60356df203 | 54ef4410000505b7 | 000054ef44ca2972 | 0e200055 | 17   | 08060abfd5b5f7d1b9cbf5d7b4000000000000012e0000 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |     AC Serial    |          | Size |                                                |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ---------------------------------------------- |
+| 3a        | aa | 71 | 34       | 44       | 31      | 3c   | 02     | 41        | 31          | 60356df2 | 03   | 54ef4410000505b7 | 000054ef44ca2972 | 0e200055 | 17   | 08060abfd5b5f7d1b9cbf5d7b4000000000000012e0000 |
 
 	With external temperature sensor
 	3aaa713444ef7e0241316044f76a0304cf8cdf3c88ced8000054ef44ca29720e2000551708060abfd5b5f7d1b9cbf5d7b4000000000000012e0000
@@ -140,46 +196,47 @@ Will be needed to properly structured and organized.
 	38aa713244204f02412f604626b90304cf8cdf3c88ced800158d0004054d130e020055150a0608bfd8d6c6d7b4ccac000000000000012e0000
 
 ### Seems to configure the Online/Offline state functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                              |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------- |
-| 39        | aa | 71 | 33       | 44       | 32      | 3c   | 02     | 41        | 30          | 60356df204 | 54ef4410000505b7 | 000054ef44ca2972 | 080007fd | 16   | 08060ac9e8b1b8d4dacfdfc0eb0000000000012e6400 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |     AC Serial    |          | Size |                                              |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------- |
+| 39        | aa | 71 | 33       | 44       | 32      | 3c   | 02     | 41        | 30          | 60356df2 | 04   | 54ef4410000505b7 | 000054ef44ca2972 | 080007fd | 16   | 08060ac9e8b1b8d4dacfdfc0eb0000000000012e6400 |
 
 	39aa713344f07e0241306044f76a0404cf8cdf3c88ced8000054ef44ca2972080007fd1608060ac9e8b1b8d4dacfdfc0eb0000000000012e6400
 	39aa713344214d024130604626b90404cf8cdf3c88ced800158d0004054d13080007fd160a060ac9e8b1b8d4dacfdfc0eb0000000000012e6400
 
 ### Seems to configure the AC Name functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                          |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | ---------------------------------------- |
-| 37        | aa | 71 | 31       | 44       | 33      | 3d   | 02     | 41        | 2e          | 60356df205 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa5 | 14   | 080608c9e8b1b8c3fbb3c60000000000012e1300 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |     AC Serial    |          | Size |                                          |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ---------------------------------------- |
+| 37        | aa | 71 | 31       | 44       | 33      | 3d   | 02     | 41        | 2e          | 60356df2 | 05   | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa5 | 14   | 080608c9e8b1b8c3fbb3c60000000000012e1300 |
 
 	37aa713144f17f02412e6044f76a0504cf8cdf3c88ced8000054ef44ca297208001fa514080608c9e8b1b8c3fbb3c60000000000012e1300
 	37aa713144224e02412e604626b90504cf8cdf3c88ced800158d0004054d1308001fa5140a0608c9e8b1b8c3fbb3c60000000000012e1300
 
 ### Seems to configure the available modes config functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                              |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------- |
-| 39        | aa | 71 | 33       | 44       | 34      | 3a   | 02     | 41        | 30          | 60356df206 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa7 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e1000 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |     AC Serial    |          | Size |                                              |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------- |
+| 39        | aa | 71 | 33       | 44       | 34      | 3a   | 02     | 41        | 30          | 60356df2 | 06   | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa7 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e1000 |
 
 	39aa713344f27c0241306044f76a0604cf8cdf3c88ced8000054ef44ca297208001fa71608060ab5b1c7b0c6a5c5e4b5c40000000000012e1000
 	39aa713344244a024130604626b90604cf8cdf3c88ced800158d0004054d1308001fa7160a060ab5b1c7b0c6a5c5e4b5c40000000000012e1000
 
 ### Seems to configure the available fan modes functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                              |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------- |
-| 39        | aa | 71 | 33       | 44       | 35      | 39   | 02     | 41        | 30          | 60356df207 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa8 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e1100 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |     AC Serial    |          | Size |                                              |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------- |
+| 39        | aa | 71 | 33       | 44       | 35      | 39   | 02     | 41        | 30          | 60356df2 | 07   | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa8 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e1100 |
 
 	39aa713344f37b0241306044f76a0704cf8cdf3c88ced8000054ef44ca297208001fa81608060ab5b1c7b0c6a5c5e4b5c40000000000012e1100
 	39aa7133442549024130604626b90704cf8cdf3c88ced800158d0004054d1308001fa8160a060ab5b1c7b0c6a5c5e4b5c40000000000012e1100
 
 ### Seems to configure the Min/Max Target Temperature Range per Mode functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   |     AC Serial    |          | Size |                                              |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------- |
-| 39        | aa | 71 | 33       | 44       | 36      | 38   | 02     | 41        | 30          | 60356df208 | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa9 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e0100 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |     AC Serial    |          | Size |                                              |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------- |
+| 39        | aa | 71 | 33       | 44       | 36      | 38   | 02     | 41        | 30          | 60356df2 | 08   | 54ef4410000505b7 | 000054ef44ca2972 | 08001fa9 | 16   | 08060ab5b1c7b0c6a5c5e4b5c40000000000012e0100 |
 
 	39aa713344f47a0241306044f76a0804cf8cdf3c88ced8000054ef44ca297208001fa91608060ab5b1c7b0c6a5c5e4b5c40000000000012e0100
 	39aa7133442648024130604626b90804cf8cdf3c88ced800158d0004054d1308001fa9160a060ab5b1c7b0c6a5c5e4b5c40000000000012e0100
 
-## Control thermostat current state
+## Control AC control current state
+
 ### Current operation state
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  AC Serial No.   |          | On/Off | Mode | Fan |   | Set Temp | Room Temp (On internal temperature sensor thermostats only, otherwise send 00) |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ------ | ---- | --- | - | -------- | --------- |
@@ -268,16 +325,16 @@ Will be needed to properly structured and organized.
 	1caa7116442c5f05411300158d0004054d1308001fa90600111e01111e
 
 
-## Remove thermostat page
+## Remove AC control
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   | Erasing data (probably)  |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------------ |
-| 22        | aa | 71 | 1c       | 44       | 98      | ed   | 04     | 41        | 19          | 6044f0ed03 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 99      | ec   | 04     | 41        | 19          | 6044f0ed04 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 9a      | eb   | 04     | 41        | 19          | 6044f0ed05 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 9b      | ea   | 04     | 41        | 19          | 6044f0ed06 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 9c      | e9   | 04     | 41        | 19          | 6044f0ed07 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 9d      | e8   | 04     | 41        | 19          | 6044f0ed08 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   | Erasing data (probably)  |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ------------------------ |
+| 22        | aa | 71 | 1c       | 44       | 98      | ed   | 04     | 41        | 19          | 6044f0ed | 03   | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 99      | ec   | 04     | 41        | 19          | 6044f0ed | 04   | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 9a      | eb   | 04     | 41        | 19          | 6044f0ed | 05   | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 9b      | ea   | 04     | 41        | 19          | 6044f0ed | 06   | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 9c      | e9   | 04     | 41        | 19          | 6044f0ed | 07   | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 9d      | e8   | 04     | 41        | 19          | 6044f0ed | 08   | 04cf8cdf3c88ced8 | 000000000000000000000000 |
 
 	22aa711c4498ed0441196044f0ed0304cf8cdf3c88ced8000000000000000000000000
 	22aa711c4499ec0441196044f0ed0404cf8cdf3c88ced8000000000000000000000000
@@ -287,84 +344,146 @@ Will be needed to properly structured and organized.
 	22aa711c449de80441196044f0ed0804cf8cdf3c88ced8000000000000000000000000
 
 
-## Setup external temperature sensor
+## Curtains
 
-### Seems to configure the Temperature functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   |   Sensor Serial  |          | Size |                                                    |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------------- |
-| 3c        | aa | 71 | 36       | 44       | 4a      | 21   | 02     | 41        | 33          | 604a55b701 | 04cf8cdf3c88ced8 | 00158d0005437358 | 00010055 | 19   | 08023e00640a74656d706572617475720000000000012c0600 |
+#### 3 curtains can be controlled, each curtain have its own page, needs to be configured with a unique Curtain Serial, correct Slots and Curtain # per curtain.
+#### Curtain #: The curtain number in the Panel's GUI to configure, ranges from 6 to 8.
 
-	3caa7136444a21024133604a55b70104cf8cdf3c88ced800158d0005437358000100551908023e00640a74656d706572617475720000000000012c0600
+## Configure a curtain
 
-### Seems to configure the Humidity functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   |   Sensor Serial  |          | Size |                                                |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ---------------- | -------- | ---- | ---------------------------------------------- |
-| 3a        | aa | 71 | 34       | 44       | 4b      | 22   | 02     | 41        | 31          | 604a55b702 | 04cf8cdf3c88ced8 | 00158d0005437358 | 00020055 | 17   | 08021d00640868756d69646974790000000000012c0900 |
+### Seems to configure the _______ functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |  Curtain Serial  |          | Size |                                               | Curtain # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | --------------------------------------------- | --------- | ---- |
+| 3c        | aa | 71 | 36       | 44       | fe      | 6d   | 02     | 41        | 33          | 604f651f | #+1  | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 01010055 | 19   | 0a040000010ab4b0c1b1b4f2bfaab0d90000000000014 | 6         | 0c00 |
 
-	3aaa7134444b22024131604a55b70204cf8cdf3c88ced800158d0005437358000200551708021d00640868756d69646974790000000000012c0900
+	3caa713644fe6d024133604f651f0a04cf8cdf3c88ced800158d0002ad8d4c01010055190a040000010ab4b0c1b1b4f2bfaab0d9000000000001460c00
+	3caa7136441a51024133604f6a8d1004cf8cdf3c88ced800158d0002ad8d4c01010055190a040000010ab4b0c1b1b4f2bfaab0d9000000000001470c00
 
-## Contol external temperature sensor state
-#### This will also update the Indoor temperature of the AC page if configured as thermostat without internal temp sensor.
+### Seems to configure the Online/Offline functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |  Curtain Serial  |          | Size |                                         | Curtain # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | --------- | ---- |
+| 39        | aa | 71 | 33       | 44       | ff      | 6f   | 02     | 41        | 30          | 604f651f | #+2  | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 080007fd | 16   | 0a040ac9e8b1b8d4dacfdfc0eb0000000000014 | 6         | 3c00 |
 
-### Temperature, 02=The Humidity
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Sensor Serial  |          | Temperature |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ----------- |
-| 19        | aa | 71 | 13       | 44       | 4c      | 42   | 05     | 41        | 10          | 00158d0005437358 | 00020055 | 45145000    |
+	39aa713344ff6f024130604f651f0b04cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001463c00
+	39aa7133441b53024130604f6a8d1104cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001473c00
 
-	19aa7113444c4205411000158d00054373580001005545145000
+### Seems to configure the Light Name functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |  Curtain Serial  |          | Size |                                     | Curtain # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | --------- | ---- |
+| 37        | aa | 71 | 31       | 44       | 00      | 70   | 02     | 41        | 2e          | 604f651f | #+3  | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 08001fa5 | 14   | 0a0408c9e8b1b8c3fbb3c60000000000014 | 6         | 0a00 |
 
-### Humidity
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Sensor Serial  |          | Humidity |
+	37aa713144007002412e604f651f0c04cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001460a00
+	37aa7131441c5402412e604f6a8d1204cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001470a00
+
+### Seems to configure the _______ functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |  Curtain Serial  |          | Size |                                       | Curtain # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ------------------------------------- | --------- | ---- |
+| 38        | aa | 71 | 32       | 44       | 01      | 6e   | 02     | 41        | 2f          | 604f651f | #    | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 0e020055 | 15   | 0a0408b4b0c1b1d7b4ccac000000000000014 | 6         | 3200 |
+
+	38aa713244016e02412f604f651f0904cf8cdf3c88ced800158d0002ad8d4c0e020055150a0408b4b0c1b1d7b4ccac00000000000001463200
+	38aa713244195602412f604f6a8d0f04cf8cdf3c88ced800158d0002ad8d4c0e020055150a0408b4b0c1b1d7b4ccac00000000000001473200
+
+## Control a curtain current state
+
+### _____
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          |    |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
-| 19        | aa | 71 | 13       | 44       | 4d      | 41   | 05     | 41        | 10          | 00158d0005437358 | 00020055 | 45b5a800 |
+| 19        | aa | 71 | 13       | 44       | 02      | 8c   | 05     | 41        | 10          | 00158d0002ad8d4c | 01010055 | 00000000 |
+
+	19aa711344028c05411000158d0002ad8d4c0101005500000000
+
+### Online/Offline
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa | 71 | 13       | 44       | 03      | 8b   | 05     | 41        | 10          | 00158d0002ad8d4c | 080007fd | 00000001 |
+
+	19aa711344038b05411000158d0002ad8d4c080007fd00000001
+
+### Curtain Name
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          | Name Length | The name                             |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ----------- | ------------------------------------ |
+| 28        | aa | 71 | 22       | 44       | 04      | 7b   | 05     | 41        | 1f          | 00158d0002ad8d4c | 08001fa5 | 12          | 4375727461696e20436f6e74726f6c6c6572 |
+
+	28aa712244047b05411f00158d0002ad8d4c08001fa5124375727461696e20436f6e74726f6c6c6572
 	
-	19aa7113444d4105411000158d00054373580002005545b5a800
+### _____
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          |    |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
+| 19        | aa | 71 | 13       | 44       | 05      | 89   | 05     | 41        | 10          | 00158d0002ad8d4c | 0e020055 | 00000000 |
+
+	19aa711344058905411000158d0002ad8d4c0e02005500000000
 
 
-## Disable external temperature sensor
+## Remove a curtain
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |            |   Panel Serial   | Erasing data (probably)  |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------- | ---------------- | ------------------------ |
-| 22        | aa | 71 | 1c       | 44       | 48      | 3d   | 04     | 41        | 19          | 604a556a01 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 49      | 3c   | 04     | 41        | 19          | 604a556a02 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   | Erasing data (probably)  |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ------------------------ |
+| 22        | aa | 71 | 1c       | 44       | 10      | 75   | 04     | 41        | 19          | 604f6998 | #+1  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 11      | 74   | 04     | 41        | 19          | 604f6998 | #+2  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 12      | 73   | 04     | 41        | 19          | 604f6998 | #+3  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 13      | 72   | 04     | 41        | 19          | 604f6998 | #    | 04cf8cdf3c88ced8 | 000000000000000000000000 |
 
-	22aa711c44483d044119604a556a0104cf8cdf3c88ced8000000000000000000000000
-	22aa711c44493c044119604a556a0204cf8cdf3c88ced8000000000000000000000000
+	22aa711c441075044119604f69980a04cf8cdf3c88ced8000000000000000000000000
+	22aa711c441174044119604f69980b04cf8cdf3c88ced8000000000000000000000000
+	22aa711c441273044119604f69980c04cf8cdf3c88ced8000000000000000000000000
+	22aa711c441372044119604f69980904cf8cdf3c88ced8000000000000000000000000
 
 
-## Setup Dimming Light Page
+	3caa7136442744024133604fda0e0a04cf8cdf3c88ced800158d0002ad8d4c01010055190a040000010ab4b0c1b1b4f2bfaab0d9000000000001460c00
+	39aa7133442846024130604fda0e0b04cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001463c00
+	37aa713144294702412e604fda0e0c04cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001460a00
+	38aa7132442a4502412f604fda0e0904cf8cdf3c88ced800158d0002ad8d4c0e020055150a0408b4b0c1b1d7b4ccac00000000000001463200
+
+	38aa713244bab502412f604fc6b80f04cf8cdf3c88ced800158d0002ad8d4c0e020055150a0408b4b0c1b1d7b4ccac00000000000001473200
+	3caa713644bbb0024133604fc6b81004cf8cdf3c88ced800158d0002ad8d4c01010055190a040000010ab4b0c1b1b4f2bfaab0d9000000000001470c00
+	39aa713344bcb2024130604fc6b81104cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001473c00
+	37aa713144bdb302412e604fc6b81204cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001470a00
+
+	38aa713244caa502412f604fc79e1504cf8cdf3c88ced800158d0002ad8d4c0e020055150a0408b4b0c1b1d7b4ccac00000000000001483200
+	3caa713644cba0024133604fc79e1604cf8cdf3c88ced800158d0002ad8d4c01010055190a040000010ab4b0c1b1b4f2bfaab0d9000000000001480c00
+	39aa713344cca2024130604fc79e1704cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001483c00
+	37aa713144cda302412e604fc79e1804cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001480a00
+
+
+## Lights
+
+#### 5 Lights can be controlled, each lights have its own page, needs to be configured with a unique Light Serial, correct Slots and Light # per light.
+#### Light #: The light number in the Panel's GUI to onfigure, ranges from 0 to 4.
+#### Note: Only the 2 first lights can be configured as color, color temperature or dimmable light. All others can be only color temperature or dimmable lights. (i need to check if this is a limit in the UI of the aqara app or also on the device.)
+
+## Configure a dimming light
 
 ### Seems to configure the basics and On/Off functionality (This command is longer than 40 [Hex] in size so it separated to 2 commands)
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                                          |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | -------------------------------------------------------- |
-| 40        | aa | 71 | 38       | 46       | 8c      | 02    | 01     | d8   | 02     | 41        | 40          | 604f7448 | 1      | b | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 04010055 | 26   | 0a0408bfaab9d8d7b4 ccac08bfaab9d8d7b4 ccac08bfaab9d8d7b4 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                                          |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------------------- |
+| 40        | aa | 71 | 38       | 46       | 8c      | 02    | 01     | d8   | 02     | 41        | 40          | 604f7448 | #    | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 04010055 | 26   | 0a0408bfaab9d8d7b4 ccac08bfaab9d8d7b4 ccac08bfaab9d8d7b4 |
 
 ### A continue of the command
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 |                   | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ----------------- | -------- | ---- |
-| 13        | aa | 71 | 0b       | 46       | 8c      | 02    | 02     | 04   | ccac0000000000015 | 0        | 3300 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 |                   | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ----------------- | ------- | ---- |
+| 13        | aa | 71 | 0b       | 46       | 8c      | 02    | 02     | 04   | ccac0000000000015 | 0       | 3300 |
 
 	40aa7138468c0201d8024140604f74481b04cf8cdf3c88ced804cf8cdf3c7eb5ea04010055260a0408bfaab9d8d7b4ccac08bfaab9d8d7b4ccac08bfaab9d8d7b4
 	13aa710b468c020204ccac000000000001503300
 
 ### Seems to configure the Brightness functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                           | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------------- | -------- | ---- |
-| 3a        | aa | 71 | 34       | 44       | 8d      | e0   | 02     | 41        | 31          | 604f7448 | 1      | c | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 0e010055 | 17   | 0a040ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0        | 0400 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                           | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ----------------------------------------- | ------- | ---- |
+| 3a        | aa | 71 | 34       | 44       | 8d      | e0   | 02     | 41        | 31          | 604f7448 | #+1  | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 0e010055 | 17   | 0a040ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0       | 0400 |
 
 3aaa7134448de0024131604f74481c04cf8cdf3c88ced804cf8cdf3c7eb5ea0e010055170a040ac1c1b6c8b0d9b7d6b1c800000000000001500400
 
 ### Seems to configure the Light Name functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                     | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | -------- | ---- |
-| 37        | aa | 71 | 31       | 44       | 8e      | e2   | 02     | 41        | 2e          | 604f7448 | 1      | f | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 08001fa5 | 14   | 0a0408c9e8b1b8c3fbb3c60000000000015 | 0        | 0b00 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                     | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | ------- | ---- |
+| 37        | aa | 71 | 31       | 44       | 8e      | e2   | 02     | 41        | 2e          | 604f7448 | #+4  | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 08001fa5 | 14   | 0a0408c9e8b1b8c3fbb3c60000000000015 | 0       | 0b00 |
 
 37aa7131448ee202412e604f74481f04cf8cdf3c88ced804cf8cdf3c7eb5ea08001fa5140a0408c9e8b1b8c3fbb3c6000000000001500b00
 
 ### Seems to configure the Online/Offline state functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                         | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | -------- | ---- |
-| 39        | aa | 71 | 33       | 44       | 8f      | df   | 02     | 41        | 30          | 604f7448 | 2      | 0 | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 080007fd | 16   | 0a040ac9e8b1b8d4dacfdfc0eb0000000000015 | 0        | 3d00 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                         | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | ------- | ---- |
+| 39        | aa | 71 | 33       | 44       | 8f      | df   | 02     | 41        | 30          | 604f7448 | #+5  | 04cf8cdf3c88ced8 | 04cf8cdf3c7eb5ea | 080007fd | 16   | 0a040ac9e8b1b8d4dacfdfc0eb0000000000015 | 0       | 3d00 |
 
 39aa7133448fdf024130604f74482004cf8cdf3c88ced804cf8cdf3c7eb5ea080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001503d00
 
@@ -391,7 +510,7 @@ Will be needed to properly structured and organized.
 
 	39aa71334494da05413004cf8cdf3c7eb5ea08001fa523536d6172742020436f6e7374616e742043757272656e74204472697665722054312d31
 
-### Online/Offline (Same as Thermostats)
+### Online/Offline
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
 | 19        | aa | 71 | 13       | 44       | 95      | f9   | 05     | 41        | 10          | 04cf8cdf3c7eb5ea | 080007fd | 00000001 |
@@ -399,15 +518,16 @@ Will be needed to properly structured and organized.
 	19aa71134495f905411004cf8cdf3c7eb5ea080007fd00000001
 
 
-## Remove a Dimming Light Page
+## Remove a dimming light
+
 #### It seems that the first command (per light) is enough to just disable and remove its page from the panel...
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   | Erasing data (probably)  |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ------------------------ |
-| 22        | aa | 71 | 1c       | 44       | 9c      | e9   | 04     | 41        | 19          | 604f788a | 1      | b | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 9d      | e8   | 04     | 41        | 19          | 604f788a | 1      | c | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 9e      | e7   | 04     | 41        | 19          | 604f788a | 1      | f | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 9f      | e6   | 04     | 41        | 19          | 604f788a | 2      | 0 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   | Erasing data (probably)  |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ------------------------ |
+| 22        | aa | 71 | 1c       | 44       | 9c      | e9   | 04     | 41        | 19          | 604f788a | #    | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 9d      | e8   | 04     | 41        | 19          | 604f788a | #+1  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 9e      | e7   | 04     | 41        | 19          | 604f788a | #+4  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 9f      | e6   | 04     | 41        | 19          | 604f788a | #+5  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
 
 	22aa711c449ce9044119604f788a1b04cf8cdf3c88ced8000000000000000000000000
 	22aa711c449de8044119604f788a1c04cf8cdf3c88ced8000000000000000000000000
@@ -415,22 +535,17 @@ Will be needed to properly structured and organized.
 	22aa711c449fe6044119604f788a2004cf8cdf3c88ced8000000000000000000000000
 
 
-## Setup a CT Bulb Page
-
-#### 5 Bulbs can be controlled, each bulb have its own page, needs to be configured with a unique Light Serial, a correct Bulb IDX and Bulb # per bulb.
-#### Light serial = MAC of the bulb.
-#### Bulb IDX = The slot of the light in the Panel's GUI (seems to have 5 slots available [0-4]).
-#### Bulb # = The bulb number in the logic order (for example, for slot 0 make this 1 and 1=2, 2=3 etc...).
+## Configure a color temperature light
 
 ### Seems to configure the basics and On/Off functionality (This command is longer than 40 [Hex] in size so it separated to 2 commands)
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                                          |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | -------------------------------------------------------- |
-| 40        | aa | 71 | 38       | 46       | 65      | 02    | 01     | ff   | 02     | 41        | 40          | 60462b17 | 1      | a | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 04010055 | 26   | 0a0508bfaab9d8d7b4 ccac08bfaab9d8d7b4 ccac08bfaab9d8d7b4 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                                          |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------------------- |
+| 40        | aa | 71 | 38       | 46       | 65      | 02    | 01     | ff   | 02     | 41        | 40          | 60462b17 | #    | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 04010055 | 26   | 0a0508bfaab9d8d7b4 ccac08bfaab9d8d7b4 ccac08bfaab9d8d7b4 |
 
 ### A continue of the command
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 |                   | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ----------------- | -------- | ---- |
-| 13        | aa | 71 | 0b       | 46       | 65      | 02    | 02     | 2b   | ccac0000000000015 | 0        | 3300 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 |                   | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ----------------- | ------- | ---- |
+| 13        | aa | 71 | 0b       | 46       | 65      | 02    | 02     | 2b   | ccac0000000000015 | 0       | 3300 |
 
 	40aa713846650201ff02414060462b171b04cf8cdf3c88ced800158d00054e6c1604010055260a0508bfaab9d8d7b4ccac08bfaab9d8d7b4ccac08bfaab9d8d7b4
 	13aa710b466502022bccac000000000001503300
@@ -439,33 +554,33 @@ Will be needed to properly structured and organized.
 	13aa710b460202028eccac000000000001513300
 
 ### Seems to configure the Brightness functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                           | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------------- | -------- | ---- |
-| 3a        | aa | 71 | 34       | 44       | 66      | 07   | 02     | 41        | 31          | 60462b17 | 1      | b | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e010055 | 17   | 0a050ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0        | 0400 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                           | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ----------------------------------------- | ------- | ---- |
+| 3a        | aa | 71 | 34       | 44       | 66      | 07   | 02     | 41        | 31          | 60462b17 | #+1  | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e010055 | 17   | 0a050ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0       | 0400 |
 
 	3aaa713444660702413160462b171c04cf8cdf3c88ced800158d00054e6c160e010055170a050ac1c1b6c8b0d9b7d6b1c800000000000001500400
 	3aaa713444036a02413160464ee22204cf8cdf3c88ced800158d00057313660e010055170a050ac1c1b6c8b0d9b7d6b1c800000000000001510400
 
-### Seems to configure the Color Temperature functionality (I need to send this command to enable the light page, but if i want only see brightness option i can set the Light No. to anything out of the Lights slots range [Light No. + 5] and it will just avoid it and remove the CT options from the screen, i need to inspect how to avoid this requirement...)
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                   | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | --------------------------------- | -------- | ---- |
-| 36        | aa | 71 | 30       | 44       | 67      | 0a   | 02     | 41        | 2d          | 60462b17 | 1      | c | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e020055 | 13   | 0a0506c9abcec2d6b5000000000000015 | 0        | 0300 |
+### Seems to configure the Color Temperature functionality
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                   | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | --------------------------------- | ------- | ---- |
+| 36        | aa | 71 | 30       | 44       | 67      | 0a   | 02     | 41        | 2d          | 60462b17 | #+2  | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 0e020055 | 13   | 0a0506c9abcec2d6b5000000000000015 | 0       | 0300 |
 
 	36aa713044670a02412d60462b171d04cf8cdf3c88ced800158d00054e6c160e020055130a0506c9abcec2d6b500000000000001500300
 	36aa713044046d02412d60464ee22304cf8cdf3c88ced800158d00057313660e020055130a0506c9abcec2d6b500000000000001510300
 
 ### Seems to configure the Light Name functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                     | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | -------- | ---- |
-| 37        | aa | 71 | 31       | 44       | 69      | 07   | 02     | 41        | 2e          | 60462b17 | 1      | e | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 08001fa5 | 14   | 0a0508c9e8b1b8c3fbb3c60000000000015 | 0        | 0b00 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                     | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | ------- | ---- |
+| 37        | aa | 71 | 31       | 44       | 69      | 07   | 02     | 41        | 2e          | 60462b17 | #+4  | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 08001fa5 | 14   | 0a0508c9e8b1b8c3fbb3c60000000000015 | 0       | 0b00 |
 
 	37aa713144690702412e60462b171f04cf8cdf3c88ced800158d00054e6c1608001fa5140a0508c9e8b1b8c3fbb3c6000000000001500b00
 	37aa713144056b02412e60464ee22504cf8cdf3c88ced800158d000573136608001fa5140a0508c9e8b1b8c3fbb3c6000000000001510b00
 
 ### Seems to configure the Online/Offline state functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                         | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | -------- | ---- |
-| 39        | aa | 71 | 33       | 44       | 6a      | 04   | 02     | 41        | 30          | 60462b17 | 1      | f | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 080007fd | 16   | 0a050ac9e8b1b8d4dacfdfc0eb0000000000015 | 0        | 3d00 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                         | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | ------- | ---- |
+| 39        | aa | 71 | 33       | 44       | 6a      | 04   | 02     | 41        | 30          | 60462b17 | #+5  | 04cf8cdf3c88ced8 | 00158d00054e6c16 | 080007fd | 16   | 0a050ac9e8b1b8d4dacfdfc0eb0000000000015 | 0       | 3d00 |
 
 	39aa7133446a0402413060462b172004cf8cdf3c88ced800158d00054e6c16080007fd160a050ac9e8b1b8d4dacfdfc0eb000000000001503d00
 	39aa713344076702413060464ee22604cf8cdf3c88ced800158d0005731366080007fd160a050ac9e8b1b8d4dacfdfc0eb000000000001513d00
@@ -504,7 +619,7 @@ Will be needed to properly structured and organized.
 	19aa7113446d2105411000158d00054e6c160e02005500000100
 	19aa711344098505411000158d00057313660e02005500000099
 
-### Online/Offline (Same as Thermostats)
+### Online/Offline
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
 | 19        | aa | 71 | 13       | 44       | 6f      | 1f   | 05     | 41        | 10          | 00158d00054e6c16 | 080007fd | 00000001 |
@@ -513,16 +628,17 @@ Will be needed to properly structured and organized.
 	19aa7113440c8205411000158d0005731366080007fd00000000 // Offline
 
 
-## Remove a CT Bulb
+## Remove a color temperature light
+
 #### It seems that the first command (per bulb) is enough to just disable and remove its page from the panel...
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   | Erasing data (probably)  |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ------------------------ |
-| 22        | aa | 71 | 1c       | 44       | 44      | 41   | 04     | 41        | 19          | 6046aee4 | 1      | a | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 45      | 40   | 04     | 41        | 19          | 6046aee4 | 1      | b | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 46      | 3f   | 04     | 41        | 19          | 6046aee4 | 1      | c | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 47      | 3e   | 04     | 41        | 19          | 6046aee4 | 1      | e | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 48      | 3d   | 04     | 41        | 19          | 6046aee4 | 1      | f | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   | Erasing data (probably)  |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ------------------------ |
+| 22        | aa | 71 | 1c       | 44       | 44      | 41   | 04     | 41        | 19          | 6046aee4 | #    | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 45      | 40   | 04     | 41        | 19          | 6046aee4 | #+1  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 46      | 3f   | 04     | 41        | 19          | 6046aee4 | #+2  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 47      | 3e   | 04     | 41        | 19          | 6046aee4 | #+4  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 48      | 3d   | 04     | 41        | 19          | 6046aee4 | #+5  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
 
 	22aa711c4444410441196046aee41a04cf8cdf3c88ced8000000000000000000000000
 	22aa711c4445400441196046aee41b04cf8cdf3c88ced8000000000000000000000000
@@ -531,48 +647,46 @@ Will be needed to properly structured and organized.
 	22aa711c44483d0441196046aee41f04cf8cdf3c88ced8000000000000000000000000
 
 
-## Setup a color Bulb
-
-#### It seems that only 2 color bulbs can be controlled a the first 2 bulb slots i need to check if this is a limit  in the UI of the aqara app or also on the device.
+## Configure a color light
 
 ### Seems to configure the basics and On/Off functionality (This command is longer than 40 [Hex] in size so it separated to 2 commands)
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                                          |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | -------------------------------------------------------- |
-| 40        | aa | 71 | 38       | 46       | 21      | 02    | 01     | 43   | 02     | 41        | 40          | 604f3b56 | 1      | b | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 04010055 | 26   | 0a0508bfaab9d8d7b4 ccac08bfaab9d8d7b4 ccac08bfaab9d8d7b4 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                                          |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | -------------------------------------------------------- |
+| 40        | aa | 71 | 38       | 46       | 21      | 02    | 01     | 43   | 02     | 41        | 40          | 604f3b56 | #    | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 04010055 | 26   | 0a0508bfaab9d8d7b4 ccac08bfaab9d8d7b4 ccac08bfaab9d8d7b4 |
 
 ### A continue of the command
-| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 |                   | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ----------------- | -------- | ---- |
-| 13        | aa | 71 | 0b       | 46       | 21      | 02    | 02     | 6f   | ccac0000000000015 | 0        | 3200 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | Parts | Part # | =512 |                   | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ----- | ------ | ---- | ----------------- | ------- | ---- |
+| 13        | aa | 71 | 0b       | 46       | 21      | 02    | 02     | 6f   | ccac0000000000015 | 0       | 3200 |
 
 	40aa71384621020143024140604f3b561b04cf8cdf3c88ced804cf8cdf3c87f71f04010055260a0508bfaab9d8d7b4ccac08bfaab9d8d7b4ccac08bfaab9d8d7b4
 	13aa710b462102026fccac000000000001503200
 
 ### Seems to configure the Brightness functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                           | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------------- | -------- | ---- |
-| 3a        | aa | 71 | 34       | 44       | 22      | 4b   | 02     | 41        | 31          | 604f3b56 | 1      | c | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 0e010055 | 17   | 0a050ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0        | 0200 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                           | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ----------------------------------------- | ------- | ---- |
+| 3a        | aa | 71 | 34       | 44       | 22      | 4b   | 02     | 41        | 31          | 604f3b56 | #+1  | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 0e010055 | 17   | 0a050ac1c1b6c8b0d9b7d6b1c8000000000000015 | 0       | 0200 |
 
 	3aaa713444224b024131604f3b561c04cf8cdf3c88ced804cf8cdf3c87f71f0e010055170a050ac1c1b6c8b0d9b7d6b1c800000000000001500200
 	
 ### Seems to configure the Color functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                   | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | --------------------------------- | -------- | ---- |
-| 36        | aa | 71 | 30       | 44       | 23      | 4e   | 02     | 41        | 2d          | 604f3b56 | 1      | e | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 0e080055 | 13   | 0a0506d1d5c9ab7879000000000000015 | 0        | 0100 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                   | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | --------------------------------- | ------- | ---- |
+| 36        | aa | 71 | 30       | 44       | 23      | 4e   | 02     | 41        | 2d          | 604f3b56 | #+3  | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 0e080055 | 13   | 0a0506d1d5c9ab7879000000000000015 | 0       | 0100 |
 	
 	36aa713044234e02412d604f3b561e04cf8cdf3c88ced804cf8cdf3c87f71f0e080055130a0506d1d5c9ab787900000000000001500100
 
 ### Seems to configure the Light Name functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                     | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | -------- | ---- |
-| 37        | aa | 71 | 31       | 44       | 24      | 4c   | 02     | 41        | 2e          | 604f3b56 | 1      | f | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 08001fa5 | 14   | 0a0508c9e8b1b8c3fbb3c60000000000015 | 0        | 0a00 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                     | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | ------- | ---- |
+| 37        | aa | 71 | 31       | 44       | 24      | 4c   | 02     | 41        | 2e          | 604f3b56 | #+4  | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 08001fa5 | 14   | 0a0508c9e8b1b8c3fbb3c60000000000015 | 0       | 0a00 |
 
 	37aa713144244c02412e604f3b561f04cf8cdf3c88ced804cf8cdf3c87f71f08001fa5140a0508c9e8b1b8c3fbb3c6000000000001500a00
 
 ### Seems to configure the Online/Offline state functionality
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   |   Light Serial   |          | Size |                                         | Bulb IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | -------- | ---- |
-| 39        | aa | 71 | 33       | 44       | 25      | 49   | 02     | 41        | 30          | 604f3b56 | 2      | 0 | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 080007fd | 16   | 0a050ac9e8b1b8d4dacfdfc0eb0000000000015 | 0        | 3c00 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Light Serial   |          | Size |                                         | Light # |      |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | ------- | ---- |
+| 39        | aa | 71 | 33       | 44       | 25      | 49   | 02     | 41        | 30          | 604f3b56 | #+5  | 04cf8cdf3c88ced8 | 04cf8cdf3c87f71f | 080007fd | 16   | 0a050ac9e8b1b8d4dacfdfc0eb0000000000015 | 0       | 3c00 |
 	
 	39aa7133442549024130604f3b562004cf8cdf3c88ced804cf8cdf3c87f71f080007fd160a050ac9e8b1b8d4dacfdfc0eb000000000001503c00
 
@@ -607,7 +721,7 @@ Will be needed to properly structured and organized.
 	
 	36aa7130442a4705412d04cf8cdf3c87f71f08001fa520417161726120536d6172742044696d6d657220436f6e74726f6c6c6572205431
 
-### Online/Offline (Same as Thermostats)
+### Online/Offline
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
 | 19        | aa | 71 | 13       | 44       | 2b      | 63   | 05     | 41        | 10          | 04cf8cdf3c87f71f | 080007fd | 00000001 |
@@ -616,97 +730,22 @@ Will be needed to properly structured and organized.
 	
 
 ## Remove a Color Bulb
+
 #### It seems that the first command (per bulb) is enough to just disable and remove its page from the panel...
 
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Bulb # |   |   Panel Serial   | Erasing data (probably)  |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ------ | - | ---------------- | ------------------------ |
-| 22        | aa | 71 | 1c       | 44       | 3a      | 4b   | 04     | 41        | 19          | 604f4269 | 1      | b | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 3b      | 4a   | 04     | 41        | 19          | 604f4269 | 1      | c | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 3c      | 49   | 04     | 41        | 19          | 604f4269 | 1      | e | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 3d      | 48   | 04     | 41        | 19          | 604f4269 | 1      | f | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 3e      | 47   | 04     | 41        | 19          | 604f4269 | 2      | 0 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   | Erasing data (probably)  |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ------------------------ |
+| 22        | aa | 71 | 1c       | 44       | 3a      | 4b   | 04     | 41        | 19          | 604f4269 | #    | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 3b      | 4a   | 04     | 41        | 19          | 604f4269 | #+1  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 3c      | 49   | 04     | 41        | 19          | 604f4269 | #+3  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 3d      | 48   | 04     | 41        | 19          | 604f4269 | #+4  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
+| 22        | aa | 71 | 1c       | 44       | 3e      | 47   | 04     | 41        | 19          | 604f4269 | #+5  | 04cf8cdf3c88ced8 | 000000000000000000000000 |
 
-22aa711c443a4b044119604f42691b04cf8cdf3c88ced8000000000000000000000000
-22aa711c443b4a044119604f42691c04cf8cdf3c88ced8000000000000000000000000
-22aa711c443c49044119604f42691e04cf8cdf3c88ced8000000000000000000000000
-22aa711c443d48044119604f42691f04cf8cdf3c88ced8000000000000000000000000
-22aa711c443e47044119604f42692004cf8cdf3c88ced8000000000000000000000000
-
-
-## Setup a curtains
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Curtain # |   |   Panel Serial   |  Curtain Serial  |          | Size |                                               | Curtain IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | --------- | - | ---------------- | ---------------- | -------- | ---- | --------------------------------------------- | ----------- | ---- |
-| 3c        | aa | 71 | 36       | 44       | fe      | 6d   | 02     | 41        | 33          | 604f651f | 0         | a | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 01010055 | 19   | 0a040000010ab4b0c1b1b4f2bfaab0d90000000000014 | 6           | 0c00 |
-
-	3caa713644fe6d024133604f651f0a04cf8cdf3c88ced800158d0002ad8d4c01010055190a040000010ab4b0c1b1b4f2bfaab0d9000000000001460c00
-	3caa7136441a51024133604f6a8d1004cf8cdf3c88ced800158d0002ad8d4c01010055190a040000010ab4b0c1b1b4f2bfaab0d9000000000001470c00
-
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Curtain # |   |   Panel Serial   |  Curtain Serial  |          | Size |                                         | Curtain IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | --------- | - | ---------------- | ---------------- | -------- | ---- | --------------------------------------- | ----------- | ---- |
-| 39        | aa | 71 | 33       | 44       | ff      | 6f   | 02     | 41        | 30          | 604f651f | 0         | b | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 080007fd | 16   | 0a040ac9e8b1b8d4dacfdfc0eb0000000000014 | 6           | 3c00 |
-
-	39aa713344ff6f024130604f651f0b04cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001463c00
-	39aa7133441b53024130604f6a8d1104cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001473c00
-
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Curtain # |   |   Panel Serial   |  Curtain Serial  |          | Size |                                     | Curtain IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | --------- | - | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | ----------- | ---- |
-| 37        | aa | 71 | 31       | 44       | 00      | 70   | 02     | 41        | 2e          | 604f651f | 0         | c | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 08001fa5 | 14   | 0a0408c9e8b1b8c3fbb3c60000000000014 | 6           | 0a00 |
-
-	37aa713144007002412e604f651f0c04cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001460a00
-	37aa7131441c5402412e604f6a8d1204cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001470a00
-
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Curtain # |   |   Panel Serial   |  Curtain Serial  |          | Size |                                       | Curtain IDX |      |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | --------- | - | ---------------- | ---------------- | -------- | ---- | ------------------------------------- | ----------- | ---- |
-| 38        | aa | 71 | 32       | 44       | 01      | 6e   | 02     | 41        | 2f          | 604f651f | 0         | 9 | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 0e020055 | 15   | 0a0408b4b0c1b1d7b4ccac000000000000014 | 6           | 3200 |
-
-	38aa713244016e02412f604f651f0904cf8cdf3c88ced800158d0002ad8d4c0e020055150a0408b4b0c1b1d7b4ccac00000000000001463200
-	38aa713244195602412f604f6a8d0f04cf8cdf3c88ced800158d0002ad8d4c0e020055150a0408b4b0c1b1d7b4ccac00000000000001473200
-
-## Control Curtain current state
-
-### 
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          |    |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
-| 19        | aa | 71 | 13       | 44       | 02      | 8c   | 05     | 41        | 10          | 00158d0002ad8d4c | 01010055 | 00000000 |
-
-	19aa711344028c05411000158d0002ad8d4c0101005500000000
-
-### Online/Offline
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
-| 19        | aa | 71 | 13       | 44       | 03      | 8b   | 05     | 41        | 10          | 00158d0002ad8d4c | 080007fd | 00000001 |
-
-	19aa711344038b05411000158d0002ad8d4c080007fd00000001
-
-### Curtain Name
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          | Name Length | The name                             |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ----------- | ------------------------------------ |
-| 28        | aa | 71 | 22       | 44       | 04      | 7b   | 05     | 41        | 1f          | 00158d0002ad8d4c | 08001fa5 | 12          | 4375727461696e20436f6e74726f6c6c6572 |
-
-	28aa712244047b05411f00158d0002ad8d4c08001fa5124375727461696e20436f6e74726f6c6c6572
-	
-### 
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          |    |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
-| 19        | aa | 71 | 13       | 44       | 05      | 89   | 05     | 41        | 10          | 00158d0002ad8d4c | 0e020055 | 00000000 |
-
-	19aa711344058905411000158d0002ad8d4c0e02005500000000
-
-
-## Remove a Curtain
-#### It seems that the first command (per curtain) is enough to just disable and remove its page from the panel...
-
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Curtain # |   |   Panel Serial   | Erasing data (probably)  |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | --------- | - | ---------------- | ------------------------ |
-| 22        | aa | 71 | 1c       | 44       | 10      | 75   | 04     | 41        | 19          | 604f6998 | 0         | a | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 11      | 74   | 04     | 41        | 19          | 604f6998 | 0         | b | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 12      | 73   | 04     | 41        | 19          | 604f6998 | 0         | c | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-| 22        | aa | 71 | 1c       | 44       | 13      | 72   | 04     | 41        | 19          | 604f6998 | 0         | 9 | 04cf8cdf3c88ced8 | 000000000000000000000000 |
-
-	22aa711c441075044119604f69980a04cf8cdf3c88ced8000000000000000000000000
-	22aa711c441174044119604f69980b04cf8cdf3c88ced8000000000000000000000000
-	22aa711c441273044119604f69980c04cf8cdf3c88ced8000000000000000000000000
-	22aa711c441372044119604f69980904cf8cdf3c88ced8000000000000000000000000
+	22aa711c443a4b044119604f42691b04cf8cdf3c88ced8000000000000000000000000
+	22aa711c443b4a044119604f42691c04cf8cdf3c88ced8000000000000000000000000
+	22aa711c443c49044119604f42691e04cf8cdf3c88ced8000000000000000000000000
+	22aa711c443d48044119604f42691f04cf8cdf3c88ced8000000000000000000000000
+	22aa711c443e47044119604f42692004cf8cdf3c88ced8000000000000000000000000
 
 
 ## Set/Change/Remove a scene
@@ -820,6 +859,7 @@ Scene ID, Scene Serial (Hub issued on scene creation - 8 bytes), Icon Index, Nam
 
 
 ## Configure the settings
+
 ### There is many configurations available on the cluster (via separate attributes), so here's a comments on their limits and how to use them.
 
 | Attribute | Type    | Description            | Comments/Options                                                                                      |
@@ -858,6 +898,7 @@ Scene ID, Scene Serial (Hub issued on scene creation - 8 bytes), Icon Index, Nam
 
 
 ### Set a switch Text and Icon (Attributes 0x0223, 0x0224 and 0x0225)
+
 #### 01-0b icons available
 
 | Params Size | Icon Index | The name       |
