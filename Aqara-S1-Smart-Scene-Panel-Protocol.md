@@ -367,7 +367,7 @@ Will be needed to properly structured and organized.
 	39aa713344ff6f024130604f651f0b04cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001463c00
 	39aa7133441b53024130604f6a8d1104cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001473c00
 
-### Seems to configure the Light Name functionality
+### Seems to configure the Curtain Name functionality
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |  Curtain Serial  |          | Size |                                     | Curtain # |      |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ----------------------------------- | --------- | ---- |
 | 37        | aa | 71 | 31       | 44       | 00      | 70   | 02     | 41        | 2e          | 604f651f | #+3  | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 08001fa5 | 14   | 0a0408c9e8b1b8c3fbb3c60000000000014 | 6         | 0a00 |
