@@ -129,7 +129,7 @@ Will be needed to properly structured and organized.
 
 ## Configuration Addresses/Slots
 ### Each device page uses range of addresses/slots to store its configuration of the functionalties it has.
-### This table indicates the range of addresses/slots for each device. On each device configuration there is a field for this addresses/slots which will be indicated as the first byte in the range + some difference. 
+### This table indicates the range of addresses/slots for each device. On each device configuration there is a field for this addresses/slots which will be indicated as the first byte in the range + some offset. 
 
 | Temp Sensor | AC Page | Curtain 1 | Curtain 2 | Curtain 3 | Light 1 | Light 2 | Light 3 | Light 4 | Light 5 |
 | ----------- | ------- | --------- | --------- | --------- | ------- | ------- | ------- | ------- | ------- |
