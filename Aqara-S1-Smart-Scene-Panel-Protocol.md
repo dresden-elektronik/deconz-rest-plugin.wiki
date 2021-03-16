@@ -19,7 +19,8 @@ Will be needed to properly structured and organized.
 ### * CMD Size: The size of the Content Section of the ZCL command (from the CMD Action point onwards).
 
 ### * CMD Type = The type of command:
-#### 84: Single ZCL attribute report (for example user change state of a Bulb or AC on the Panel itself).
+#### 84: Single ZCL attribute report for talking to coordinator about a new state of a thing (for example user change state of a Light or AC on the Panel itself) or ask for a state of a thing to show.
+#### 24: Single ZCL attribute report for ACK for a response to an 84 CMD Type which asked for a state of a thing.
 #### 44: Single ZCL command for complete device command.
 #### 46: Multiple ZCL commands for complete device command (which adds additional fields for the parts count and the part number. In addition, the Counter value must stay the same as the first ZCL command on all parts ZCL commands), see below this type of command to understand its structure.
 
@@ -37,7 +38,8 @@ Will be needed to properly structured and organized.
 #### 02: Thing Configuration and Scenes Removal commands
 #### 03: Scenes activation (only available on scenes activation reporting)
 #### 04: Thing Configuration removal
-#### 05: Set a state of a thing
+#### 05: Set a state of a thing and on reporting its on ACKs (CMD Type 24)
+#### 06: Asked coordinator for a state of a thing
 
 ### * Data type: Always 41 which is Octet String.
 
@@ -45,9 +47,21 @@ Will be needed to properly structured and organized.
 
 ### * Params: From here its a command's content which is a set of params as described below, and the structure is defined by the CMD Action it being sent to.
 
+
+00f7: 4264100003281e98390000000095390000000096390000000097390000000005210f009a201007270000000000000000092100010b20000d231c0518000e2300000000
+R: 15 aa 71 0f 84 00 52 06 41 0c 00158d0005437358 00020055 // Seems to ask for data of humidity
+W: 19 aa 71 13 44 67 27 05 41 10 00158d0005437358 00020055 45b6a800 // Got the data
+R: 13 aa 71 0d 24 67 4d 05 41 0a 00 00158d0005437358 02 // seems to ACK the data received
+
+R: 15 aa 71 0f 84 01 51 06 41 0c 00158d0005437358 00010055 // Seems to ask for data of temperature
+W: 19 aa 71 13 44 68 26 05 41 10 00158d0005437358 00010055 450dd000 // Got the data
+R: 13 aa 71 0d 24 68 4c 05 41 0a 00 00158d0005437358 01 // seems to ACK the data received
+00f7: 4264100003281e98390000000095390000000096390000000097390000000005210f009a200007270000000000000000092100030b20000d231c0518000e2300000000
+
+
 # Attribute reports from device
 
-## Thermostat
+## AC Control
 ### Current operation state
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  AC Serial No.   |          | On/Off | Mode | Fan |   | Set Temp | Room Temp (every degree is a jump of 4 in hex counting) |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ------ | ---- | --- | - | -------- | --------- |
@@ -84,7 +98,7 @@ Will be needed to properly structured and organized.
 	19aa7213847dd0014110000054ef44ca29720e200055110f1474 // 28
 
 
-## Light Bulb
+## Lights
 ### On/Off
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Bulb Serial    |          | On/Off   |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
@@ -133,7 +147,7 @@ Will be needed to properly structured and organized.
 
 | Temp Sensor | AC Page | Curtain 1 | Curtain 2 | Curtain 3 | Light 1 | Light 2 | Light 3 | Light 4 | Light 5 |
 | ----------- | ------- | --------- | --------- | --------- | ------- | ------- | ------- | ------- | ------- |
-| 01-02       | 03-08   | 09-1c     | 1f-12     | 15-18     | 1b-20   | 21-26   | 27-2c   | 2d-32   | 33-38   |
+| 01-02       | 03-08   | 09-0c     | 0f-12     | 15-18     | 1b-20   | 21-26   | 27-2c   | 2d-32   | 33-38   |
 
 
 ## Setup external temperature sensor
@@ -351,7 +365,7 @@ Will be needed to properly structured and organized.
 
 ## Configure a curtain
 
-### Seems to configure the _______ functionality
+### Seems to configure the Position functionality
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |  Curtain Serial  |          | Size |                                               | Curtain # |      |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | --------------------------------------------- | --------- | ---- |
 | 3c        | aa | 71 | 36       | 44       | fe      | 6d   | 02     | 41        | 33          | 604f651f | #+1  | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 01010055 | 19   | 0a040000010ab4b0c1b1b4f2bfaab0d90000000000014 | 6         | 0c00 |
@@ -375,7 +389,7 @@ Will be needed to properly structured and organized.
 	37aa713144007002412e604f651f0c04cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001460a00
 	37aa7131441c5402412e604f6a8d1204cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001470a00
 
-### Seems to configure the _______ functionality
+### Seems to configure the Opening/Closing/Stoping functionality
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |  Curtain Serial  |          | Size |                                       | Curtain # |      |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ---------------- | -------- | ---- | ------------------------------------- | --------- | ---- |
 | 38        | aa | 71 | 32       | 44       | 01      | 6e   | 02     | 41        | 2f          | 604f651f | #    | 04cf8cdf3c88ced8 | 00158d0002ad8d4c | 0e020055 | 15   | 0a0408b4b0c1b1d7b4ccac000000000000014 | 6         | 3200 |
@@ -385,8 +399,8 @@ Will be needed to properly structured and organized.
 
 ## Control a curtain current state
 
-### _____
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          |    |
+### Position
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          | Position |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
 | 19        | aa | 71 | 13       | 44       | 02      | 8c   | 05     | 41        | 10          | 00158d0002ad8d4c | 01010055 | 00000000 |
 
@@ -406,10 +420,10 @@ Will be needed to properly structured and organized.
 
 	28aa712244047b05411f00158d0002ad8d4c08001fa5124375727461696e20436f6e74726f6c6c6572
 	
-### _____
-| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          |    |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
-| 19        | aa | 71 | 13       | 44       | 05      | 89   | 05     | 41        | 10          | 00158d0002ad8d4c | 0e020055 | 00000000 |
+### Opening/Closing/Stoping (Opening=1/Closing=0/Pausing=2)
+| Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |  Curtain Serial  |          | Open/Close/Stop |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | --------------- |
+| 19        | aa | 71 | 13       | 44       | 05      | 89   | 05     | 41        | 10          | 00158d0002ad8d4c | 0e020055 | 00000000        |
 
 	19aa711344058905411000158d0002ad8d4c0e02005500000000
 
@@ -630,7 +644,7 @@ Will be needed to properly structured and organized.
 
 ## Remove a color temperature light
 
-#### It seems that the first command (per bulb) is enough to just disable and remove its page from the panel...
+#### It seems that the first command (per light) is enough to just disable and remove its page from the panel...
 
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   | Erasing data (probably)  |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ------------------------ |
@@ -731,7 +745,7 @@ Will be needed to properly structured and organized.
 
 ## Remove a color light
 
-#### It seems that the first command (per bulb) is enough to just disable and remove its page from the panel...
+#### It seems that the first command (per light) is enough to just disable and remove its page from the panel...
 
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   | Erasing data (probably)  |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | -------- | ---- | ---------------- | ------------------------ |
@@ -864,6 +878,7 @@ Scene ID, Scene Serial (Hub issued on scene creation - 8 bytes), Icon Index, Nam
 
 | Attribute | Type    | Description            | Comments/Options                                                                                      |
 | --------- | ------- | ---------------------- | ----------------------------------------------------------------------------------------------------- |
+| 0x00ee    | u32     | Unknown                | Unknown                                                                                               |
 | 0x020f    | ostring | Settings Passowrd      | Need to inspect how this is working... TODO!!!                                                        |
 | 0x0210    | u8      | Language               | 0=Chinese, 1=English                                                                                  |
 | 0x0211    | u8      | LCD Brightness         | 1 to 100                                                                                              |
@@ -880,8 +895,11 @@ Scene ID, Scene Serial (Hub issued on scene creation - 8 bytes), Icon Index, Nam
 | 0x0223    | ostring | Switch 1 Text and Icon | See below                                                                                             |
 | 0x0224    | ostring | Switch 2 Text and Icon | See below                                                                                             |
 | 0x0225    | ostring | Switch 3 Text and Icon | See below                                                                                             |
+| 0x0227    | bool    | Unknown                | Unknown                                                                                               |
+| 0x0228    | cstring | Unknown                | Unknown                                                                                               |
+| 0x022a    | u8      | Unknown (Switch count?)| It's read only and stores 3, so it could be the amount of internal relay switches available.          |
 | 0x022b    | u8      | Available Switches     | See below                                                                                             |
-| 0x023c    | u8      | Gestures Enabled       | 0 and 1 (Some devcies is not responding to this and sets to 255 at boot, maybe early production units)|
+| 0x023c    | u8      | Gestures Enabled       | 0 and 1 (Some devices is not responding to this and sets to 255 at boot, maybe early production units)|
 
 ### Configure the available switches (Attribute 0x022b)
 
