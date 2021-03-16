@@ -463,7 +463,7 @@ R: 13 aa 71 0d 24 68 4c 05 41 0a 00 00158d0005437358 01 // Seems to ACK the data
 
 #### 5 Lights can be controlled, each lights have its own page, needs to be configured with a unique Light Serial, correct Slots and Light # per light.
 #### Light #: The light number in the Panel's GUI to onfigure, ranges from 0 to 4.
-#### Note: Only the 2 first lights can be configured as color, color temperature or dimmable light. All others can be only color temperature or dimmable lights. (i need to check if this is a limit in the UI of the aqara app or also on the device.)
+#### Note: Only the 2 first lights can be configured as color, color temperature or dimmable light. All others can be only color temperature or dimmable lights.
 
 ## Configure a dimming light
 
