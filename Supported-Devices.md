@@ -438,7 +438,8 @@ The following smart plugs and switches are *proposed* for integration, for detai
 |Bitron  | 902010/32             | Thermostat   |
 |Centralite | 3157100 family     | Thermostat   | [1601](../issues/1601)
 |Danalock| V3                    | Doorlock     | [520](../issues/520)
-|Danfoss | Ally                  | Thermostat   | [2983](../issues/2983)
+|Danfoss | Ally                  | Thermostat   |
+|Danfoss | Icon                  | Thermostat   | [2983](../issues/2983)
 |Develco | SIRZB-110             | Siren        | [3350](../issues/3350)
 |eCozy      | Smart Heating Thermostat 1TST | Thermostat   | [2393](../issues/2393)
 |Elko    | ESH Plus Super TR RF PH  | Thermostat | [1291](../issues/1291)
