@@ -34,7 +34,7 @@ sudo sh -c "echo 'deb http://phoscon.de/apt/deconz \
             stretch main' > \
             /etc/apt/sources.list.d/deconz.list"
 ```
-Note - the 'beta' repository actually points at the [Raspbian Alpha directory](https://deconz.dresden-elektronik.de/raspbian/alpha/), where you can get the .deb directly and use ```dpkg -I <pkg>``` if you wish to be far more manual about the process.
+In addition, the raw Debian beta packages are [Here](https://deconz.dresden-elektronik.de/debian/beta/), which are handy if you wish to be far more manual about the process: use  ```dpkg -I <pkg>``` after downloading.
 
 ## Freshen the APT packages lists
 ```
