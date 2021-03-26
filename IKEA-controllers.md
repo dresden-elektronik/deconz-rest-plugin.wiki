@@ -134,7 +134,7 @@ Dial | Turn left | 3002 | _Move_ | _Down_
 Dial | Turn left | | _Stop with OnOff_
 Dial | Turn left | 4002 | _Move to Level with On/Off_ | 0
 
-Today, we would expose this as two buttons: _Turn Right_ (clockwise) and _Turn Left_ (counter clockwise).
+Today, we would expose this as two buttons: _Turn Right_ (clockwise) and _Turn Left_ (counter clockwise), cf. the Symfonisk.
 Button | Action | Buttonevent | Command | Parameters
 --- | --- | --- | --- | ---
 Dial | Turn right | 1002 | _Move to Level with On/Off_ | 255
