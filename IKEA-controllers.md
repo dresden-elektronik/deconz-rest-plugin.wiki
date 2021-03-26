@@ -15,7 +15,7 @@ Dimmer | `TRADFRI on/off switch` | E1743 | 0x11c5 | ZB3 |
 Symfonisk | `SYMFONISK Sound Controller` | E1744 | 0x11ca | ZB3
 Motion sensor | `TRADFRI motion sensor` | E1745 | 0x11c8 | ZB3
 Open/Close remote | `TRADFRI open/close remote` | E1766 | 0x11c5 | ZB3
-Remote | `TRADFRI remote control` | E1810 | | ZB3
+Remote | `TRADFRI remote control` | E1810 | 0x11c1 | ZB3
 Shortcut button | `TRADFRI SHORTCUT Button` | E1812 | 0x11c6 | ZB3
 Knycklan | `KNYCKLAN Open/Close remote` | E1841 | 0x11c9 | ZB3 | Not yet supported
 Stryrbar | `Remote Control N2` | E2001 | 0x11cb | ZB3
