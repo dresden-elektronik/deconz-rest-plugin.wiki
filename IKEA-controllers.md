@@ -8,7 +8,7 @@ The following table lists the known controllers (in order of product code, which
 
 Device | Model | Product | Firmware | Profile | Notes
 --- | --- | --- | --- | --- | ---
-Dimmer | `TRADFRI wireless dimmer` | [ICTC-G-1](ICTC-G-1) | 0x11c2 | ZB3* | Discontinued
+Dimmer | `TRADFRI wireless dimmer` | [ICTC-G-1](#ICTC-G-1) | 0x11c2 | ZB3* | Discontinued
 Remote | `TRADFRI remote control` | E1524 | 0x11c1 | ZB3* | Discontinued
 Motion sensor | `TRADFRI motion sensor` | E1525 | 0x11c4 | ZLL | Discontinued
 Dimmer | `TRADFRI on/off switch` | E1743 | 0x11c5 | ZB3 |
