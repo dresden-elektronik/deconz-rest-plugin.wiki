@@ -118,3 +118,32 @@ I strongly suggest to set `config.duration` to 0 to make the gateway use `config
 ## Device-Specific Information
 
 ### ICTC-G-1
+The old wireless dimmer is exposed as a `ZHASwitch` resource.
+It should be exposed as a `ZHARelativeRotary`, once we'll support that sensor type.
+The sensor sends _Move to _Level_ on an abrupt turn (to turn on or off the lights), and _Move_ / _Stop_ on a gentle turn (to dim the lights).
+
+This was one of the first IKEA devices supported.
+At that time, we modelled it after the Hue dimmer switch, with four buttons: _On_, _DimUp_, _DimDown_, and _Off_.
+
+Button | Action | Buttonevent | Command | Parameters
+--- | --- | --- | --- | ---
+Dial | Turn right | 1002 | _Move to Level with On/Off_ | 255
+Dial | Turn right | 2002 | _Move with On/Off_ | _Up_
+Dial | Turn right | | _Stop with OnOff_
+Dial | Turn left | 3002 | _Move_ | _Down_
+Dial | Turn left | | _Stop with OnOff_
+Dial | Turn left | 4002 | _Move to Level with On/Off_ | 0
+
+Today, we would expose this as two buttons: _Turn Right_ (clockwise) and _Turn Left_ (counter clockwise).
+Button | Action | Buttonevent | Command | Parameters
+--- | --- | --- | --- | ---
+Dial | Turn right | 1002 | _Move to Level with On/Off_ | 255
+Dial | Turn right | 1001 | _Move with On/Off_ | _Up_
+Dial | Turn right | 1003 | _Stop with OnOff_
+Dial | Turn left | 2002 | _Move_ | _Down_
+Dial | Turn left | 2001 | _Stop with OnOff_
+Dial | Turn left | 2003 | _Move to Level with On/Off_ | 0
+
+The gateway sets `mode` to 4 (_Dimmer_) for the wireless dimmer.
+The new mappings are available under `mode` 1 (_Scenes_).
+Unfortunately, the ZHASwitch mode cannot be updated through the API; you need to patch the database to change this.
