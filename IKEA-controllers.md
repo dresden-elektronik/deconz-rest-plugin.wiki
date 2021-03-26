@@ -8,7 +8,7 @@ The following table lists the known controllers (in order of product code, which
 
 Device | Model | Product | Firmware | Profile | Notes
 --- | --- | --- | --- | --- | ---
-Dimmer | `TRADFRI wireless dimmer` | ICTC-G-1 | 0x11c2 | ZB3* | Discontinued
+Dimmer | `TRADFRI wireless dimmer` | [ICTC-G-1](ICTC-G-1) | 0x11c2 | ZB3* | Discontinued
 Remote | `TRADFRI remote control` | E1524 | 0x11c1 | ZB3* | Discontinued
 Motion sensor | `TRADFRI motion sensor` | E1525 | 0x11c4 | ZLL | Discontinued
 Dimmer | `TRADFRI on/off switch` | E1743 | 0x11c5 | ZB3 |
@@ -114,3 +114,7 @@ Unfortunately, the API also exposes `config.duration` for these motion sensors.
 Worse, it defaults `config.duration` to 60, overriding the `config.delay` logic.
 With this setting, and standard automation to turn lights off when `state.presence` becomes false, you will be left in the dark, as the E1745 won't send the next command for another 1.5 minutes.
 I strongly suggest to set `config.duration` to 0 to make the gateway use `config.delay` instead.
+
+## Device-Specific Information
+
+### ICTC-G-1
