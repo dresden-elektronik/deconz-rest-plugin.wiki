@@ -83,6 +83,7 @@ Not all devices listed here are supported by deconz.
 | _TZ3000_owgcnkrh | TS0042 | | 2 gangs | 
 | _TZ3000_adkvzooy | TS0042 | | 2 gangs | 
 | _TZ3000_arfwfgoa | TS0043 | | | 
+| _TZ3000_rrjR1Q0u | TS0043 | | 3 gangs |
 
 #### Other. 
 
