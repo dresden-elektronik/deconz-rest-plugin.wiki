@@ -14,6 +14,7 @@ Not all devices listed here are supported by deconz.
 | _TZE200_qc4fpmcn | TS0601 | Moes | | x
 | _TZE200_i48qyn9s | TS0601 | Moes | | x
 | _TZE200_ywdxldoj | TS0601 | MOES / Tuya | TRV HY368 | x
+| _TYST11_ywdxldoj | wdxldoj | MOES / Tuya | TRV HY368 | x
 | _TZE200_aoclfnxz | TS0601 | Moes | Thermostat BTH-002 | x
 | _TYST11_jeaxp72v | eaxp72v | essentials | Thermostat Essentials Premium | x
 | _TYST11_kfvq6avy | fvq6avy| Revolt | NX-4911-675 | x
@@ -21,6 +22,9 @@ Not all devices listed here are supported by deconz.
 | _TYST11_zivfvd7h | ivfvd7h | Siterwell | GS361A-H04 | x
 | _TZE200_zivfvd7h | TS0601 | Siterwell | GS361A-H04 | x
 | _TYST11_yw7cahqs | w7cahqs | Hama | Smart radiator thermostat | x
+| _TZE200_cwnjrr72 | TS0601 | Moes | TRV HY368 | x
+| _TYST11_cwnjrr72 | wnjrr72 | Moes | TRV HY368 | x
+| _TZE200_wlosfena | losfena | Neo| TRV Neo Smart Thermostatic Head | x
 
 #### Covering.   
 
@@ -46,10 +50,11 @@ Not all devices listed here are supported by deconz.
 | _TZE200_sbordckq | TS0601 | Larkkey | ZSTY-SM-1SRZG-EU | x
 | _TZE200_fctwhugx | TS0601 | | | x
 | _TZE200_g5wdnuow | TS0601 | | | x
-| _TZ3000_egq7y6pr | TS130F| Lonsonho| 11830304 Switch | 
-| _TZ3000_xzqbrqk1 | TS130F| Lonsonho| Zigbee curtain switch | 
-| _TZ3000_ltiqubue | TS130F| Tuya | Zigbee curtain switch | 
-| _TZ3000_vd43bbfq | TS130F| Tuya | QS-Zigbee-C01 Module | 
+| _TZE200_rddyvrci | TS0601 | Moes| AM43-0.45/40-ES-EZ(TY) | X
+| _TZ3000_egq7y6pr | TS130F | Lonsonho| 11830304 Switch | 
+| _TZ3000_xzqbrqk1 | TS130F | Lonsonho| Zigbee curtain switch | 
+| _TZ3000_ltiqubue | TS130F | Tuya | Zigbee curtain switch | 
+| _TZ3000_vd43bbfq | TS130F | Tuya | QS-Zigbee-C01 Module | 
 
 #### Wired switch.   
 
