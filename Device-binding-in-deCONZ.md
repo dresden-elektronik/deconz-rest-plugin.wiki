@@ -19,6 +19,8 @@ We are interested in the group attribute, which in this case is 5.
 
 2. Open deCONZ GUI, find the bulb, click the rightmost radio button, open the groups cluster. Under "Add group" and "Group ID", you enter "0x0005", then click "exec". We expect the message "success" back.
 
+![Screenshot](https://i.imgur.com/SwejHCo.png)
+
 NOTE: The format expected here is in HEX format. So in case you got something like group 12 back from the first step, this needs to be converted to hex. Meaning if your switch group is 12, you enter "0x000C".
 
 3. Now try out your binding.
