@@ -4,14 +4,16 @@ As an example, we will setup binding between an IKEA On/Off switch, and an IKEA 
 
 1. Get config.group of your switch:
 
-```$ curl http://IP/api/KEY/sensors/6 | jq
+```
+$ curl http://IP/api/KEY/sensors/6 | jq
 
   "config": {
     "alert": "none",
     "battery": 87,
     "group": "5",
     "on": true,
-    "reachable": true```
+    "reachable": true
+```
 
 We are interested in the group attribute, which in this case is 5.
 
