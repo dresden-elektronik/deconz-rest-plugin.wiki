@@ -1,8 +1,8 @@
-To be able to control a device even when deCONZ or your Conbee/Raspbee is unavailable, we can create a binding. There are multiple ways to achieve this, but I'll start with the manual way. You need an API key to do this, see https://dresden-elektronik.github.io/deconz-rest-doc/getting_started/ for further information.
+To be able to control a device even when deCONZ or your Conbee/Raspbee is unavailable, we can create a binding between the two devices. There are multiple ways to achieve this, but I'll start with the manual way. You need an API key to do this, see https://dresden-elektronik.github.io/deconz-rest-doc/getting_started/ for further information.
 
 As an example, we will setup binding between an IKEA On/Off switch, and an IKEA bulb.
 
-1. Get config.group of your switch:
+1. Get config.group value of your switch:
 
 ```
 $ curl http://IP/api/KEY/sensors/6 | jq
