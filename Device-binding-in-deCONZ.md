@@ -1,4 +1,4 @@
-**NOTE** This page is misleading: the procedure described has nothing to do with creating a binding. The switch has already been bound to the group (as indicated by `config.group`), and you're simply adding a light to the group.
+**NOTE** This page is misleading: the procedure described has nothing to do with creating a binding. The switch has already been bound to the group (as indicated by `config.group`), and this page simply describes adding a light to the group.
 
 To be able to control a device even when deCONZ or your Conbee/Raspbee is unavailable, we can create a binding between the two devices. There are multiple ways to achieve this, but I'll start with the manual way. You need an API key to do this, see https://dresden-elektronik.github.io/deconz-rest-doc/getting_started/ for further information.
 
