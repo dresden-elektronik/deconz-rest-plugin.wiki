@@ -47,11 +47,11 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     RaspBee II  
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26690700.bin.GCF`
 
-4. Flash deCONZ firmware. 
+3. Flash deCONZ firmware. 
 
-Before starting the update, stop ModemManager: `sudo systemctl stop ModemManager`.
+    Before starting the update, stop ModemManager: `sudo systemctl stop ModemManager`.
 
-Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
+    Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
 
     RaspBee  
     `sudo GCFFlasher_internal -t 60 -f deCONZ_Rpi_0x26390500.bin.GCF`
@@ -68,12 +68,12 @@ Change the filename according to your download in step 2. If you are using multi
     You may run GCFFlasher with the additional parameter `-x 3` for verbose logging. In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
 
-5. [Optional] Update the deCONZ package as well.
+4. [Optional] Update the deCONZ package as well.
 
     `wget -O deconz-latest-beta.deb https://deconz.dresden-elektronik.de/raspbian/beta/deconz-latest-beta.deb`<br>
     `sudo dpkg -i deconz-latest-beta.deb`
 
-6. Have deCONZ up and running again.<br>
+5. Have deCONZ up and running again.<br>
 
     `sudo systemctl start deconz` (Headless version), or<br>
     `sudo systemctl start deconz-gui` (GUI version)
@@ -94,7 +94,7 @@ Change the filename according to your download in step 2. If you are using multi
 
 4. Flash deCONZ firmware. Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
 
-Before starting the update, stop ModemManager: `sudo systemctl stop ModemManager`.
+    Before starting the update, stop ModemManager: `sudo systemctl stop ModemManager`.
 
     ConBee  
     `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26390500.bin.GCF`
