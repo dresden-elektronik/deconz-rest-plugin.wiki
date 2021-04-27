@@ -66,3 +66,5 @@ Required steps:
 12. The remaining rockers will also need to be assigned to a group, otherwise you won't get any events from them in DeCONZ. Bind the empty dummy group to them (you can reuse this empty dummy for all switches).
 
 ![screenshot](https://user-images.githubusercontent.com/41195202/116282228-ce18f680-a78a-11eb-951b-6baede9579b1.png)
+
+:warning: The battery-operated wall switches only accept bind/unbind requests when pushing a button directly after clicking bind/unbind.
