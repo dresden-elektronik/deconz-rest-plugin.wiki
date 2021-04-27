@@ -265,12 +265,12 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Vendor                    | Name                                  | Events | Issues
 | ------------------------- | ------------------------------------- | -------|----------------
 | Bitron                    | 902010/23 AV2010/23 ZigBee 4-Tasten Fernbedienung | 1002, 2002, 3002, 4002| [2392](../issues/2392)
-| Busch-Jaeger              | Control element, 1 gang               | | Supports programming through Phoscon UI and [ZigBee direct binding](../Busch-Jaeger-ZLL-Switch)
-| Busch-Jaeger              | Control element, 2 gang               | | Supports programming through Phoscon UI and [ZigBee direct binding](../Busch-Jaeger-ZLL-Switch)
-| Busch-Jaeger              | Control element, 4 gang               | | Supports programming through Phoscon UI and [ZigBee direct binding](../Busch-Jaeger-ZLL-Switch)
-| Busch-Jaeger              | Transmitter 1-channel                 | | Supports programming through Phoscon UI and [ZigBee direct binding](../Busch-Jaeger-ZLL-Switch)
-| Busch-Jaeger              | Transmitter 2-channel                 | | Supports programming through Phoscon UI and [ZigBee direct binding](../Busch-Jaeger-ZLL-Switch)
-| Busch-Jaeger              | Transmitter 4-channel                 | | Supports programming through Phoscon UI and [ZigBee direct binding](../Busch-Jaeger-ZLL-Switch)
+| Busch-Jaeger              | Control element, 1 gang               | | Supports programming through Phoscon UI and [ZigBee direct binding](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Busch-Jaeger-ZLL-Switch)
+| Busch-Jaeger              | Control element, 2 gang               | | Supports programming through Phoscon UI and [ZigBee direct binding](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Busch-Jaeger-ZLL-Switch)
+| Busch-Jaeger              | Control element, 4 gang               | | Supports programming through Phoscon UI and [ZigBee direct binding](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Busch-Jaeger-ZLL-Switch)
+| Busch-Jaeger              | Transmitter 1-channel                 | | Supports programming through Phoscon UI and [ZigBee direct binding](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Busch-Jaeger-ZLL-Switch)
+| Busch-Jaeger              | Transmitter 2-channel                 | | Supports programming through Phoscon UI and [ZigBee direct binding](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Busch-Jaeger-ZLL-Switch)
+| Busch-Jaeger              | Transmitter 4-channel                 | | Supports programming through Phoscon UI and [ZigBee direct binding](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Busch-Jaeger-ZLL-Switch)
 | dresden elektronik        | Scene Switch                          | 123, 123, 123, 123 |
 | dresden elektronik        | Lighting Switch                       | 123, 123, 2, 2, 2, 2 |
 | EcoDim                    | 1-gang (ED-10010/11)                  | | [3009](../issues/3009)
