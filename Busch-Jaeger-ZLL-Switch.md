@@ -53,12 +53,12 @@ Required steps:
 6. We'll leave the top rocker unchanged. This means it will bind to the group "RM01 51" which was created automatically.
 7. Remove the group binding from the other rockers like this:
    1. Drag the _scenes cluster_ from the second scene controller to the binding dropbox as **Source**
-   2. In the binding dropbox, select group and enter 0x0016 as the **Target** group (this is group ID 22 in hexadecimal)
-   3. Click the # Unbind button to remove that group from the scenes cluster
+   2. In the binding dropbox, select group and enter 0x0016 as the **Destination** group (this is group ID 22 in hexadecimal)
+   3. Click the **Unbind** button to remove that group from the scenes cluster
    4. Repeat the steps for the 3rd and 4th scene controllers
 8. Create a new group binding for your second rocker with the "Kitchen Switch Second Rocker" group:
    1. Drag the _scenes cluster_ from the second scene controller to the binding dropbox as **Source**
-   2. In the binding dropbox, select group and enter 0x0017 as the **Target** group (this is group ID 23 in hexadecimal)
+   2. In the binding dropbox, select group and enter 0x0017 as the **Destination** group (this is group ID 23 in hexadecimal)
    3. Click the **Bind** button
 9. Press all of the buttons on the switch once, so DeCONZ can update the group list (especially the devicemembership attribute) and scenes.
 10. Your second rocker is now bound to group ID 23 ("Kitchen Switch Second Rocker").
