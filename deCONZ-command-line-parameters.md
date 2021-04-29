@@ -1,6 +1,6 @@
 # General purpose parameters
 
-### dev
+### dev=\<Device>
 This parameter can be used to tie a dedicated tty to deCONZ.
 
 Example: `/usr/bin/deCONZ --dev=/dev/ttyAMA0`
@@ -16,17 +16,17 @@ In case you want to start headless, use this parameter.  In case you want to hav
 
 Example: `/usr/bin/deCONZ --platform minimal --auto-connect=1`
 
-### http-listen=<listen interface IP>
+### http-listen=\<listen interface IP>
 Pin deCONZ to the network interface specified through the provided IP address. By default (so if not explicitly provided), this is set to `0.0.0.0` to listen on any interface.
 
-### http-port=<Port>
+### http-port=\<Port>
 This parameter explicitly specifies the HTTP port for deCONZ webserver to use.
 
 Example: `/usr/bin/deCONZ --http-port=8080`
 
 ### http-root
 
-### ws-port=<Port>
+### ws-port=\<Port>
 This parameter explicitly specifies the websocket port for deCONZ to use.
 
 Example: `/usr/bin/deCONZ --http-port=8080 --ws-port=8081`
@@ -41,7 +41,7 @@ Example: `/usr/bin/deCONZ --http-port=8080 --ws-port=8081`
 
 ### mgtmlqi-delay
 
-### appdata=<Config Folder>
+### appdata=\<Config Folder>
 Command line switch for alternate config location (e.g. to test a setup or two ConBee running on the same machine).
 
 Example: `/usr/bin/deCONZ --appdata=/home/deconz/`
