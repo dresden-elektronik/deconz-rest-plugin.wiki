@@ -16,16 +16,17 @@ In case you want to start headless, use this parameter.  In case you want to hav
 
 Example: `/usr/bin/deCONZ --platform minimal --auto-connect=1`
 
-### http-listen
+### http-listen=<listen interface IP>
+Pin deCONZ to the network interface specified through the provided IP address. By default (so if not explicitly provided), this is set to `0.0.0.0` to listen on any interface.
 
-### http-port
+### http-port=<Port>
 This parameter explicitly specifies the HTTP port for deCONZ webserver to use.
 
 Example: `/usr/bin/deCONZ --http-port=8080`
 
 ### http-root
 
-### ws-port
+### ws-port=<Port>
 This parameter explicitly specifies the websocket port for deCONZ to use.
 
 Example: `/usr/bin/deCONZ --http-port=8080 --ws-port=8081`
@@ -40,7 +41,7 @@ Example: `/usr/bin/deCONZ --http-port=8080 --ws-port=8081`
 
 ### mgtmlqi-delay
 
-### appdata
+### appdata=<Config Folder>
 Command line switch for alternate config location (e.g. to test a setup or two ConBee running on the same machine).
 
 Example: `/usr/bin/deCONZ --appdata=/home/deconz/`
