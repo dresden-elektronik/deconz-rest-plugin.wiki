@@ -48,17 +48,6 @@ Will be needed to properly structured and organized.
 ### * Params: From here its a command's content which is a set of params as described below, and the structure is defined by the CMD Action it being sent to.
 
 
-00f7: 4264100003281e98390000000095390000000096390000000097390000000005210f009a201007270000000000000000092100010b20000d231c0518000e2300000000
-R: 15 aa 71 0f 84 00 52 06 41 0c 00158d0005437358 00020055 // Seems to ask for data of humidity
-W: 19 aa 71 13 44 67 27 05 41 10 00158d0005437358 00020055 45b6a800 // Got the data
-R: 13 aa 71 0d 24 67 4d 05 41 0a 00 00158d0005437358 02 // Seems to ACK the data received
-
-R: 15 aa 71 0f 84 01 51 06 41 0c 00158d0005437358 00010055 // Seems to ask for data of temperature
-W: 19 aa 71 13 44 68 26 05 41 10 00158d0005437358 00010055 450dd000 // Got the data
-R: 13 aa 71 0d 24 68 4c 05 41 0a 00 00158d0005437358 01 // Seems to ACK the data received
-00f7: 4264100003281e98390000000095390000000096390000000097390000000005210f009a200007270000000000000000092100030b20000d231c0518000e2300000000
-
-
 # Update the feel page data (Temperature etc) [The numbers data is an algorithm which is used also in curtains position percentage, built on 2 byte]
 ### Air quality outside
 19aa711344177708411054ef441000069a5e0006005543040000
