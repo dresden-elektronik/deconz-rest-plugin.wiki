@@ -38,7 +38,7 @@ Will be needed to properly structured and organized.
 #### 02: Thing Configuration and Scenes Removal commands
 #### 03: Scenes activation (only available on scenes activation reporting)
 #### 04: Thing Configuration removal
-#### 05: Set a state of a thing and on reporting its ACKs (CMD Type 24)
+#### 05: Set a state of a thing and on reporting its ACKs after asked state from device (CMD Type 24 and CMD category 71)
 #### 06: Asked coordinator for a state of a thing
 
 ### * Data Type: Always 41 which is Octet String.
@@ -57,6 +57,24 @@ R: 15 aa 71 0f 84 01 51 06 41 0c 00158d0005437358 00010055 // Seems to ask for d
 W: 19 aa 71 13 44 68 26 05 41 10 00158d0005437358 00010055 450dd000 // Got the data
 R: 13 aa 71 0d 24 68 4c 05 41 0a 00 00158d0005437358 01 // Seems to ACK the data received
 00f7: 4264100003281e98390000000095390000000096390000000097390000000005210f009a200007270000000000000000092100030b20000d231c0518000e2300000000
+
+
+# Update the feel page data (Temperature etc) [The numbers data is an algorithm which is used also in curtains position percentage, built on 2 byte]
+### Air quality outside
+19aa711344177708411054ef441000069a5e0006005543040000
+
+### Weather type (The cloud icon with word on it) [00-26]
+19aa711344028c08411054ef441000069a5e0d0200550000001b
+19aa711344167808411054ef441000069a5e0d02005500000009
+
+## Only if no temperture sensor is configured
+### Humidity
+19aa711344197508411054ef441000069a5e0005005542a80000
+### Temperature
+19aa711344187608411054ef441000069a5e0004005541600000
+
+### Trigger Date & Time Update
+TODO:!!!
 
 
 # Attribute reports from device
@@ -150,7 +168,7 @@ R: 13 aa 71 0d 24 68 4c 05 41 0a 00 00158d0005437358 01 // Seems to ACK the data
 | 01-02       | 03-08   | 09-0c     | 0f-12     | 15-18     | 1b-20   | 21-26   | 27-2c   | 2d-32   | 33-38   |
 
 
-## Setup external temperature sensor
+## Configure external temperature sensor
 
 ### Seems to configure the Temperature functionality
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |          | Slot |   Panel Serial   |   Sensor Serial  |          | Size |                                                    |
@@ -260,7 +278,7 @@ R: 13 aa 71 0d 24 68 4c 05 41 0a 00 00158d0005437358 01 // Seems to ACK the data
 	19aa7113443757054110000054ef44ca29720e200055013f1200
 	19aa711344f599054110000054ef44ca29720e200055113c1700
 	
-	For internal temperature sensor thermostat
+	For internal temperature sensor thermostat (Notice the 0 instead of f/c on external temperature sensor thermostat. [weirdly, it works also with f/c and the reports form the device still includes f])
 	19aa711344216d05411000158d0004054d130e0200550000135c
 	19aa711344276705411000158d0004054d130e02005500001454
 
@@ -286,10 +304,10 @@ R: 13 aa 71 0d 24 68 4c 05 41 0a 00 00158d0005437358 01 // Seems to ACK the data
 	19aa711344fb93054110000054ef44ca29720e200055113f1200 // 18
 
 	                                                  Room Temperature (On internal temperature sensor thermostats only, otherwise send 00)
-	19aa7113440688054110000054ef44ca29720e200055110f1268 // 25
-	19aa7113440a84054110000054ef44ca29720e200055111f126c // 26
-	19aa7113440c82054110000054ef44ca29720e200055112f1270 // 27
-	19aa7113440f7f054110000054ef44ca29720e200055113f1274 // 28
+	19aa711344216d05411000158d0004054d130e02005500001368 // 25
+	19aa711344216d05411000158d0004054d130e0200550000136c // 26
+	19aa711344216d05411000158d0004054d130e02005500001370 // 27
+	19aa711344216d05411000158d0004054d130e02005500001374 // 28
 	
 ### Online state
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |    AC Serial     |          | Errors Data (01 at the end is all OK and 00 at the end is Offline mode) |
@@ -309,20 +327,20 @@ R: 13 aa 71 0d 24 68 4c 05 41 0a 00 00158d0005437358 01 // Seems to ACK the data
 	28aa712244f78805411f000054ef44ca297208001fa51241432d436f6e74726f6c6c65722d32393732
 	34aa712e442b4805412b00158d0004054d1308001fa51e41697220436f6e646974696f6e696e6720436f6e74726f6c6c6572205332
 
-### The available modes config (Max 5 modes: 00=Cold, 01=Heat, 02=Auto, 03=Fan[The device writes FUN hahaha], 04=Dry)
+### The available modes config (Max 5 modes: 00=Heat, 01=Cold, 02=Auto, 03=Fan[The device writes FUN hahaha], 04=Dry)
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |    AC Serial     |          | Modes Count | Available Modes (each byte indicates a mode ID) |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ----------- | --------------------------------------------------- |
-| 1b        | aa | 71 | 15       | 44       | f8      | 94   | 05     | 41        | 12          | 000054ef44ca2972 | 08001fa7 | 05          | 0001020304                                          |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ----------- | ----------------------------------------------- |
+| 1b        | aa | 71 | 15       | 44       | f8      | 94   | 05     | 41        | 12          | 000054ef44ca2972 | 08001fa7 | 05          | 0001020304                                      |
 
 	1aaa7114443a53054111000054ef44ca297208001fa70400010204
 	1baa711544f894054112000054ef44ca297208001fa7050001020304
 	18aa7112442a6505410f00158d0004054d1308001fa7020001
-	18aa711244256a05410f000054ef44ca297208001fa7020001 // Example of only Cool and Heat...
+	18aa711244256a05410f000054ef44ca297208001fa7020001 // Example of only Heat and Cool...
 
-### The available fan modes (Max 4 modes: 00=Auto, 01=Low, 02=Medium, 03=High)
+### The available fan modes (Max 4 modes: 00=Low, 01=Medium, 02=High, 03=Auto)
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |    AC Serial     |          | Modes Count | Available Modes (each byte indicates a mode ID) |
-| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ----------- | --------------------------------------------------- |
-| 1a        | aa | 71 | 14       | 44       | 3b      | 52   | 05     | 41        | 11          | 000054ef44ca2972 | 08001fa8 | 04          | 00010203                                            |
+| --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | ----------- | ----------------------------------------------- |
+| 1a        | aa | 71 | 14       | 44       | 3b      | 52   | 05     | 41        | 11          | 000054ef44ca2972 | 08001fa8 | 04          | 00010203                                        |
 
 	1aaa7114443b52054111000054ef44ca297208001fa80401000302
 	1aaa711444fb92054111000054ef44ca297208001fa80401000302
@@ -441,22 +459,6 @@ R: 13 aa 71 0d 24 68 4c 05 41 0a 00 00158d0005437358 01 // Seems to ACK the data
 	22aa711c441174044119604f69980b04cf8cdf3c88ced8000000000000000000000000
 	22aa711c441273044119604f69980c04cf8cdf3c88ced8000000000000000000000000
 	22aa711c441372044119604f69980904cf8cdf3c88ced8000000000000000000000000
-
-
-	3caa7136442744024133604fda0e0a04cf8cdf3c88ced800158d0002ad8d4c01010055190a040000010ab4b0c1b1b4f2bfaab0d9000000000001460c00
-	39aa7133442846024130604fda0e0b04cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001463c00
-	37aa713144294702412e604fda0e0c04cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001460a00
-	38aa7132442a4502412f604fda0e0904cf8cdf3c88ced800158d0002ad8d4c0e020055150a0408b4b0c1b1d7b4ccac00000000000001463200
-
-	38aa713244bab502412f604fc6b80f04cf8cdf3c88ced800158d0002ad8d4c0e020055150a0408b4b0c1b1d7b4ccac00000000000001473200
-	3caa713644bbb0024133604fc6b81004cf8cdf3c88ced800158d0002ad8d4c01010055190a040000010ab4b0c1b1b4f2bfaab0d9000000000001470c00
-	39aa713344bcb2024130604fc6b81104cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001473c00
-	37aa713144bdb302412e604fc6b81204cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001470a00
-
-	38aa713244caa502412f604fc79e1504cf8cdf3c88ced800158d0002ad8d4c0e020055150a0408b4b0c1b1d7b4ccac00000000000001483200
-	3caa713644cba0024133604fc79e1604cf8cdf3c88ced800158d0002ad8d4c01010055190a040000010ab4b0c1b1b4f2bfaab0d9000000000001480c00
-	39aa713344cca2024130604fc79e1704cf8cdf3c88ced800158d0002ad8d4c080007fd160a040ac9e8b1b8d4dacfdfc0eb000000000001483c00
-	37aa713144cda302412e604fc79e1804cf8cdf3c88ced800158d0002ad8d4c08001fa5140a0408c9e8b1b8c3fbb3c6000000000001480a00
 
 
 ## Lights
@@ -720,7 +722,7 @@ R: 13 aa 71 0d 24 68 4c 05 41 0a 00 00158d0005437358 01 // Seems to ACK the data
 	
 	19aa711344276705411004cf8cdf3c87f71f0e01005500000064
 
-### Color ()
+### Color (X 4 Bytes, Y 4 Bytes)
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | Color    |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
 | 19        | aa | 71 | 13       | 44       | 28      | 66   | 05     | 41        | 10          | 04cf8cdf3c87f71f | 0e080055 | 500c5439 |
@@ -895,7 +897,7 @@ Scene ID, Scene Serial (Hub issued on scene creation - 8 bytes), Icon Index, Nam
 | 0x0223    | ostring | Switch 1 Text and Icon | See below                                                                                             |
 | 0x0224    | ostring | Switch 2 Text and Icon | See below                                                                                             |
 | 0x0225    | ostring | Switch 3 Text and Icon | See below                                                                                             |
-| 0x0227    | bool    | Unknown                | Unknown                                                                                               |
+| 0x0227    | bool    | Auto Update Firmware   | True/False                                                                                            |
 | 0x0228    | cstring | Unknown                | Unknown                                                                                               |
 | 0x022a    | u8      | Unknown (Switch count?)| It's read only and stores 3, so it could be the amount of internal relay switches available.          |
 | 0x022b    | u8      | Available Switches     | See below                                                                                             |
