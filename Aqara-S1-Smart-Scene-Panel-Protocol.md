@@ -1,6 +1,6 @@
 ### A Draft with my analysis of this device's protocol
 
-Will be needed to properly structured and organized.
+Still have to work to do on it and will be needed to properly structured and organized.
 
 ## Aqara S1 Smart Scene Panel (lumi.switch.n4anc4)
 
@@ -267,7 +267,7 @@ TODO:!!!
 	19aa7113443757054110000054ef44ca29720e200055013f1200
 	19aa711344f599054110000054ef44ca29720e200055113c1700
 	
-	For internal temperature sensor thermostat (Notice the 0 instead of f/c on external temperature sensor thermostat. [weirdly, it works also with f/c and the reports form the device still includes f])
+	For internal temperature sensor thermostat (Notice the 0 instead of f/c on external temperature sensor thermostat. [weirdly, it works also with f/c and the reports from the device still includes f])
 	19aa711344216d05411000158d0004054d130e0200550000135c
 	19aa711344276705411000158d0004054d130e02005500001454
 
@@ -711,7 +711,7 @@ TODO:!!!
 	
 	19aa711344276705411004cf8cdf3c87f71f0e01005500000064
 
-### Color (X 4 Bytes, Y 4 Bytes)
+### Color (X 2 Bytes, Y 2 Bytes)
 | Data Size |    |    | CMD Size | CMD Type | Counter | =512 | Action | Data Type | Params Size |   Light Serial   |          | Color    |
 | --------- | -- | -- | -------- | -------- | ------- | ---- | ------ | --------- | ----------- | ---------------- | -------- | -------- |
 | 19        | aa | 71 | 13       | 44       | 28      | 66   | 05     | 41        | 10          | 04cf8cdf3c87f71f | 0e080055 | 500c5439 |
