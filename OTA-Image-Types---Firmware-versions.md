@@ -36,6 +36,7 @@ Download-URL: https://update.ledvance.com/firmware-overview
 | Product Code(s) | Image type | Product(s)  | Observed FW Version(s) | OTAU via DeCONZ |
 |-----------------|------------|-------------|------------------------|-----------------|
 | Classic B40 TW  | 0x0014     | Lightify Classic B 40 TW 6 W E14 | V1.05.10 | ✅       |
+| Classic A60 W   | 0x0013     | Lightify Classic A 40 W 6 W E14 | V1.05.10 | ✅       |
 | PAR16 50 TW     | 0x0003     | Lightify PAR16 50 TW 6 W GU10 | V1.05.10 | ✅          |
 | Plug 01         | 0x0027     | On/Off plug | V1.05.09               | ✅              |
 | Surface Light W �C | 0x0009     | Osram Lightify Surface Light W28 | V1.05.10 | ✅        |
