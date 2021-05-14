@@ -6,13 +6,13 @@ Firmware files can be found in https://deconz.dresden-elektronik.de/deconz-firmw
 
 |Device      | Version
 |------------| -----------------
-|ConBee II  | 0x26680700
+|ConBee II   | 0x26680700
 |RaspBee II  | 0x26690700
 
 |Device      | Version
 |------------| -----------------
-|ConBee I  | 0x26390500
-|RaspBee I  | 0x26390500
+|ConBee I    | 0x26390500
+|RaspBee I   | 0x26390500
 
 Note: The number differences between I and II series *don't* represent feature or bugfix equality as there are different underlying Zigbee stacks in use.
 
@@ -38,15 +38,15 @@ Note: The number differences between I and II series *don't* represent feature o
    - Improve frame counter handling to never get lower frame counter when previously used
    - Hardening Serial Protocol command parser
    - Raise concentrator discovery time from 20 seconds to 2 minutes (lower many-to-one route request frequency)
-* 0x26520700 Stable
+* 0x26520700 Stable 2020-02-24
    - Initial RaspBee II firmware version
-* 0x264a0700 Stable
+* 0x264a0700 Stable 2020-05-27
    - Fix parsing and serialization of MAC address in APSDE-DATA.(request|confirm|indication)  
      https://github.com/dresden-elektronik/deconz-rest-plugin/issues/1520
-* 0x26490700 Stable
+* 0x26490700 Stable 2020-04-22
    - Transport key command shall allways be send with extended nonce
    - Node Descriptor Stack Compliance 21 --> 0, to workaround IKEA Tradfri switch join issue (request new transport key)
-* 0x26480700 Beta
+* 0x26480700 Beta 2020-04-10
    - Provide NWK and IEEE address in APSDE-DATA.indication (Serial Protocol version 0x010B)
 
 ## ConBee I and RaspBee I (AVR)
