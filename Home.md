@@ -13,6 +13,7 @@ Welcome to the deconz-rest-plugin wiki!
 - [Supported Devices](Supported-Devices)
 - [Source Routing](Source-Routing)
 - [Update deCONZ manually](Update-deCONZ-manually)
+- [Firmware Changelog](Firmware-Changelog)
 - [Zigbee Error Codes in the Log](Zigbee-Error-Codes-in-the-Log)
 - [64-bit RPi Ubuntu/Debian HOWTO](deCONZ-on-Arm64-aarch64-Ubuntu-Focal,-Debian-Stretch.)
 - [OTA-Image-Types/Firmware-versions](OTA-Image-Types---Firmware-versions)
