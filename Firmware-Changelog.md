@@ -18,6 +18,8 @@ Note: The number differences between I and II series *don't* represent feature o
 
 ## ConBee II and RaspBee II (R21)
 
+* 0x266e0700 Beta 2021-05-17
+  - Fix internal ZDP queue can get stuck when unsupported requests are received.
 * 0x266d0700 Beta 2021-05-13
   - In APS-DATA.indication commands use raw PHY frame LQI value instead with ED value adjusted calculated value
   - Support receiving and sending APS frames to and from endpoints which aren't registered
