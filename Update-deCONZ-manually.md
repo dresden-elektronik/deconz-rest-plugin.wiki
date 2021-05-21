@@ -155,10 +155,10 @@ Path             | Vendor | Product | Serial     | Type
 ```
   **Do not proceed, if there is no ConBee Stick listed here!**
 
-8. Update the firmware , use the COM port from previous command
+8. Update the firmware. **Use the COM port from the previous step.**
 
     ConBee  
-    `GCFFlasher -d COM9 -t 60 -f ../firmware/deCONZ_Rpi_0x26390500.bin.GCF`
+    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_Rpi_0x26390500.bin.GCF`
 
     ConBee II  
     `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26680700.bin.GCF`
