@@ -24,8 +24,9 @@ Note: The number differences between I and II series *don't* represent feature o
   - In APS-DATA.indication commands use raw PHY frame LQI value instead with ED value adjusted calculated value
   - Support receiving and sending APS frames to and from endpoints which aren't registered
 * 0x266c0700 Beta 2021-05-07
-  - Support custom Node Descriptor manufacturer code when requesting device has Xiaomi T1 MAC address prefix
   - Disable unused Zigbee stack code, reduced code size by 3K
+* 0x266b0700 Beta 2021-04-29
+  - Support custom Node Descriptor manufacturer code when requesting device has Xiaomi T1 MAC address prefix
 * 0x26690700 Stable 2021-03-17
   - Fix neighbor table handling in NVRAM for RaspBee II
 * 0x26680700 Stable 2020-12-01
