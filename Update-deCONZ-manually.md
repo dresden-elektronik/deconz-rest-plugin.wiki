@@ -42,7 +42,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26390500.bin.GCF`
 
     ConBee II  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26680700.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x266b0700.bin.GCF`
 
     RaspBee II  
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26690700.bin.GCF`
@@ -63,7 +63,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26390500.bin.GCF`
 
     ConBee II  
-    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26680700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x266b0700.bin.GCF`
 
     You may run GCFFlasher with the additional parameter `-x 3` for verbose logging. In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
@@ -92,7 +92,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     ConBee II  
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26680700.bin.GCF`
 
-4. Flash deCONZ firmware. Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
+3. Flash deCONZ firmware. Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
 
     Before starting the update, stop ModemManager: `sudo systemctl stop ModemManager`.
 
@@ -102,12 +102,12 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     ConBee II  
     `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26680700.bin.GCF`
 
-5. [Optional] Update the deCONZ package as well.
+4. [Optional] Update the deCONZ package as well.
 
     `wget http://deconz.dresden-elektronik.de/ubuntu/stable/deconz-2.10.04-qt5.deb`<br>
     `sudo dpkg -i deconz-2.10.04-qt5.deb`
 
-6. Start deCONZ again.<br>
+5. Start deCONZ again.<br>
 
     `sudo systemctl start deconz` (Headless version), or<br>
     `sudo systemctl start deconz-gui` (GUI version)
