@@ -146,13 +146,13 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Climax  | LMHT-1ZBS light sensor              | L, T, H, M         |
 | Climax  | LM-1ZBS light sensor                | L                  |
 | Climax  | DC-15ZBS door/window sensor         | Ol                 |
-| Develco  | AQSZB-110 air quality sensor       | QbHT               | [3542](../issues/3542)
-| Develco  | SMSZB-120 smoke detector           | AbFlT              | [1534](../issues/1534)
-| Develco  | HESZB-120 heat sensor <sup>3</sup> | AbFlT              | [2100](../issues/2100)
-| Develco  | HMSZB-110 Temp/hum sensor          | bHT                | [3986](../issues/3986)
-| Develco  | WISZB-120 window/door sensor <sup>3</sup> | blOTp              |
-| Develco  | FLSZB-110 water leakage sensor <sup>3</sup> | AblTW              | [1960](../issues/1960)
-| Develco  | MOSZB-130 motion sensor <sup>3</sup> | bdLlMTp            | [2011](../issues/2011)
+| Develco/frient  | AQSZB-110 air quality sensor       | QbHT               | [3542](../issues/3542)
+| Develco/frient  | SMSZB-120 smoke detector           | AbFlT              | [1534](../issues/1534)
+| Develco/frient  | HESZB-120 heat sensor              | AbFlT              | [2100](../issues/2100)
+| Develco/frient  | HMSZB-110 Temp/hum sensor          | bHT                | [3986](../issues/3986)
+| Develco/frient  | WISZB-120 window/door sensor       | blOTp              |
+| Develco/frient  | FLSZB-110 water leakage sensor     | AblTW              | [1960](../issues/1960)
+| Develco/frient  | MOSZB-13X/140X motion sensor       | bdLlMTp            | [2011](../issues/2011)
 | Ecolink | 4655BC0-R Contact sensor            | bOlTp               | [3284](../issues/3284)
 | Elko    | thermostat ESH Plus Super TR RF PH  | T*                 | [1291](../issues/1291)
 | Eurotronic | Spirit Zigbee smart thermostat   | T*                 | [1098](../issues/1098)
@@ -371,12 +371,17 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Vendor                 | Name                  | Measured Values | Issues
 |------------------------| ----------------------| ----------------|---------------------
 | Aurora                 | AOne Double Socket UK | Pva             | [2202](../issues/2202)
+| Aurora                 | AU-A1ZBR16A           | Cp, Pva         | [4603](../issues/4603)
 | Bitron                 | 902010/25             | Cp              |
 | Bitron                 | 902010/26             |                 |
 | Climax                 | PSM-29ZBS             | Cp              |
 | Climax                 | EMD-1ZBS              | Cp              | [3020](../issues/3020)
+| Centralite             | 3-Series Smart Outlet (Type F) | Pva              | [4332](../issues/4332)
+| Datek                  | Apex Smart Plug       | Pva             | [3943](../issues/3943)
 | Develco                | EMIZB-132 <sup>3</sup> | Cp, Pva        | [2127](../issues/2127)
 | Develco                | SMRZB-332             | Cp, Pva         | [2464](../issues/2464)
+| Develco/frient         | SPLZB-131             | Cp, Pva         |
+| Develco/frient         | ZHEMI101              | Cp              | [4337](../issues/4337)
 | EDP                    | re:dy plug (ZB-SmartPlug-1.0.0) | Cp    | [3926](../issues/3926)
 | Embertec               | BQZ10-AU              | C, Pva          | [2823](../issues/2823)
 | GS (Heiman)            | SKHMP30-I1 Smart Plug | Cp, Pva         | [2453](../issues/2453)
@@ -394,12 +399,14 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Lifecontrol            | MCLH-03               | Cp, Pva         | [1541](../issues/1541)
 | MÜLLER-LICHT           | tint Smart Switch (404021) |            |
 | Niko                   | 170-33505             | C, Pva          | [2984](../issues/2984)
+| Niko                   | 552-80699             | C, P            | [4694](../issues/4694)
 | OBLO                   | SPW35Z-D0             | C, Pva          | [3159](../issues/3159)
 | OSRAM                  | Smart+ Plug           |                 |
 | Philips                | Hue Smart Plug LOM001 |                 |
 | Philips                | Hue Smart Plug LOM004 |                 |
 | Plugwise               | 160-01                | Cp              | [1167](../issues/1167)
 | Salus                  | Smart Plug (SP600)    | Cp              | [812](../issues/812)
+| Salus                  | Smart Plug (SPE600)   | Cp              | [4219](../issues/4219)
 | Samotech               | SM308 ZigBee On/Off Switch |            |
 | Samsung                | SmartThings IM6001-OTP | Pva            | [2576](../issues/2576)
 | Samsung                | SmartThings 7A-PL-Z-J3 | C, P           | [2121](../issues/2121)
