@@ -76,6 +76,7 @@ Wired switches are reconized as light too.
 |Müller Licht tint | White Retro 350 lm GU10 | Color temperature light |
 |Müller Licht tint | White 350 lm GU10 | Color temperature light |
 |Müller Licht tint |White+color 350 lm GU10 | Color light |
+|Nordtronic | Box Dimmer 2.0 | Dimmable light |
 |Orvibo |T10W1ZW In-wall Switch  | On/Off switch |
 |Orvibo |T10D1ZW Dimmable In-Wall Switch | Dimmable light |
 |Osram |Smart+ Classic E27  Dimmable (8.5W, 810lm, 2700K) | Dimmable light |
