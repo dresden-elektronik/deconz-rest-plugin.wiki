@@ -57,22 +57,22 @@ Note: The number differences between I and II series *don't* represent feature o
 
 ## ConBee I and RaspBee I (AVR)
 
-* 0x26390700 Stable 2020-10-07
+* 0x26390500 Stable 2020-10-07
   - Improve frame counter handling equal to R21 firmware
-* 0x26370700 Stable 2020-09-13
+* 0x26370500 Stable 2020-09-13
   - Fix channel and predefined PANID were not saved and fixed on network startup
   - Guard against setting invalid channel masks via protocol
   - Integrate changes from R21 firmware version 0x26650700
   - Support APSDE-DATA.request with source routes in protocol
   - Support read frame counter in protocol
-* 0x26350700 Stable 2020-03-08
+* 0x26350500 Stable 2020-03-08
   - Degrade route when an APS requests failed due no APS ACK was received
   - Don't let high performing devices degrade all route entries
   - Re-enable update of route next hop if cost of incoming command is lower
-* 0x26340700 Stable 2020-02-24
+* 0x26340500 Stable 2020-02-24
   - Handle NWK_TREE_LINK_FAILURE and NWK_NON_TREE_LINK_FAILURE in NWK status command
   - Optimize code size by removing unused code
-* 0x26330700 Stable 2019-04-26
+* 0x26330500 Stable 2019-04-26
   - Support protocol version 0x010b, combined NWK + MAC source address for APSDE-DATA.indication
   - Support send NWK leave to router
 * ... todo: add more version history here.
