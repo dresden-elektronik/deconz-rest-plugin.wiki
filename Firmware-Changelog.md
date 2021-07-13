@@ -18,6 +18,9 @@ Note: The number differences between I and II series *don't* represent feature o
 
 ## ConBee II and RaspBee II (R21)
 
+* 0x266f0700 Beta 2021-07-13
+  - Allow sending custom Node Descriptor response from the application (since deCONZ v2.12.2-beta).
+  - Set 'End device Timeout Request Keepalive' flag (0x02) in Parent Information bitmap of the End Device Timeout response.
 * 0x266e0700 Beta 2021-05-17
   - Fix internal ZDP queue can get stuck when unsupported requests are received.
 * 0x266d0700 Beta 2021-05-13
