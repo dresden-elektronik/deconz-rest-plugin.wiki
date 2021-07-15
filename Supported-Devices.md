@@ -441,6 +441,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Salus                  | Smart Plug (SP600)    | Cp              | [812](../issues/812)
 | Salus                  | Smart Plug (SPE600)   | Cp              | [4219](../issues/4219)
 | Samotech               | SM308 ZigBee On/Off Switch |            |
+| Samotech               | SM323 ZigBee Rotary Dimmer Switch |     |
 | Samsung                | SmartThings IM6001-OTP | Pva            | [2576](../issues/2576)
 | Samsung                | SmartThings 7A-PL-Z-J3 | C, P           | [2121](../issues/2121)
 | Samsung / Centralite   | Smart Outlet	(3200-Sgb)| Pva            | [819](../issues/819)
