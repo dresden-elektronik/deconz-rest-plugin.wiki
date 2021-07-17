@@ -15,6 +15,7 @@ Welcome to the deconz-rest-plugin wiki!
 - [Update deCONZ manually](Update-deCONZ-manually)
 - [Firmware Changelog](Firmware-Changelog)
 - [Zigbee Error Codes in the Log](Zigbee-Error-Codes-in-the-Log)
+- [Compiling the REST plugin for device specific testing](Compiling-the-REST-plugin-for-device-specific-testing)
 - [64-bit RPi Ubuntu/Debian HOWTO](deCONZ-on-Arm64-aarch64-Ubuntu-Focal,-Debian-Stretch.)
 - [OTA-Image-Types/Firmware-versions](OTA-Image-Types---Firmware-versions)
 - Devices:
