@@ -371,7 +371,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Aqara wall switch (double rocker)<br>[QBKG12LM](../wiki/Xiaomi-Aqara-QBKG12LM)<br>Left, Right, Both | <br><br>24, 24, 24|
 | Xiaomi                    | Aqara D1 (single rocker, no neutral wire) QBKG21LM |  | [4198](../issues/4198)
 | Xiaomi                    | Aqara D1 (double rocker, no neutral wire) QBKG22LM |  | [4199](../issues/4199)
-| Xiaomi                    | Aqara T1 (single rocker, with neutral wire) (lumi.switch.n0agi1) |  | [4328](../issues/4328)
+| Xiaomi                    | Aqara Single Switch Module T1 (with neutral wire) (SSM-U01) |  | [4328](../issues/4328)
 | Xiaomi                    | Mi smart home cube                    | custom<sup>1</sup> | [138](../issues/138)
 | Xiaomi                    | Mi round smart wireless switch<br>[WXKG01LM](../wiki/Xiaomi-WXKG01LM) | 0123456 10 |
 
