@@ -19,7 +19,7 @@ Adding support for new devices can be cumbersome and tidious, depending on the d
 For simplicity, we always use the name of the branch as folder name. Assuming branch `test` and repository URL `https://github.com/swoopx/deconz-rest-plugin.git` are provided, use the following command:<br>
 `git clone --branch=test https://github.com/swoopx/deconz-rest-plugin.git test`
 
-6. Change to the newly created folder and complile<br>
+6. Change to the newly created folder and compile, you can remove the -j2 flag on weak machine (can freeze Pi3 for exemple)<br>
 `cd ./test`<br>
 `qmake && make -j2`
 
