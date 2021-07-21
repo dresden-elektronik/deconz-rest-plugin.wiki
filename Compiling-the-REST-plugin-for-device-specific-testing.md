@@ -42,3 +42,11 @@ Please note this creates a file named `test_debug` in the folder where you execu
 Kill the running process with `CTRL+C` if taking debug logs or stop the service as described in step 7 and restore the plugin.<br>
 `sudo cp /usr/share/deCONZ/plugins/bak_libde_rest_plugin.so /usr/share/deCONZ/plugins/libde_rest_plugin.so`
 
+**Note**   
+If you are using docker, you can take a look here https://github.com/franciscogouveia/docker-deconz-rest-plugin-test   
+For exemple   
+
+`git clone https://github.com/franciscogouveia/docker-deconz-rest-plugin-test.git`   
+`cd docker-deconz-rest-plugin-test`   
+`docker pull marthoc/deconz`   
+`docker build -t my-deconz-image --build-arg PLUGIN_REPOSITORY=https://github.com/XXXX/deconz-rest-plugin.git --build-arg    PLUGIN_GIT_COMMIT=special_branch`   
