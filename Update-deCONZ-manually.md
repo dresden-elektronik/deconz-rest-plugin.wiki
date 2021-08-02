@@ -80,7 +80,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
 
 ## Update in Ubuntu
 
-If you have not yet installed deCONZ, you can do so following instructions here: [https://phoscon.de/en/conbee/install#ubuntu](https://phoscon.de/en/conbee/install#ubuntu)
+*Note: If you have not yet installed deCONZ, you will need to do so in order to use the `GCFFlasher_internal` command below. You install the utility following the instructions here: [https://phoscon.de/en/conbee/install#ubuntu](https://phoscon.de/en/conbee/install#ubuntu)*
 
 1. Login to your machine and stop the deCONZ service
 
