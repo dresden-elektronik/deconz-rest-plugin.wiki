@@ -4,7 +4,7 @@ As this question came up recently, this one should come in handy for some people
 
 * [Update in Docker](#update-in-docker)
 * [Update in Raspbian](#update-in-raspbian)
-* [Update in Ubuntu](#update-in-ubuntu)
+* [Update in Ubuntu or Debian](#update-in-ubuntu)
 * [Update in Windows](#update-in-windows)
 
 ### Supported platforms
@@ -13,6 +13,7 @@ As this question came up recently, this one should come in handy for some people
 * Ubuntu 16.04 LTS 64-Bit PC (AMD64)
 * Ubuntu 18.04 LTS 64-Bit PC (AMD64)
 * Ubuntu 20.04 LTS 64-Bit PC (AMD64)
+* Debian Jessis, Stretch and Buster
 * Windows 7 and 10
 
 ## Update in Docker
@@ -78,7 +79,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `sudo systemctl start deconz` (Headless version), or<br>
     `sudo systemctl start deconz-gui` (GUI version)
 
-## Update in Ubuntu
+## Update in Ubuntu or Debian
 
 *Note: If you have not yet installed deCONZ, you will need to do so in order to use the `GCFFlasher_internal` command below. You install the utility following the instructions here: [https://phoscon.de/en/conbee/install#ubuntu](https://phoscon.de/en/conbee/install#ubuntu)*
 
