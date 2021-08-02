@@ -4,7 +4,7 @@ As this question came up recently, this one should come in handy for some people
 
 * [Update in Docker](#update-in-docker)
 * [Update in Raspbian](#update-in-raspbian)
-* [Update in Ubuntu or Debian](#update-in-ubuntu)
+* [Update in Ubuntu or Debian](#update-in-ubuntu-or-debian)
 * [Update in Windows](#update-in-windows)
 
 ### Supported platforms
