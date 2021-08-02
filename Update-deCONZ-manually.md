@@ -79,7 +79,10 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `sudo systemctl start deconz-gui` (GUI version)
 
 ## Update in Ubuntu
-1. Login to your machine and stop the deCONZ service.
+
+If you have not yet installed deCONZ, you can do so following instructions here: [https://phoscon.de/en/conbee/install#ubuntu]([https://phoscon.de/en/conbee/install#ubuntu])
+
+1. Login to your machine and stop the deCONZ service
 
     `sudo systemctl stop deconz` (Headless version), or<br>
     `sudo systemctl stop deconz-gui` (GUI version)
