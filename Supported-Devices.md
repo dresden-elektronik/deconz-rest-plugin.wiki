@@ -134,7 +134,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Bitron  | 902010/24A smoke sensor             | Fpl                |
 | BOSCH   | Pro-Grade ISW-ZPR1-WP13 motion sensor  | MTblp           | [669](../issues/669)
 | BOSCH   | RFDL-ZB-MS <sup>3</sup>             | bdT                | [2289](../issues/2289)
-| BOSCH   | RBSH-WS-ZB-EU <sup>4</sup>          | blpW               | [5190](../issues/5190)
+| BOSCH   | BWA-1 water sensor (RBSH-WS-ZB-EU) <sup>4</sup>| blpW               | [5190](../issues/5190)
 | Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
 | Centralite  | Door/window sensor (3300)       | blOTp              | [3441](../issues/3441)
 | Centralite  | Motion sensor (3305-S)          | blMTp              | [2529](../issues/2529)
