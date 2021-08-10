@@ -11,8 +11,8 @@ Adding support for new devices can be cumbersome and tidious, depending on the d
 3. Install deCONZ latest beta and dev package<br>
 `sudo apt-get install deconz deconz-dev`
 
-4. Make a backup of the untouched plugin in its corresponding folder<br>
-`sudo cp /usr/share/deCONZ/plugins/libde_rest_plugin.so /usr/share/deCONZ/plugins/bak_libde_rest_plugin.so`
+4. Make a backup of the untouched plugin to the users home directory<br>
+`sudo cp /usr/share/deCONZ/plugins/libde_rest_plugin.so ~/bak_libde_rest_plugin.so`
 
 5. Clone the code from the developer's repository with the given branch. The basic command for this purpose is:<br>
 `git clone --branch=<BRANCHNAME> <REPOSITORY_URL> <FOLDER_NAME>`<br>
@@ -40,7 +40,7 @@ Please note this creates a file named `test_debug` in the folder where you execu
 
 10. (Optional) Once done with testing and you prefer to not use the test plugin any longer or in case any error occur, restore the plugin backup<br>
 Kill the running process with `CTRL+C` if taking debug logs or stop the service as described in step 7 and restore the plugin.<br>
-`sudo cp /usr/share/deCONZ/plugins/bak_libde_rest_plugin.so /usr/share/deCONZ/plugins/libde_rest_plugin.so`
+`sudo cp ~/bak_libde_rest_plugin.so /usr/share/deCONZ/plugins/libde_rest_plugin.so`
 
 **Note**   
 If you are using docker, you can take a look here https://github.com/franciscogouveia/docker-deconz-rest-plugin-test   
