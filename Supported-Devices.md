@@ -134,6 +134,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Bitron  | 902010/24A smoke sensor             | Fpl                |
 | BOSCH   | Pro-Grade ISW-ZPR1-WP13 motion sensor  | MTblp           | [669](../issues/669)
 | BOSCH   | RFDL-ZB-MS <sup>3</sup>             | bdT                | [2289](../issues/2289)
+| BOSCH   | RBSH-WS-ZB-EU <sup>4</sup>          | blpW               | [5190](../issues/5190)
 | Centralite  | Motion-Sensor-A                 | MTblp              | [881](../issues/881)
 | Centralite  | Door/window sensor (3300)       | blOTp              | [3441](../issues/3441)
 | Centralite  | Motion sensor (3305-S)          | blMTp              | [2529](../issues/2529)
@@ -254,6 +255,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 <sup>1&thinsp;</sup> The Heiman Siren is exposed as a light for controlling the siren, and as a ZHAAlarm sensor.<br>
 <sup>2&thinsp;</sup> The Keen Home Vent is exposed as a light for controlling the level, and as a ZHATemperature and a ZHAPressure sensor.<br>
 <sup>3&thinsp;</sup> Work in progress, not fully tested yet.
+<sup>4&thinsp;</sup> Device requires usage of zigbee install code to be able to join, which is currently limitedly usable for public.
 
 ### Unsupported Sensors
 
