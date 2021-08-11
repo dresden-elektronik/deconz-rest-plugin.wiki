@@ -18,6 +18,14 @@ Note: The number differences between I and II series *don't* represent feature o
 
 ## ConBee II and RaspBee II (R21)
 
+* 0x27000700 Beta 2021-08-11
+  - [ConBee II only, RaspBee II follows after testing]
+  - Fix loopbug behaviour caused by a USB stack bug.
+  - Force end-device to MAC poll once more by using the MAC layer frame pending flag
+  - Improved serial communication performance.
+  - ZCL Default Responses for ZCL profile wide commands, e.g. attribute reports, and IAS notification status change commands are now handled directly by the firmware. This prevents devices from becoming lost when no host application runs, e.g. after a restart.<br/>
+  **Note:** Projects which use the serial communication protocol don't need to change anything — the firmware replies with APS confirm status = `success` for ZCL Default Response commands sent by the host application, if they were already handled.
+  - The maintenance of directly connected end-devices was improved.
 * 0x266f0700 Beta 2021-07-13
   - Allow sending custom Node Descriptor response from the application (since deCONZ v2.12.2-beta).
   - Set 'End device Timeout Request Keepalive' flag (0x02) in Parent Information bitmap of the End Device Timeout response.
