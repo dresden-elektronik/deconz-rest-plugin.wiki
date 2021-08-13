@@ -49,4 +49,4 @@ For exemple
 `git clone https://github.com/franciscogouveia/docker-deconz-rest-plugin-test.git`   
 `cd docker-deconz-rest-plugin-test`   
 `docker pull marthoc/deconz`   
-`docker build -t my-deconz-image --build-arg PLUGIN_REPOSITORY=https://github.com/XXXX/deconz-rest-plugin.git --build-arg    PLUGIN_GIT_COMMIT=special_branch`   
+`docker build -t my-deconz-image --build-arg PLUGIN_REPOSITORY=https://github.com/XXXX/deconz-rest-plugin.git --build-arg PLUGIN_GIT_COMMIT=special_branch .`
