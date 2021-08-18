@@ -16,7 +16,7 @@
 | 00FE      | Character String        | rw     | Serial Number            |
 | 00FF      | Octed String            | w      | Unknown                  |
 | 0100      | Unsigned 8-bit integer  | rw     | Unknown                  |
-| 0200      | Unsigned 8-bit integer  | rw     | Unknown                  |
+| 0200      | Unsigned 8-bit integer  | rw     | Lock for physical button |
 | 0201      | Boolean                 | rw     | Restore Power on Outage  |
 | 0202      | Boolean                 | rw     | Auto-off after 20m below 2W |
 | 0203      | Boolean                 | rw     | Device LED off           |
