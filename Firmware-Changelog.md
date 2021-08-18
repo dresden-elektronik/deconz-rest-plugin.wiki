@@ -11,15 +11,15 @@ Firmware files can be found in https://deconz.dresden-elektronik.de/deconz-firmw
 
 |Device      | Version
 |------------| -----------------
-|ConBee I    | 0x26390500
-|RaspBee I   | 0x26390500
+|ConBee I    | 0x26400500
+|RaspBee I   | 0x26400500
 
 Note: The number differences between I and II series *don't* represent feature or bugfix equality as there are different underlying Zigbee stacks in use.
 
 ## ConBee II and RaspBee II (R21)
 
 * 0x26710700 Beta 2021-08-18
-  - This version is for RaspBee II and includes all changes from 0x26710700.
+  - This version is for RaspBee II and includes all changes from 0x26700700.
   - Improved stability of the UART communication.
 * 0x26700700 Beta 2021-08-11
   - This version is for ConBee II only
