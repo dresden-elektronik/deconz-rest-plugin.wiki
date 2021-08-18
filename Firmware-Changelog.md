@@ -68,7 +68,7 @@ Note: The number differences between I and II series *don't* represent feature o
 
 ## ConBee I and RaspBee I (AVR)
 
-* 0x26400500 Stable 2020-08-18
+* 0x26400500 Stable 2021-08-18
   - ZCL Default Responses for ZCL profile wide commands, e.g. attribute reports, and IAS notification status change commands are now handled directly by the firmware. This prevents devices from becoming lost when no host application runs, e.g. after a restart.<br/>
   **Note:** Projects which use the serial communication protocol don't need to change anything — the firmware replies with APS confirm status = `success` for ZCL Default Response commands sent by the host application, if they were already handled.
   - Support custom Node Descriptor manufacturer code when requesting device has Xiaomi T1 MAC address prefix
