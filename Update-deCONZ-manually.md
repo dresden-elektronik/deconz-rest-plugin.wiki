@@ -40,13 +40,13 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
 2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware?C=M;O=D) for the latest release and replace the filename accordingly.
 
     RaspBee and ConBee  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26390500.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26400500.bin.GCF`
 
     ConBee II  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26680700.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26700700.bin.GCF`
 
     RaspBee II  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26690700.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26710700.bin.GCF`
 
 3. Flash deCONZ firmware. 
 
@@ -55,16 +55,16 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
 
     RaspBee  
-    `sudo GCFFlasher_internal -t 60 -f deCONZ_Rpi_0x26390500.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -f deCONZ_Rpi_0x26400500.bin.GCF`
 
     RaspBee II   
-    `sudo GCFFlasher_internal -t 60 -f deCONZ_RaspBeeII_0x26690700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -f deCONZ_RaspBeeII_0x26710700.bin.GCF`
 
     ConBee  
-    `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26390500.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26400500.bin.GCF`
 
     ConBee II  
-    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26680700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26700700.bin.GCF`
 
     You may run GCFFlasher with the additional parameter `-x 3` for verbose logging. In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
@@ -91,17 +91,17 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
 2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly.
 
     ConBee  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26390500.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26400500.bin.GCF`
 
     ConBee II  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26680700.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26700700.bin.GCF`
 
 3. Flash deCONZ firmware. Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
 
     Before starting the update, stop ModemManager: `sudo systemctl stop ModemManager`.
 
     ConBee  
-    `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26390500.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26400500.bin.GCF`
     
     ConBee II  
     `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26680700.bin.GCF`
@@ -162,15 +162,15 @@ Path             | Vendor | Product | Serial     | Type
 8. Update the firmware. **Use the COM port from the previous step.**
 
     ConBee  
-    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_Rpi_0x26390500.bin.GCF`
+    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_Rpi_0x26400500.bin.GCF`
 
     ConBee II  
-    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26680700.bin.GCF`
+    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26700700.bin.GCF`
 
 9. Sample Output in Windows
-```GCFFlasher V3_10 (c) dresden elektronik ingenieurtechnik gmbh
+```GCFFlasher V3_17 (c) dresden elektronik ingenieurtechnik gmbh
 Reboot device COM7 (ConBee II)
-deCONZ firmware version 264A0700
+deCONZ firmware version 266f0700
 action: update firmware after 7166 ms
 flashing 164373 bytes: |==============================|
 verify: .
