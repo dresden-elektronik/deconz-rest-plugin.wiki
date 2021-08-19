@@ -18,10 +18,10 @@ Note: The number differences between I and II series *don't* represent feature o
 
 ## ConBee II and RaspBee II (R21)
 
-* 0x26710700 Beta 2021-08-18
+* 0x26710700 Stable 2021-08-18
   - This version is for RaspBee II and includes all changes from 0x26700700.
   - Improved stability of the UART communication.
-* 0x26700700 Beta 2021-08-11
+* 0x26700700 Stable 2021-08-11
   - This version is for ConBee II only
   - Fix loopbug behaviour caused by a USB stack bug.
   - Force end-device to MAC poll once more by using the MAC layer frame pending flag
