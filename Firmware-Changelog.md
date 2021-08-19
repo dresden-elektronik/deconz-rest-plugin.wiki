@@ -6,8 +6,8 @@ Firmware files can be found in https://deconz.dresden-elektronik.de/deconz-firmw
 
 |Device      | Version
 |------------| -----------------
-|ConBee II   | 0x26680700
-|RaspBee II  | 0x26690700
+|ConBee II   | 0x26700700
+|RaspBee II  | 0x26710700
 
 |Device      | Version
 |------------| -----------------
