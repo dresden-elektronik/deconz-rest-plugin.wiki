@@ -131,6 +131,8 @@ The ZLL switches from Busch-Jaeger have upgradable firmware. The firmware can be
 
 Manufacturer code: **0x10F2**
 
+https://www.ubisys.de/en/support/firmware/
+
 | Product Code(s)                       | Image type | Product(s)                                                                     | Observed FW Version(s)                              | OTAU via DeCONZ |
 |---------------------------------------|------------|--------------------------------------------------------------------------------|-----------------------------------------------------|-----------------|
 | ubisys C4 | | Control Unit C4 | [Firmware Version 1.9.3, ubisys Zigbee Stack 2.2.1](https://www.ubisys.de/wp-content/uploads/10F2-7B29-0000-0004-01930221-spo-fmi4.ota.zigbee) | |
