@@ -313,6 +313,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | iCasa                     | Pulse 8S<br>Off, On, S1, S2, S3, S4, S5, S6 | <br>123, 123, 2, 2, 2, 2, 2, 2
 | iCasa                     | Remote<br>Off 1, On 1, Off 2, On 2,<br>Off 3, On 3, Off 4, On 4,<br>S1, S2 | <br>123, 123, 123, 123, <br>123, 123, 123, 123, <br>2, 2 | As of v2.05.75.<br>[2541](../issues/2541)
 | Iluminize                 | Wall switch 511.524 (ZGRC-TEUR-003)   | [3289](../issues/3289)
+| Iluminize                 | portable 4-channel RGBW/RGB+CCT remote control 511.344  | [5319](../issues/5319)
 | Immax NEO                 | 07046L Keyfob-ZB3.0                   | [2196](../issues/2196)
 | innr                      | RC 110<br>On/Off, -, +, S1, S2, S3, S4, S5, S6, <br>On/Off 1, - 1, + 1, <br>..., <br>On/Off 6, - 6, + 6 | <br>2, 123, 123, 2, 2, 2, 2, 2, 2, <br>2, 123, 123, <br>..., <br>2, 123, 123 | As of v2.05.75.<br>[635](../issues/635), [2541](../issues/2541)
 | IKEA                      | TRÅDFRI shortcut button               |   | [3495](../issues/3495)
