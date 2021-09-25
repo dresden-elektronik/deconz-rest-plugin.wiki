@@ -28,11 +28,13 @@ Wired switches are reconized as light too.
 
 | Vendor  | Product            | Description  | Remark/Issues  
 | - | ---------------------- | ------ | --------------
+|3A Smart Home DE | LXT56-LS27LX1.7 | RGBW LED light strip controller | |
 |click-licht.de | Bulb SHYNE Edison E27 ST58 amber 650lm| Color temperature light |
 |dresden elektronik | FLS-PP lp | Ballast for 12/24V RGBW LED Stripe |
 |dresden elektronik | FLS-CT lp | Ballast for 12/24V Color temperature LED Stripe |
 |dresden elektronik | FLS-A/AE lp | Ballast for 1–10V Lights |
 |dresden elektronik | FLS-H lp | Ballast for 12/24V Color temperature LED Stripe |
+|Enbrighten | 43076 | US decora wall switch | |
 |iCasa | ICZB-IW11D | Dimmable switch module|[1124](../issues/1124)
 |IKEA TRÅDFRI | Bulb E27 opal 1000lm | Dimmable light |
 |IKEA TRÅDFRI | Bulb E27 WS clear 806lm | Color temperature light |
