@@ -16,6 +16,6 @@ Additionally, make sure the device is not sleeping. This happens with battery po
 
 The yellow section are "Clusters".
 
-
+![](https://i.imgur.com/QJNRKpa.png)
 ![](https://i.imgur.com/QJNRKpa.png)
 
