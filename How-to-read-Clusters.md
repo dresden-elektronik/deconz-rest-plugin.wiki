@@ -15,7 +15,6 @@ Please refer to the screenshot and corresponding numbers for guidance.
 Additionally, make sure the device is not sleeping. This happens with battery powered devices. Before reading, click the button on the device to wake it up. 
 
 The yellow section are "Clusters".
+![image](https://user-images.githubusercontent.com/43333120/134871345-4b3f5325-05c3-4d37-8604-03bc5a9c3d9a.png)
 
-![](https://i.imgur.com/QJNRKpa.png)
-![](https://i.imgur.com/QJNRKpa.png)
 
