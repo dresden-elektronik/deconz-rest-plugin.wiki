@@ -164,6 +164,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Ecolink | 4655BC0-R Contact sensor            | bOlTp               | [3284](../issues/3284)
 | Elko    | thermostat ESH Plus Super TR RF PH  | T*                 | [1291](../issues/1291)
 | Eurotronic | Spirit Zigbee smart thermostat   | T*                 | [1098](../issues/1098)
+| eWeLink  | Door/window sensor (DS01)       | blOTp              |
 | Feibit  | SCA01ZB (FNB56-COS06FB1.7)           | Fblp              | [3168](../issues/3168)
 | Feibit  | SGA01ZB (FNB56-GAS05FB1.4)           | Fblp              | [3169](../issues/3169)
 | Feibit  | SSA01ZB (FNB56-SMF06FB1.6)           | Fblp              | [3923](../issues/3923)
