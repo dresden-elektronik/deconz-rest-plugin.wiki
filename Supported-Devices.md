@@ -423,6 +423,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Develco/frient         | ZHEMI101              | Cp              | [4337](../issues/4337)
 | EDP                    | re:dy plug (ZB-SmartPlug-1.0.0) | Cp    | [3926](../issues/3926)
 | Embertec               | BQZ10-AU              | C, Pva          | [2823](../issues/2823)
+|eWeLink                 | SA-003                | US Smart Plug   |
 | GS (Heiman)            | SKHMP30-I1 Smart Plug | Cp, Pva         | [2453](../issues/2453)
 | Heiman                 | SmartPlug             | Cp, Pva         |
 | Hive                   | SLP2                  | Cp, Pva         | [2972](../issues/2972)
