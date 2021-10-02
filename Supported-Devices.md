@@ -35,6 +35,7 @@ Wired switches are reconized as light too.
 |dresden elektronik | FLS-A/AE lp | Ballast for 1–10V Lights |
 |dresden elektronik | FLS-H lp | Ballast for 12/24V Color temperature LED Stripe |
 |Enbrighten | 43076 | US decora wall switch | |
+|eWeLink| SA-003 | US Smart Plug | |
 |iCasa | ICZB-IW11D | Dimmable switch module|[1124](../issues/1124)
 |IKEA TRÅDFRI | Bulb E27 opal 1000lm | Dimmable light |
 |IKEA TRÅDFRI | Bulb E27 WS clear 806lm | Color temperature light |
