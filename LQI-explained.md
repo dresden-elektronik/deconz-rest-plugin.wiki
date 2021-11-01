@@ -9,3 +9,13 @@ Given the environment presented in the screenshot above, we can read the followi
 * "Configuration tool 1" see "Luce" with an LQI of 49.
 * "Humidity 5" is an end device and thus see Luce as 0.
 * "Luce" see "Configuration tool 1" with an LQI of 58.
+
+
+LQI value meanings:
+
+- 255 excellent
+- - 200 good
+- 130 flaky but can work
+- - < 100 problematic
+
+
