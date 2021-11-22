@@ -4,7 +4,7 @@ All DDF coming with deCONZ typically reside in `/usr/share/deCONZ/devices/generi
 
 # Usage of DDF editor
 
-## Items pane
+## Items panel
 ### Device (on top of the left scrollable area)
 
 **Status**
@@ -15,6 +15,22 @@ When you want to make a DDF for an already supported device which doesn't have a
 
 What might be important for a device in general is to know if it is a sleeper or not. Mains powered devices are not concerned by this (there might be some hybrid exceptions), but battery powered sensors.
 In order to find out, select the basic cluster for a device and double click on the number right of its name (this directly shows the available attributes in the cluster info panel). Then select attribute 0x0005 (Model Identifier), double click on its value and press, read button (not read config) and observe the dot left to the battery icon. If it doesn't blink green in about 10 seconds, reading the attribute has failed being a good indication for the device being a sleeper. To get a higher confidence, you might want to try this with some other clusters/attributes of interest.
+
+**Basic cluster Identification**
+
+Used to recognize the device, you need to use **exactly** the same value than in the basics cluster attributes table, can use drag&drop to copy values.
+
+### Device type (on top of the left scrollable area in grey)
+
+Need to be dragged first from the "available items" windows
+
+### Attributes (on top of the left scrollable area in purple)
+
+Will be filled automaticaly during the device type setting, and you can add/edit/remove them.
+
+### States (in green) and Configs (in blue).
+
+Will be filled automaticaly, and you can add/edit/remove them, still using drag&drop.
 
 ### Read/write/parse functions
 
@@ -28,6 +44,10 @@ E.g.: the resource item `attr/modelid` has a default parsing stanza. In that cas
     "name": "attr/modelid"
 },
 ```
+
+**Endpoint**
+
+Try to use the good endpoint insteaf "auto".
 
 **Scripts/Expressions**
 
@@ -90,5 +110,5 @@ The above mentioned resource item files also contain a corresponding Script or E
         out; // becomes the result of the expression
 ```
 
-## Bindings pane
+## Bindings panel
 Adding bindings is a convenient drag&drop experience. From the device of interest, drag the cluster of interest to the left area and drop it. This adds the cluster to the list. For the attribute of interest, drag the respective attribute but this time drop it in the middle area. Thiss adds the attribute to the list. Then configure the attribute with the values of choice and repeat the steps where necessary.
