@@ -3,7 +3,7 @@
 All DDF coming with deCONZ typically reside in `/usr/share/deCONZ/devices/generic/` on a Linux system and are loaded first. However, files residing in the home directory of the user running deCONZ (e.g. `/home/deconzuser/.local/share/dresden-elektronik/deCONZ/devices`) will override the pre-packaged files to allow users to amend and keep their own files if desired.   
 As the feature is still beta, DDF are disabled by defaut at deconz restart for the moment.   
 
-DDF are enabled in Panels / Control.   
+DDF are enabled in Panels / Control. After that just select a node then right click and "Edit DDF", some of them can be pre-filled.   
 
 # Usage of DDF editor
 
