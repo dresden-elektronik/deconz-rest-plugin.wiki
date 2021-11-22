@@ -1,6 +1,7 @@
 # Precedence of DDF files
 
-All DDF coming with deCONZ typically reside in `/usr/share/deCONZ/devices/generic/` on a Linux system and are loaded first. However, files residing in the home directory of the user running deCONZ (e.g. `/home/deconzuser/.local/share/dresden-elektronik/deCONZ/devices`) will override the pre-packaged files to allow users to amend and keep their own files if desired.
+All DDF coming with deCONZ typically reside in `/usr/share/deCONZ/devices/generic/` on a Linux system and are loaded first. However, files residing in the home directory of the user running deCONZ (e.g. `/home/deconzuser/.local/share/dresden-elektronik/deCONZ/devices`) will override the pre-packaged files to allow users to amend and keep their own files if desired.   
+As the feature is still beta, DDF are disabled by defaut at deconz restart for the moment.   
 
 # Usage of DDF editor
 
@@ -47,7 +48,7 @@ E.g.: the resource item `attr/modelid` has a default parsing stanza. In that cas
 
 **Endpoint**
 
-Try to use the good endpoint insteaf "auto".
+Try to use the good endpoint instead of "auto".
 
 **Scripts/Expressions**
 
