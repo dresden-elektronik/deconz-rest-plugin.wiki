@@ -10,6 +10,8 @@ DDF are enabled in Panels / Control. After that just select a node then right cl
 ## Items panel
 ### Device (on top of the left scrollable area)
 
+![device](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/ddf_device_0.png)
+
 **Status**
 
 When you want to make a DDF for an already supported device which doesn't have a DDF or start a new one for anything unsupported, the status is per default set to `Draft`. **This means that deCONZ does not consider it for any processing yet**. In order to put it into effect, set the status to anything else.
@@ -25,9 +27,13 @@ Used to recognize the device, you need to use **exactly** the same value than in
 
 ### Device type (on top of the left scrollable area in grey)
 
+![subdevice](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/ddf_subdevice_0.png)
+
 Need to be dragged first from the "available items" windows
 
 ### Attributes (on top of the left scrollable area in purple)
+
+![resource_item](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/ddf_resource_item_0.png)
 
 Will be filled automaticaly during the device type setting, and you can add/edit/remove them.
 
@@ -39,14 +45,12 @@ Will be filled automaticaly, and you can add/edit/remove them, still using drag&
 
 **Defaults**
 
+![resource_item_defaults](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/ddf_resource_item_1.png)
+
 Defaults for the resource items are to be found in the respective item file in `/usr/share/deCONZ/devices/generic/items`, if any.
 E.g.: the resource item `attr/modelid` has a default parsing stanza. In that case, it is sufficient to have the below in the DDF for handling the model ID. Of course, the defaults can be overwritten for almost every resource item.
 
-```
-{
-    "name": "attr/modelid"
-},
-```
+![ddf_file](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/ddf_file_0.png)
 
 **Endpoint**
 
@@ -115,3 +119,5 @@ The above mentioned resource item files also contain a corresponding Script or E
 
 ## Bindings panel
 Adding bindings is a convenient drag&drop experience. From the device of interest, drag the cluster of interest to the left area and drop it. This adds the cluster to the list. For the attribute of interest, drag the respective attribute but this time drop it in the middle area. Thiss adds the attribute to the list. Then configure the attribute with the values of choice and repeat the steps where necessary.
+
+![bindings](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/ddf_bindings_0.png)
