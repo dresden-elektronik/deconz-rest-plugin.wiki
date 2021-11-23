@@ -5,6 +5,16 @@ This parameter can be used to tie a dedicated tty to deCONZ.
 
 Example: `/usr/bin/deCONZ --dev=/dev/ttyAMA0`
 
+### dev-test-managed
+This parameter can be used to start deCONZ in hybrid mode. Devices can be joined and their data processed based on DDFs, if available.
+
+Example: `/usr/bin/deCONZ --dev-test-managed=1`
+
+### always-add-lights
+New lights will always be added, regardless if joining is allowed or not.
+
+Example: `/usr/bin/deCONZ --always-add-lights=1`
+
 ### auto-connect
 This parameter can be used to instruct deCONZ to automatically connect to a hardware device and start.
 
@@ -17,7 +27,7 @@ In case you want to start headless, use this parameter.  In case you want to hav
 Example: `/usr/bin/deCONZ --platform minimal --auto-connect=1`
 
 ### http-listen=\<listen interface IP>
-Pin deCONZ to the network interface specified through the provided IP address. By default (so if not explicitly provided), this is set to `0.0.0.0` to listen on any interface.
+Pin deCONZ to the network interface specified through the provided IP address. By default (so if not explicitly provided), this is set to `0.0.0.0` to listen on any interface. This applies for the webserver as well as the websocket notifications.
 
 ### http-port=\<Port>
 This parameter explicitly specifies the HTTP port for deCONZ webserver to use.
