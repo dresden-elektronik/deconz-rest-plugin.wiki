@@ -19,4 +19,4 @@ Doing this will help cases where you have a switch that for some reason controls
 
     sqlite> .exit
 
-5. Start up deCONZ again
+**5.** Start up deCONZ again
