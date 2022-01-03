@@ -24,10 +24,12 @@ Afterwards, don't forget to disable logging. This is especially important when r
 I generally ask for 2 a 3 minutes of logging. In case of a device not joining, I always ask to include logging while trying to pair. This often gives a clear example. 
 
 # Step 3: Process the logs.
+
 Depending on the issues, I often look for error codes. I just Search for error codes listed here: 
 https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Zigbee-Error-Codes-in-the-Log
 Just doing an Ctrl F trough them with each code. There’s also codes not listed there(as they are rare) so I also search for “error” in the logs. Often this gives a good idea. If you see a of 0xD0, it is helpful to check the deCONZ GUI and see the connections around the device that is giving them.  Perhaps there’s some weak connections in your setup and that’s why stuff is dropping out. If you see a lot of 0xE1, you might need to add an extension cable as it is interference.
 
+TODO: See indications of new devices when pairing fails for whatever reason. 
 
 # concluding
 If I am sure it's a bug that can be reproduced, i refer people to the github. If it is not clear, i always redirect them to the forums. We really want to keep the Github clear of user questions and if we can't be sure, it's best to ask on the forums. 
