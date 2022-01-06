@@ -32,6 +32,29 @@ Just doing an page search trough them with each code. There’s also codes not l
 
 TODO: See indications of new devices when pairing fails for whatever reason. 
 
+An sample of a new device inclusion(log levels INFO/INFO_L2/APS/APS_L2/ZDP. 
+
+```
+19:26:26:846 unknown node 0x7CB03EAA0A04A5A4 (0xE0C7), lqi: 252
+19:26:26:848 APS-DATA.indication from unknown node 0x7CB03EAA0A04A5A4
+19:26:26:853 void deCONZ::zmNode::setFetched(deCONZ::RequestId, bool) fetched item: 2, node: 0xE0C7
+19:26:26:855 void deCONZ::zmNode::setFetched(deCONZ::RequestId, bool) fetched item: 1, node: 0xE0C7
+19:26:26:856 new node - ext: 0x7cb03eaa0a04a5a4, nwk: 0xE0C7
+19:26:26:858 device announce 0x7CB03EAA0A04A5A4 (0xE0C7) mac capabilities 0x8E
+19:26:26:859 device announce 0x7CB03EAA0A04A5A4 (0xE0C7) mac capabilities 0x8E
+19:26:26:866 ZDP get node descriptor for 0xE0C7
+19:26:26:867 ZDP get node descriptor for 0xE0C7
+19:26:27:114 Poll light node Stehlampe
+19:26:27:138 void deCONZ::zmNode::setFetched(deCONZ::RequestId, bool) fetched item: 3, node: 0xE0C7
+19:26:27:140 DB pushZdpDescriptorDb()
+19:26:27:141 DB save zll database items 0x00000881
+19:26:27:162 DB sql exec UPDATE devices SET nwk = 57543 WHERE mac = '7c:b0:3e:aa:0a:04:a5:a4';INSERT INTO devices (mac,nwk,timestamp) SELECT '7c:b0:3e:aa:0a:04:a5:a4', 57543, strftime('%s','now') WHERE (SELECT changes() = 0);
+19:26:27:182 DB saved in 41 ms
+19:26:27:184 DB UPDATE device_descriptors SET data = x'01408eaabb4000000000000003', timestamp = 1641407187 WHERE device_id = (SELECT id FROM devices WHERE mac = '7c:b0:3e:aa:0a:04:a5:a4') AND endpoint = 0 AND type = 2
+``` 
+
+This shows that there's a new device seen while pairing. If you don't see this in your log while pairing, perhaps the device isn't in pairing mode.
+
 # concluding
 If we am sure it's a bug that can be reproduced, we refer people to the github. If it is not clear, we always redirect them to the forums. We really want to keep the Github clear of user questions and if we can't be sure, it's best to ask on the forums. 
 
