@@ -2,6 +2,7 @@ Welcome to the deconz-rest-plugin wiki!
 
 - [Backup & Restore](Backup-&-Restore)
 - [DDF cheat sheet](DDF-cheat-sheet)
+- [Debugging 101](Debugging-101)
 - [deCONZ for Dummies](deCONZ-for-Dummies)
 - [deCONZ debug flags/parameters](deCONZ-debug-flags)
 - [Enable core dumps on Raspbian](Enable-core-dumps-on-Raspbian)
