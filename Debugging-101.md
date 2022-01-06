@@ -44,7 +44,6 @@ An sample of a new device inclusion(log levels INFO/INFO_L2/APS/APS_L2/ZDP.
 19:26:26:859 device announce 0x7CB03EAA0A04A5A4 (0xE0C7) mac capabilities 0x8E
 19:26:26:866 ZDP get node descriptor for 0xE0C7
 19:26:26:867 ZDP get node descriptor for 0xE0C7
-19:26:27:114 Poll light node Stehlampe
 19:26:27:138 void deCONZ::zmNode::setFetched(deCONZ::RequestId, bool) fetched item: 3, node: 0xE0C7
 19:26:27:140 DB pushZdpDescriptorDb()
 19:26:27:141 DB save zll database items 0x00000881
