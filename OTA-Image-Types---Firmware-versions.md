@@ -88,7 +88,7 @@ Manufacturer code: **0x1135**
 
 | Product Code(s) | Image type | Product(s)  | Observed FW Version(s) | OTAU via DeCONZ |
 |-----------------|------------|-------------|------------------------|-----------------|
-| FLS-PP3         | 0x0000     | FLS-PP lp   | [0x201000A0](http://deconz.dresden-elektronik.de/otau/1135-0000-201000A0-FLS-PP3_RGBW.zigbee)             | ✅              |
+| FLS-PP3         | 0x0000     | FLS-PP lp   | [0x201000F5](http://deconz.dresden-elektronik.de/otau/1135-0000-201000F5-FLS-PP3_RGBW_16Mhz.zigbee)             | ✅              |
 | Lighting Switch  | 0x0005     | Lighting Switch | [0x0202001C](http://deconz.dresden-elektronik.de/otau/1135-0005-0202001C-JUTA.zigbee)             | ✅              |
 | Scene Switch    | 0x0005     | Scene Switch | [0x0202001C](http://deconz.dresden-elektronik.de/otau/1135-0005-0202001C-JUTA.zigbee)             | ✅              |
 
