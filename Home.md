@@ -20,6 +20,7 @@ Welcome to the deconz-rest-plugin wiki!
 - [Compiling the REST plugin for device specific testing](Compiling-the-REST-plugin-for-device-specific-testing)
 - [64-bit RPi Ubuntu/Debian HOWTO](deCONZ-on-Arm64-aarch64-Ubuntu-Focal,-Debian-Stretch.)
 - [OTA-Image-Types/Firmware-versions](OTA-Image-Types---Firmware-versions)
+- [Conbee USB device passthrough in QEMU/KVM](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Conbee-USB-device-passthrough-in-QEMU-KVM)
 - Devices:
    - [Xiaomi: Lost devices or functional issues](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Xiaomi:-Lost-devices-or-functional-issues)
    - [Busch-Jaeger ZLL switches](Busch-Jaeger-ZLL-Switch)
