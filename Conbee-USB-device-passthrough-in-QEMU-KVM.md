@@ -10,13 +10,13 @@ ConBee Il
 22:01:38:213 auto connect com /dev/serial/by-id/usb-dresden elektronik ingenieurtechnik GmbH ConBee I XXXXXXXXX-if00
 22:01:38:625 failed to reconnect to network try=6
 22:01:39:638 Serial com connected
-22:01:39:725 void zmMaster::handleStateStatus(zmMaster::MasterEvent)EVENTTIMEOUT
+22:01:39:725 void zmMaster::handleStateStatus(zmMaster::MasterEvent) EVENT_TIMEOUT
 22:01:39:726 device state timeout ignored in state 2
-22:01:39:885 void zmMaster::handleStateStatus(zmMaster::MasterEvent)EVENTTIMEOUT
+22:01:39:885 void zmMaster::handleStateStatus(zmMaster::MasterEvent) EVENT_TIMEOUT
 22:01:39:885 device state timeout ignored in state 2
-22:01:40:045 void zmMaster::handleStateStatus(zmMaster::MasterEvent)EVENTTIMEOUT
+22:01:40:045 void zmMaster::handleStateStatus(zmMaster::MasterEvent) EVENT_TIMEOUT
 22:01:40:045 device state timeout ignored in state 2
-22:01:40:205 void zmMaster::handleStateStatus(zmMaster::MasterEvent)EVENTTIMEOUT
+22:01:40:205 void zmMaster::handleStateStatus(zmMaster::MasterEvent) EVENT_TIMEOUT
 22:01:40:206 device state timeout ignored in state 2
 22:01:40:365 void zmMaster::handleStateStatus(zmMaster::MasterEvent) EVENT_TIMEOUT
 22:01:40:366 device state timeout ignored in state 2
