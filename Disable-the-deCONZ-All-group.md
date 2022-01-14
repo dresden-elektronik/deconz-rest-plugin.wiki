@@ -20,3 +20,5 @@ Doing this will help cases where you have a switch that for some reason controls
     sqlite> .exit
 
 **5.** Start up deCONZ again
+
+**6.** Reset and repair the switches in question to finally cease usage of that unwanted group
