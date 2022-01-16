@@ -22,4 +22,7 @@ Note that routing is figured out and repaired automatically by all routing devic
 ## 0xD2 Zigbee broadcast table is full
 This appears when too many broadcasts/group casts are send in fast succession.
 
+## 0xF0 MAC transaction timeout
+When a router/coordinator stores a message forwarded to a sleeping device and the device doesn't poll the parent within ca. 7 seconds, the message is discarded
+
 Further error codes not mentioned here can be looked up [here](https://zigbeealliance.org/wp-content/uploads/2019/11/docs-05-3474-21-0csg-zigbee-specification.pdf), chapter 2.2.9 - APS Sub-Layer Status Values, p. 61
