@@ -5,6 +5,11 @@ As the feature is still beta, DDF are disabled by defaut at deconz restart for t
 
 DDF are enabled in Panels / Control. After that just select a node then right click and "Edit DDF", some of them can be pre-filled.   
 
+## Further reading 
+
+More details about the DDF format and its processing can be found at:  
+https://dresden-elektronik.github.io/deconz-dev-doc/modules/ddf
+
 # Usage of DDF editor
 
 ## Items panel
