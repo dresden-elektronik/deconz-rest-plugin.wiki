@@ -10,6 +10,10 @@ DDF are enabled in Panels / Control. After that just select a node then right cl
 More details about the DDF format and its processing can be found at:  
 https://dresden-elektronik.github.io/deconz-dev-doc/modules/ddf
 
+And for reminder:   
+![node](https://user-images.githubusercontent.com/20152487/149975891-8a735dba-2f18-486b-8d44-2edfb773b718.png)
+
+
 # Usage of DDF editor
 
 ## Items panel
