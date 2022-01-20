@@ -73,7 +73,7 @@ Download-URL (Test/Beta-Version): http://fw.test.ota.homesmart.ikea.net/feed/ver
 | tradfri_light_ansluta_basic  | 0x4101 16641 | TRADFRI transformer 10W (ICPSHC2410EUIL1) | 1.2.245 ✅             |
 | tradfri_bulb_w               | 0x4103 16643 | TRADFRI bulb E27 W opal 1000lm (LED1622G12E27EU) | 2.3.050 ✅      |
 | tradfri_light_lp             | 0x4201 16897 | FLOALT panel WS 30x30 (FLOALT EU)         | 1.2.224 ✅             |
-| tradfri_light_hp             | 0x4202 16898 | FLOALT panel WS 60x60 (FLOALT EU)         | 1.2.224 ✅             |
+| tradfri_light_hp             | 0x4202 16898 | FLOALT panel WS 60x60 (FLOALT EU)         | 2.3.068 ✅             |
 | tradfri_sy5882_driver_ws     | 0x4203 16899 | FLOALT panel WS 30x30 (PG2ZBID12C0400P)   | 2.0.029 ✅             |
 | tradfri_sy5882_bulb_ws       | 0x4204 16900 | TRÅDFRI bulb GU10 WS 400lm                | 2.0.029 ✅             |
 | tradfri_sy5882_unified       | 0x4205 16901 | FLOALT panel WS 30x30 (FLOALT NA)         | 2.3.050 ✅             |
