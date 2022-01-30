@@ -128,6 +128,6 @@ The above mentioned resource item files also contain a corresponding Script or E
 ```
 
 ## Bindings panel
-Adding bindings is a convenient drag&drop experience. From the device of interest, drag the cluster of interest to the left area and drop it. This adds the cluster to the list. For the attribute of interest, drag the respective attribute but this time drop it in the middle area. Thiss adds the attribute to the list. Then configure the attribute with the values of choice and repeat the steps where necessary.
+Adding bindings is a convenient drag&drop experience. From the device of interest, drag the cluster of interest to the left area and drop it. This adds the cluster to the list. For the attribute of interest, drag the respective attribute, but this time, drop it in the middle area to add the attribute to the list. Lastly, configure the attribute with the values of choice and repeat the steps where necessary.
 
 ![bindings](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/ddf_bindings_0.png)
