@@ -10,6 +10,8 @@ DDF are enabled in Panels / Control. After that just select a node then right cl
 More details about the DDF format and its processing can be found at:  
 https://dresden-elektronik.github.io/deconz-dev-doc/modules/ddf
 
+There is a video too [DDF description on deconz](https://www.youtube.com/watch?v=rgTQpOVg8w0)
+
 And for reminder (extract from deconz documentation [Deconz documentation](https://www.dresden-elektronik.de/funk/software/deconz.html?file=files/dresden-elektronik/content/downloads/dokumente/funktechnik/deCONZ-BHB-en.pdf) ):   
 
 ![node](https://user-images.githubusercontent.com/20152487/149975891-8a735dba-2f18-486b-8d44-2edfb773b718.png)
