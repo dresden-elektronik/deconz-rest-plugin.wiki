@@ -9,12 +9,12 @@ As this question came up recently, this one should come in handy for some people
 
 ### Supported platforms
 * RaspBee, RaspBee II, ConBee and ConBee II
-* Raspbian Jessie, Stretch and Buster
-* Ubuntu 16.04 LTS 64-Bit PC (AMD64)
+* Raspbian ~~Jessie~~, ~~Stretch~~ Buster and Bullseye
+* ~~Ubuntu 16.04 LTS 64-Bit PC (AMD64)~~
 * Ubuntu 18.04 LTS 64-Bit PC (AMD64)
 * Ubuntu 20.04 LTS 64-Bit PC (AMD64)
-* Debian Jessis, Stretch and Buster
-* Windows 7 and 10
+* Debian ~~Jessie~~, ~~Stretch~~, Buster and Bullseye
+* Windows 7, 10 and 11
 
 ## Update in Docker
 If you are using *marthoc's* deCONZ Docker image the steps in this guide won't work.  
