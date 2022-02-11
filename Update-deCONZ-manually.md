@@ -17,12 +17,12 @@ As this question came up recently, this one should come in handy for some people
 * Windows 7, 10 and 11
 
 ## Update in Docker
-If you are using *marthoc's* deCONZ Docker image the steps in this guide won't work.  
+If you are using *deconz-community/deconz-docker* deCONZ Docker image the steps in this guide won't work.  
 Please refer to the following guide, which describes how to update the firmware inside Docker.
 
-https://github.com/marthoc/docker-deconz#updating-conbeeraspbee-firmware
+https://github.com/deconz-community/deconz-docker#updating-conbeeraspbee-firmware
 
-This method cannot be used for the Home-Assistant add-on and no current workaround is known. This also includes the button in Phoscon within the addon.
+This method cannot be used for the Home-Assistant add-on and no current workaround is known. This also includes the button in Phoscon App within the addon.
 
 ## Update in Raspbian
 
