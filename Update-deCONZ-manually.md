@@ -118,10 +118,51 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `sudo systemctl start deconz-gui` (GUI version)
 
 ## Update in Windows
-### Precautions when no ConBee related software is installed
-The ConBee Stick II can be updated even without the installed deCONZ / Phoscon Software. But keep in mind you have to download the the 32bit [VCP DDrivers](https://www.ftdichip.com/Drivers/VCP.htm), extract the file `ftd2xx.dll` and put in in the same directory as the GCFFlasher. As of time of writing the version [2.12.28](https://www.ftdichip.com/Drivers/CDM/CDM%20v2.12.28%20WHQL%20Certified.zip) works perfect. The needed GCFFlasher can be downloaded here: https://deconz.dresden-elektronik.de/win/
 
-### Update on a system where deCONZ is already installed.
+### Requirements
+
+- **GCFFlasher**. Can be downloaded here: https://deconz.dresden-elektronik.de/win/
+
+### Update on a system without deCONZ software
+
+1. Unzip the downloaded GCFFlasher so you get a folder named `GCFFlasher_Vx_x` (where x is a version number).
+
+2. Download latest deCONZ firmware. Check [https://deconz.dresden-elektronik.de/deconz-firmware](https://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and put it in the same folder.
+
+3. Open a command prompt in the `GCFFlasher_Vx_x` folder.
+   - In Windows Explorer <kbd>Shift</kbd>+<kbd>Right Click</kbd> in a free area of the `bin` folder and select "Open command window here" from the context menu.  In new versions of Windows 10, select "Open PowerShell window here" - if using Powershell, you will need to add a `.\` before every command.
+**Make sure to run the PowerShell or CMD window as Administrator!**
+
+4. Plug the ConBee or ConBee II in again and wait 10 seconds
+
+5. List all available devices and their COM ports with: `GCFFlasher -l`
+```
+GCFFlasher V3_10 (c) dresden elektronik ingenieurtechnik gmbh
+Path             | Vendor | Product | Serial     | Type
+-----------------+--------+---------+------------+-------
+\\.\COM7         | 0x1CF1 | 0x0030  | DE214xxxx  | ConBee II
+```
+  **Do not proceed, if there is no ConBee Stick listed here!**
+
+6. Update the firmware. (Replace **X** with COM number and **Y** with firmware filename)
+```bash
+GCFFlasher -d COMX -t 60 -f Y
+```
+
+7. Output if flashing is successful
+```txt
+GCFFlasher V3_17 (c) dresden elektronik ingenieurtechnik gmbh
+Reboot device COM7 (ConBee II)
+deCONZ firmware version 266f0700
+action: update firmware after 7166 ms
+flashing 164373 bytes: |==============================|
+verify: .
+SUCCESS
+Wait 10 seconds until application starts
+```
+
+### Update on a system where deCONZ is already installed
+
 1. Close deCONZ if it is running
 
 2. Download latest deCONZ firmware. Check [https://deconz.dresden-elektronik.de/deconz-firmware](https://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly. 
@@ -140,17 +181,18 @@ The ConBee Stick II can be updated even without the installed deCONZ / Phoscon S
    If the folder doesn't exist deCONZ is probably installed in: `C:\Program Files (x86)\deCONZ\bin`, 
    navigate here in Windows Explorer.
 
-4. Open a command prompt in the `deCONZ/bin` folder
-   In Windows Explorer <kbd>Shift</kbd>+<kbd>Right Click</kbd> in a free area of the `bin` folder and select "Open command window here" from the context menu.  In new versions of Windows 10, select "Open PowerShell window here" - if using Powershell, you will need to add a `.\` before every command.
+4. Place the files **GCFFlasher.exe** and **GCFFlasherCommandline.bat** from GCFFlasher in to the `bin` folder.
+
+5. Open a command prompt in the `deCONZ/bin` folder.
+   - In Windows Explorer <kbd>Shift</kbd>+<kbd>Right Click</kbd> in a free area of the `bin` folder and select "Open command window here" from the context menu.  In new versions of Windows 10, select "Open PowerShell window here" - if using Powershell, you will need to add a `.\` before every command.
 **Make sure to run the PowerShell or CMD window as Administrator!**
 
-5. Unplug the ConBee or ConBee II for 10 seconds
+6. Unplug the ConBee or ConBee II for 10 seconds
 
-6. Plug the ConBee or ConBee II in again and wait 10 seconds
+7. Plug the ConBee or ConBee II in again and wait 10 seconds
 
-7. List all available devices and their COM ports
-   `GCFFlasher -l`
-```
+8. List all available devices and their COM ports with: `GCFFlasher -l`
+```txt
 GCFFlasher V3_10 (c) dresden elektronik ingenieurtechnik gmbh
 Path             | Vendor | Product | Serial     | Type
 -----------------+--------+---------+------------+-------
@@ -158,7 +200,7 @@ Path             | Vendor | Product | Serial     | Type
 ```
   **Do not proceed, if there is no ConBee Stick listed here!**
 
-8. Update the firmware. **Use the COM port from the previous step.**
+9. Update the firmware. **Use the COM port from the previous step.**
 
     ConBee  
     `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_Rpi_0x26400500.bin.GCF`
@@ -166,12 +208,22 @@ Path             | Vendor | Product | Serial     | Type
     ConBee II  
     `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26720700.bin.GCF`
 
-9. Sample Output in Windows
-```GCFFlasher V3_17 (c) dresden elektronik ingenieurtechnik gmbh
+10. Sample Output in Windows
+```txt
+GCFFlasher V3_17 (c) dresden elektronik ingenieurtechnik gmbh
 Reboot device COM7 (ConBee II)
 deCONZ firmware version 266f0700
 action: update firmware after 7166 ms
 flashing 164373 bytes: |==============================|
 verify: .
 SUCCESS
-Wait 10 seconds until application starts```
+Wait 10 seconds until application starts
+```
+
+### FAQ
+
+#### `The term './GCFFlasher' is not recognized as the name of ...`
+
+
+You get this message when the files **GCFFlasher.exe** and **GCFFlasherCommandline.bat** are missing from the folder where you opened the command prompt. Perform step 4 again to resolve the issue.
+
