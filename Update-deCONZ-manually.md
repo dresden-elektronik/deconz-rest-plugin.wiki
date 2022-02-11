@@ -37,7 +37,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `sudo systemctl stop deconz` (Headless version), or<br>
     `sudo systemctl stop deconz-gui` (GUI version)
 
-2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware?C=M;O=D) for the latest release and replace the filename accordingly.
+2. Download latest deCONZ firmware. Check [https://deconz.dresden-elektronik.de/deconz-firmware](https://deconz.dresden-elektronik.de/deconz-firmware?C=M;O=D) for the latest release and replace the filename accordingly.
 
     RaspBee and ConBee  
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26400500.bin.GCF`
@@ -89,7 +89,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `sudo systemctl stop deconz` (Headless version), or<br>
     `sudo systemctl stop deconz-gui` (GUI version)
 
-2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly.
+2. Download latest deCONZ firmware. Check [https://deconz.dresden-elektronik.de/deconz-firmware](https://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly.
 
     ConBee  
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26400500.bin.GCF`
@@ -119,12 +119,12 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
 
 ## Update in Windows
 ### Precautions when no ConBee related software is installed
-The ConBee Stick II can be updated even without the installed deCONZ / Phoscon Software. But keep in mind you have to download the the 32bit [VCP DDrivers](https://www.ftdichip.com/Drivers/VCP.htm), extract the file `ftd2xx.dll` and put in in the same directory as the GCFFlasher. As of time of writing the version [2.12.28](https://www.ftdichip.com/Drivers/CDM/CDM%20v2.12.28%20WHQL%20Certified.zip) works perfect. The needed GCFFlasher can be downloaded here: http://deconz.dresden-elektronik.de/win/
+The ConBee Stick II can be updated even without the installed deCONZ / Phoscon Software. But keep in mind you have to download the the 32bit [VCP DDrivers](https://www.ftdichip.com/Drivers/VCP.htm), extract the file `ftd2xx.dll` and put in in the same directory as the GCFFlasher. As of time of writing the version [2.12.28](https://www.ftdichip.com/Drivers/CDM/CDM%20v2.12.28%20WHQL%20Certified.zip) works perfect. The needed GCFFlasher can be downloaded here: https://deconz.dresden-elektronik.de/win/
 
 ### Update on a system where deCONZ is already installed.
 1. Close deCONZ if it is running
 
-2. Download latest deCONZ firmware. Check [http://deconz.dresden-elektronik.de/deconz-firmware](http://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly. 
+2. Download latest deCONZ firmware. Check [https://deconz.dresden-elektronik.de/deconz-firmware](https://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and replace the filename accordingly. 
 
 3. Open the deCONZ installation folder in Windows Explorer 
 
