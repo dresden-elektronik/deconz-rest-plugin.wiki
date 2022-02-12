@@ -135,7 +135,7 @@ Are you performing the update from a system, where you also have the deCONZ soft
    - In Windows Explorer <kbd>Shift</kbd>+<kbd>Right Click</kbd> in a free area of the folder and select "Open command window here" from the context menu. In new versions of Windows 10, select "Open PowerShell window here" - if using Powershell, you will need to add a `.\` before every command.
 **Make sure to run the PowerShell or CMD window as Administrator!**
 
-4. Plug the ConBee or ConBee II in again and wait 10 seconds
+4. Plug the ConBee or ConBee II in and wait 10 seconds
 
 5. List all available devices and their COM ports with: `GCFFlasher -l`
 ```txt
