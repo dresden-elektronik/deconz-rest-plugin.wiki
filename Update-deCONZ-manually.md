@@ -123,6 +123,8 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
 
 - **GCFFlasher**. Can be downloaded here: https://deconz.dresden-elektronik.de/win/
 
+Are you performing the update from a system, where you also have the deCONZ software running? Then continue to [this chapter](#update-on-a-system-where-deconz-is-already-installed).
+
 ### Update on a system without deCONZ software
 
 1. Unzip the downloaded GCFFlasher, you will get a folder named `GCFFlasher_Vx_x` (where **x** is a version number).
@@ -130,13 +132,13 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
 2. Download latest deCONZ firmware. Check [https://deconz.dresden-elektronik.de/deconz-firmware](https://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and put it in the same folder.
 
 3. Open a command prompt in the `GCFFlasher_Vx_x` folder.
-   - In Windows Explorer <kbd>Shift</kbd>+<kbd>Right Click</kbd> in a free area of the `bin` folder and select "Open command window here" from the context menu.  In new versions of Windows 10, select "Open PowerShell window here" - if using Powershell, you will need to add a `.\` before every command.
+   - In Windows Explorer <kbd>Shift</kbd>+<kbd>Right Click</kbd> in a free area of the folder and select "Open command window here" from the context menu. In new versions of Windows 10, select "Open PowerShell window here" - if using Powershell, you will need to add a `.\` before every command.
 **Make sure to run the PowerShell or CMD window as Administrator!**
 
 4. Plug the ConBee or ConBee II in again and wait 10 seconds
 
 5. List all available devices and their COM ports with: `GCFFlasher -l`
-```
+```txt
 GCFFlasher V3_10 (c) dresden elektronik ingenieurtechnik gmbh
 Path             | Vendor | Product | Serial     | Type
 -----------------+--------+---------+------------+-------
@@ -148,8 +150,9 @@ Path             | Vendor | Product | Serial     | Type
 ```bash
 GCFFlasher -d COMX -t 60 -f Y
 ```
+Example: `GCFFlasher -d COM3 -t 60 -f deCONZ_ConBeeII_0x26720700.bin.GCF`
 
-7. Output if flashing is successful
+7. Output in Windows if flashing is successful
 ```txt
 GCFFlasher V3_17 (c) dresden elektronik ingenieurtechnik gmbh
 Reboot device COM7 (ConBee II)
@@ -181,9 +184,9 @@ Wait 10 seconds until application starts
    If the folder doesn't exist deCONZ is probably installed in: `C:\Program Files (x86)\deCONZ\bin`, 
    navigate here in Windows Explorer.
 
-4. Place the files **GCFFlasher.exe** and **GCFFlasherCommandline.bat** from GCFFlasher in to the `bin` folder.
+4. Place the files from the **GCFFlasher** zip file in to the `deCONZ\bin` folder.
 
-5. Open a command prompt in the `deCONZ/bin` folder.
+5. Open a command prompt in the `deCONZ\bin` folder.
    - In Windows Explorer <kbd>Shift</kbd>+<kbd>Right Click</kbd> in a free area of the `bin` folder and select "Open command window here" from the context menu.  In new versions of Windows 10, select "Open PowerShell window here" - if using Powershell, you will need to add a `.\` before every command.
 **Make sure to run the PowerShell or CMD window as Administrator!**
 
@@ -208,7 +211,7 @@ Path             | Vendor | Product | Serial     | Type
     ConBee II  
     `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26720700.bin.GCF`
 
-10. Sample Output in Windows
+10. Output in Windows if flashing is successful
 ```txt
 GCFFlasher V3_17 (c) dresden elektronik ingenieurtechnik gmbh
 Reboot device COM7 (ConBee II)
