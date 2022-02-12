@@ -125,7 +125,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
 
 ### Update on a system without deCONZ software
 
-1. Unzip the downloaded GCFFlasher so you get a folder named `GCFFlasher_Vx_x` (where x is a version number).
+1. Unzip the downloaded GCFFlasher, you will get a folder named `GCFFlasher_Vx_x` (where **x** is a version number).
 
 2. Download latest deCONZ firmware. Check [https://deconz.dresden-elektronik.de/deconz-firmware](https://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=D) for the latest release and put it in the same folder.
 
@@ -224,6 +224,7 @@ Wait 10 seconds until application starts
 
 #### `The term './GCFFlasher' is not recognized as the name of ...`
 
+![image](https://user-images.githubusercontent.com/20448157/153686477-a67ece7d-cf19-4fae-af1d-6ace105c4c54.png)
 
 You get this message when the files **GCFFlasher.exe** and **GCFFlasherCommandline.bat** are missing from the folder where you opened the command prompt. Perform step 4 again to resolve the issue.
 
