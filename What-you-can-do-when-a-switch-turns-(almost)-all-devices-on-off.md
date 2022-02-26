@@ -12,6 +12,7 @@ However, there's a workaround which can be applied, but involves a change in dec
 Now, the steps above prevent any future effects, but do not cater with the already established bindings. To eliminate those as well, you either need to:
 
 A) Reset and re-pair the affected switch
+
 B) Undo the previously establised bindings for all given clusters marked in red (on/off, scenes, level and color control) for **each** endpoint (marked geryish box).
 
 ![grafik](https://user-images.githubusercontent.com/4005212/155855362-2e3dc737-c08d-401f-88c0-e4b70a0d261a.png)
