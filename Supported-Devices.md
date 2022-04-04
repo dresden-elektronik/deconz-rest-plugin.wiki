@@ -444,6 +444,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Niko                   | 552-80699             | C, P            | [4694](../issues/4694)
 | OBLO                   | SPW35Z-D0             | C, Pva          | [3159](../issues/3159)
 | OSRAM                  | Smart+ Plug           |                 |
+| Philips                | Hue Wall Switch module  |                 |
 | Philips                | Hue Smart Plug LOM001 |                 |
 | Philips                | Hue Smart Plug LOM004 |                 |
 | Plugwise               | 160-01                | Cp              | [1167](../issues/1167)
