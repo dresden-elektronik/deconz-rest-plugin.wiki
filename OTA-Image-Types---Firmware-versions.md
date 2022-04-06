@@ -151,3 +151,13 @@ https://www.ubisys.de/en/support/firmware/
 | ubisys S2 | 0x7B03 -> 0x7b23 | Power Switch S2 | [Firmware Version 1.9.1, ubisys Zigbee Stack 2.0.13](https://www.ubisys.de/wp-content/uploads/10F2-7B03-0000-0006-0191020D-spo-fms2.ota1.zigbee) | ✅       |
 | ubisys S2-R | | Power Switch S2-R | [Firmware Version 1.9.1, ubisys Zigbee Stack 2.0.13](https://www.ubisys.de/wp-content/uploads/10F2-7B06-0000-0004-0191020D-spo-rms2.ota1.zigbee) | |
 | ubisys H10 | | Heating Regulator H10 | [Firmware Version 1.9.0, ubisys Zigbee Stack 2.1.0](https://www.ubisys.de/wp-content/uploads/10F2-7B0B-0000-0001-01900210-m7b-h10.ota1.zigbee) | |
+
+## Danfoss
+
+Manufacturer code: **0x1246**
+
+https://github.com/Koenkk/zigbee-OTA
+
+| Product Code(s)                       | Image type | Product(s)                                                                     | Observed FW Version(s)                              | OTAU via DeCONZ |
+|---------------------------------------|------------|--------------------------------------------------------------------------------|-----------------------------------------------------|-----------------|
+| 0x0100 | | Danfoss Ally | [Firmware Version 1.18.0](https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Danfoss/1246-0100-01180118.0002_(F5BFD8B8).ota) | |
