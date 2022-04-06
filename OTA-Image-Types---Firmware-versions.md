@@ -160,4 +160,4 @@ https://github.com/Koenkk/zigbee-OTA
 
 | Product Code(s)                       | Image type | Product(s)                                                                     | Observed FW Version(s)                              | OTAU via DeCONZ |
 |---------------------------------------|------------|--------------------------------------------------------------------------------|-----------------------------------------------------|-----------------|
-| Ally | 0x0100  | Danfoss Ally | [Firmware Version 1.18.0](https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Danfoss/1246-0100-01180118.0002_(F5BFD8B8).ota) | ✅ |
+| eTRV0100 | 0x0100  | Danfoss Ally | [Firmware Version 1.18.0](https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Danfoss/1246-0100-01180118.0002_(F5BFD8B8).ota) | ✅ |
