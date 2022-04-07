@@ -156,8 +156,8 @@ https://www.ubisys.de/en/support/firmware/
 
 Manufacturer code: **0x1246**
 
-https://github.com/Koenkk/zigbee-OTA
+https://www.danfoss.com/en/products/dhs/smart-heating/smart-heating/danfoss-ally/danfoss-ally-support/#tab-approvals
 
 | Product Code(s)                       | Image type | Product(s)                                                                     | Observed FW Version(s)                              | OTAU via DeCONZ |
 |---------------------------------------|------------|--------------------------------------------------------------------------------|-----------------------------------------------------|-----------------|
-| eTRV0100 | 0x0100  | Danfoss Ally | [Firmware Version 1.18.0](https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Danfoss/1246-0100-01180118.0002_(F5BFD8B8).ota) | ✅ |
+| eTRV0100 | 0x0100  | Danfoss Ally | [Firmware Version 1.18.0](https://files.danfoss.com/download/Heating/Ally/Danfoss%20Ally%20Radiator%20Thermostat%201.18%20OTA%20file%2001122021.zip) | ✅ |
