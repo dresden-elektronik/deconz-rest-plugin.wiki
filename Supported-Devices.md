@@ -382,7 +382,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Aqara Single Switch Module T1 (with neutral wire) (SSM-U01) |  | [4328](../issues/4328)
 | Xiaomi                    | Mi smart home cube                    | custom<sup>1</sup> | [138](../issues/138)
 | Xiaomi                    | Mi round smart wireless switch<br>[WXKG01LM](../wiki/Xiaomi-WXKG01LM) | 0123456 10 |
-| Xiaomi                    | Aqara H1 EU (single rocker, no neutral wire) WS-EUK01 |  |
+| Xiaomi                    | Aqara H1 EU (single rocker, no neutral wire) WS-EUK01 (lumi.switch.l1aeu1) |  |
 
 <sup>1&thinsp;</sup>  These switches use custom values for `state.buttonevent` please refer to the related GitHub issue pages for more information.
 <br><sup>2&thinsp;</sup>  Note that ZGP devices (like the Hue tap and FoH switches that harvest kinetic energy) currently don't work over the mesh network; they need to be in direct range of the coordinator.  Also note that ZGP devices aren't shown in the deCONZ GUI.
