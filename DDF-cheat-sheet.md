@@ -1,9 +1,6 @@
 # Precedence of DDF files
 
-All DDF coming with deCONZ typically reside in `/usr/share/deCONZ/devices/generic/` on a Linux system and are loaded first. However, files residing in the home directory of the user running deCONZ (e.g. `/home/deconzuser/.local/share/dresden-elektronik/deCONZ/devices`) will override the pre-packaged files to allow users to amend and keep their own files if desired.   
-As the feature is still beta, DDF are disabled by default at deconz restart for the moment.   
-
-DDF are enabled in Panels / Control. After that just select a node then right click and "Edit DDF", some of them can be pre-filled.   
+All DDF provided directly with deCONZ typically reside in `/usr/share/deCONZ/devices/generic/` on a Linux system and are loaded first. However, files residing in the home directory of the user running deCONZ (e.g. `/home/deconzuser/.local/share/dresden-elektronik/deCONZ/devices`) will override the pre-packaged files to allow users to amend and keep their own files if desired. 
 
 ## Further reading 
 
@@ -17,41 +14,67 @@ And for reminder (extract from deconz documentation [Deconz documentation](https
 ![node](https://user-images.githubusercontent.com/20152487/149975891-8a735dba-2f18-486b-8d44-2edfb773b718.png)
 
 
-# Usage of DDF editor
+# DDF Editor 101
 
 ## Items panel
-### Device (on top of the left scrollable area)
 
-![device](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/ddf_device_0.png)
+The items pane is the default view of the DDF editor and allows you to define exposure of a device via deCONZ REST API.
 
-**Status**
+![2022-04-01 21_13_18-Window](https://user-images.githubusercontent.com/4005212/162809235-833e18a9-d595-4ac0-ae12-c180797f1b80.png)
 
-When you want to make a DDF for an already supported device which doesn't have a DDF or start a new one for anything unsupported, the status is per default set to `Draft`. **This means that deCONZ does not consider it for any processing yet**. In order to put it into effect, set the status to anything else.
 
-**Sleeper**
 
-What might be important for a device in general is to know if it is a sleeper or not. Mains powered devices are not concerned by this (there might be some hybrid exceptions), but battery powered sensors.
-In order to find out, select the basic cluster for a device and double click on the number right of its name (this directly shows the available attributes in the cluster info panel). Then select attribute 0x0005 (Model Identifier), double click on its value and press, read button (not read config) and observe the dot left to the battery icon. If it doesn't blink green in about 10 seconds, reading the attribute has failed being a good indication for the device being a sleeper. To get a higher confidence, you might want to try this with some other clusters/attributes of interest.
 
-**Basic cluster Identification**
 
-Used to recognize the device, you need to use **exactly** the same value than in the basics cluster attributes table, can use drag&drop to copy values.
 
-### Device type (on top of the left scrollable area in grey)
 
-![subdevice](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/ddf_subdevice_0.png)
+### Device area (left)
 
-Need to be dragged first from the "available items" windows
+On the left-hand side, some general information regarding the associated device can be entered. Furthermore, you can see/define which light and sensor resources are created as well as the respective resource items for those. It depends if anything is shown at all for a particular device.
+Previously supported devices via legacy code should reflect the current state implementation (items available, but window title displays "untitled"), which must not necessarily be complete due to incomplete testing or insufficient information.
+Already supported devices via DDF also offer items and can be recognized as such by representing the respective JSON filename in the window title.
+Currently unsupported devices can be identified by either the respective node having a hex name (e.g. 0xA3E1) and/or just having the device item available.
 
-### Attributes (on top of the left scrollable area in purple)
+| Content | Description |
+| --- | ----------- |
+| ![grafik](https://user-images.githubusercontent.com/4005212/162811214-cb0a2e42-1ad0-4a4e-80e4-3bbc0d59b88d.png) | General, device specific information. See "Edit device area (middle)" for an overview of the associated options/fields. WIP |
+| ![grafik](https://user-images.githubusercontent.com/4005212/162812553-919617d5-d1e2-4b37-b58b-fbdb64fb118b.png) | See "Edit subdevice area (middle)" for an overview of the associated options/fields. WIP |
+| ![grafik](https://user-images.githubusercontent.com/4005212/162813058-262309b9-6360-48f8-8785-ce47ae4554c7.png) | See "Edit resource item area (middle)" for an overview of the associated options/fields. WIP |
 
-![resource_item](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/ddf_resource_item_0.png)
+### Available items area (right)
 
-Will be filled automaticaly during the device type setting, and you can add/edit/remove them.
+The right-hand side gives you a selection of all predefined light and sensor resources (colored in grey) as well as all available resource items. The aforementioned resources comprise a preselection of resource items based on experience, which should fit a device most of the time. However, selecting one and subsequently adding or removing predetermined resource items is always possible giving you a vast amount of freedom.
 
-### States (in green) and Configs (in blue).
+| Content | Description |
+| --- | ----------- |
+| ![grafik](https://user-images.githubusercontent.com/4005212/162817845-1635c2bd-54e4-4b85-8156-f617cd66aaeb.png) | States (in green) and Configs (in blue). WIP |
 
-Will be filled automaticaly, and you can add/edit/remove them, still using drag&drop.
+### Edit device area (middle)
+
+In the middle, the individual items chosen on the left side can be configured.
+
+| Field/Option | Description |
+| --- | ----------- |
+| **Status** | Available options: Draft (default), Broze, Silver, Gold<br><br>When you want to make a DDF for an already supported device which doesn't have a DDF or start a new one for any unsupported device, the status is per default set to `Draft`. **Any Draft DDFs are not considered further for any processing by deCONZ**. In order to put it into effect, set the status to anything else. However, as of now, any DDF in status `Gold` will automatically be put active upon start. `Bronze` and `Silver` status DDFs must explicitly be enabled prior to usage in the `Control` panel. Select Panels -> Control in deCONZ GUI to have the respective panel show up at the left bottom, then make your choice. |
+| **Manufacturer name** | This must be the values obtained from Attribute 0x0004 of the Basic cluster (see sleeper). You need to use **exactly** the same value and it is recommended to either copy&paste or drag&drop it. |
+| **Model ID** | This must be the values obtained from Attribute 0x0005 of the Basic cluster (see sleeper). You need to use **exactly** the same value and it is recommended to either copy&paste or drag&drop it. |
+| **Vendor** | This should represent the vendor as stated on the packaging (e.g. SilverCrest). |
+| **Product** | This should represent the product identifier as given on the packaging (e.g.) as well as the device category. Please refer to [Supported DDF devices](https://dresden-elektronik.github.io/deconz-rest-doc/devices/) for examples. |
+| **Sleeper** | What might be important for a device in general is to know if it is a sleeper or not. Mains powered devices are not concerned by this (there might be some hybrid exceptions), but battery powered sensors.<br><br>In order to find out, select the basic cluster for a device and double click on the number right of its name (this directly shows the available attributes in the cluster info panel). Then select attribute 0x0005 (Model Identifier), double click on its value and press, read button (not read config) and observe the dot left to the battery icon. If it doesn't blink green in about 10 seconds, reading the attribute has failed being a good indication for the device being a sleeper. To get a higher confidence, you might want to try this with some other clusters/attributes of interest. |
+
+### Edit subdevice area (middle)
+
+TODO
+
+| Content | Description |
+| --- | ----------- |
+| **Type** | WIP |
+| **Unique ID template** | States (in green) and Configs (in blue). WIP<br><br>![subdevice](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/ddf_subdevice_0.png) |
+
+### Edit resource item area (middle)
+
+TODO
+
 
 ### Read/write/parse functions
 
