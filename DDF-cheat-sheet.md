@@ -37,9 +37,9 @@ Currently unsupported devices can be identified by either the respective node ha
 
 | Content | Description |
 | --- | ----------- |
-| ![grafik](https://user-images.githubusercontent.com/4005212/162811214-cb0a2e42-1ad0-4a4e-80e4-3bbc0d59b88d.png) | General, device specific information. See "Edit device area (middle)" for an overview of the associated options/fields. WIP |
-| ![grafik](https://user-images.githubusercontent.com/4005212/162812553-919617d5-d1e2-4b37-b58b-fbdb64fb118b.png) | See "Edit subdevice area (middle)" for an overview of the associated options/fields. WIP |
-| ![grafik](https://user-images.githubusercontent.com/4005212/162813058-262309b9-6360-48f8-8785-ce47ae4554c7.png) | See "Edit resource item area (middle)" for an overview of the associated options/fields. WIP |
+| ![grafik](https://user-images.githubusercontent.com/4005212/162811214-cb0a2e42-1ad0-4a4e-80e4-3bbc0d59b88d.png) | General, device specific information. See [Edit device area (middle)](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/DDF-cheat-sheet#edit-device-area-middle) for an overview of the associated options/fields. |
+| ![grafik](https://user-images.githubusercontent.com/4005212/162812553-919617d5-d1e2-4b37-b58b-fbdb64fb118b.png) | This allows you to adjust the device type and the unique ID of a subdevice/resource. See [Edit subdevice area (middle)](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/DDF-cheat-sheet#edit-subdevice-area-middle) for an overview of the associated options/fields. |
+| ![grafik](https://user-images.githubusercontent.com/4005212/162813058-262309b9-6360-48f8-8785-ce47ae4554c7.png) | This allows you to to configure the individual resource items exposed via REST API. Basically, this determines what is done on reception of data and/or what is written to the device. See [Edit resource item area (middle)](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/DDF-cheat-sheet#edit-resource-item-area-middle) for an overview of the associated options/fields. |
 
 ### Available items area (right)
 
@@ -53,6 +53,8 @@ The right-hand side gives you a selection of all predefined light and sensor res
 
 In the middle, the individual items chosen on the left side can be configured.
 
+![grafik](https://user-images.githubusercontent.com/4005212/162811214-cb0a2e42-1ad0-4a4e-80e4-3bbc0d59b88d.png)
+
 | Field/Option | Description |
 | --- | ----------- |
 | **Status** | Available options: Draft (default), Broze, Silver, Gold<br><br>When you want to make a DDF for an already supported device which doesn't have a DDF or start a new one for any unsupported device, the status is per default set to `Draft`. **Any Draft DDFs are not considered further for any processing by deCONZ**. In order to put it into effect, set the status to anything else. However, as of now, any DDF in status `Gold` will automatically be put active upon start. `Bronze` and `Silver` status DDFs must explicitly be enabled prior to usage in the `Control` panel. Select Panels -> Control in deCONZ GUI to have the respective panel show up at the left bottom, then make your choice. |
@@ -64,16 +66,28 @@ In the middle, the individual items chosen on the left side can be configured.
 
 ### Edit subdevice area (middle)
 
-TODO
+In the middle, the individual items chosen on the left side can be configured.
+
+![grafik](https://user-images.githubusercontent.com/4005212/162812553-919617d5-d1e2-4b37-b58b-fbdb64fb118b.png)
 
 | Content | Description |
 | --- | ----------- |
-| **Type** | WIP |
-| **Unique ID template** | States (in green) and Configs (in blue). WIP<br><br>![subdevice](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/ddf_subdevice_0.png) |
+| **Type** | This determines the current type of a subdevices. Generally, there is a distinction between light and sensor subdevices or resources. Note that sensor resources always begin with "ZHA" whereas light resources do not (see also Available items area (right)).<br>Another characteristic worth to mention is that whatever device type a vendor has defined for an endpoint can be overwritten to what is getting chosen in the DDF. So, when the vendor chose the device type for an endpoint is "On/off light" for something which is actually a cover controller, you can just use "Window covering device" to have it appear as such in the REST API.|
+| **Unique ID template** | This is the unique identified given for a subdevice. It typically consists of the MAC address (represented by $address.ext), followed by the associated zigbee endpoint (as hex value) and optionally, for sensor resources/subdevices, the associated zigbee cluster (as hex value). In case a subdevice/resource does not occur in the REST API, it is recommended to check if the endpoint is set correctly. E.g., a value of "0xFF" is invalid and must be corrected. |
 
 ### Edit resource item area (middle)
 
-TODO
+In the middle, the individual items chosen on the left side can be configured.
+
+![grafik](https://user-images.githubusercontent.com/4005212/162813058-262309b9-6360-48f8-8785-ce47ae4554c7.png)
+
+| Content | Description |
+| --- | ----------- |
+| **Description** | A description on what the resource item is intended for or what it is supposed to represent. |
+| **Public item** | This setting determines if the selected resource item is exposed via REST API or not. This is typically set to true.<br>In some cases, this setting is not available meaning it is not supposed to be touched by the user. |
+| **Awake on receive** | This setting is important for deCONZ, as it determines if anything can be written to or read from the device. It applies for battery powered sensors and should answer the question, if the device can further interacted with if it sends anything on its own. However, it is admittedly challenging for a user and even for developers unless a zigbee sniffer is involved.<br>In some cases, this setting is not available meaning it is not supposed to be touched by the user. |
+| **Static default value** | The value entered here will be persistent, no matter what happens and therefore will not change in the REST API.<br>In some cases, this setting is not available meaning it is not supposed to be touched by the user. |
+| **Default value** | This is the value a resource item assumes, typically after the device has been paired and before any data has been received.<br>In some cases, this setting is not available meaning it is not supposed to be touched by the user. |
 
 
 ### Read/write/parse functions
