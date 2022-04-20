@@ -458,6 +458,7 @@ Plugs and in-wall switches/dimmers are exposed as light for On/Off and for dimmi
 | Samsung                | SmartThings 7A-PL-Z-J3 | C, P           | [2121](../issues/2121)
 | Samsung / Centralite   | Smart Outlet	(3200-Sgb)| Pva            | [819](../issues/819)
 | Sercomm / Telstra      | SZ-ESW01-AU Smart Plug | Cp, Pva        | [2496](../issues/2496)
+| Sinope                 | SP2610ZB In-Wall plug | Cpva            | [5962](../pull/5962)
 | Tuya / Blitzwolf       | TS0121 (SHP-13)       | C, Pva          | [2677](../issues/2677)
 | ubisys                 | Control Unit C4, C4-R | Cp, Pva         |
 | ubisys                 | Dimmer D1, D1-R <sup>1</sup> | Cp, Pva  |
