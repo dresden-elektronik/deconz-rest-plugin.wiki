@@ -61,6 +61,8 @@ Example: `/usr/bin/deCONZ --appdata=/home/deconz/`
 
 deCONZ can generate quite a lot of different debug output depending on the individual needs and requirements. This overview is intended to briefly explain what kind of information the individual switches provide and what available levels they have.
 
+**Note**: Starting with v2.5.88 debug logs can be enabled and shown directly in the deCONZ UI via **Help → Debug view** on Windows and Linux.
+
 Assuming you run a pure Raspbian with no middleware requiring or taking care of any deCONZ configuration, the switches can be used as follows:
 
 `/usr/bin/deCONZ --dbg-info=2`
@@ -69,7 +71,7 @@ To write the output to a file, simply do:
 
 `/usr/bin/deCONZ --dbg-info=2 > debug.txt`
 
-You can add multiple switches, separated by a space.
+You can add multiple switches, separated by a space. If you are using headless mode, don't forget to add -platform minimal to the command line.
 
 ### dbg-info
 Available levels: `1` or `2`
