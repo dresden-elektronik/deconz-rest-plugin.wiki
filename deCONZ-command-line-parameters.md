@@ -85,6 +85,20 @@ This switch provides elaborate information when any errors are encountered while
 
 Example: `/usr/bin/deCONZ --dbg-error=2`
 
+### dbg-ddf
+Available levels: `1`
+
+This switch provides elaborate information on DDF usage and respective item processing via JS code.
+
+Example: `/usr/bin/deCONZ --dbg-ddf=1`
+
+### dbg-dev
+Available levels: `1`
+
+This switch provides elaborate information for general/basic zigbee activities for a device using a DDF (e.g. bindings, ZDP activities, reporting configuration).
+
+Example: `/usr/bin/deCONZ --dbg-dev=1`
+
 ### dbg-aps
 Available levels: `1` or `2`
 
