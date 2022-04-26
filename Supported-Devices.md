@@ -36,6 +36,7 @@ Wired switches are reconized as light too.
 |dresden elektronik | FLS-H lp | Ballast for 12/24V Color temperature LED Stripe |
 |Enbrighten/GE | 43076 | US decora wall switch | |
 |Enbrighten/GE | 43080 | US decora dimmer wall switch | |
+|Enbrighten/GE | 45857 | US decora dimmer wall switch | #1058 Switch works, no energy monitoring |
 |eWeLink | ZB-CL01 Bulb E27 RGBCW 800lm | Color tempature light | |
 |iCasa | ICZB-IW11D | Dimmable switch module|[1124](../issues/1124)
 |IKEA TRÅDFRI | Bulb E27 opal 1000lm | Dimmable light |
