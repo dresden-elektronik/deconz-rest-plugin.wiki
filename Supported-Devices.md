@@ -231,7 +231,7 @@ Sensors are supported through one or more `/sensors` resources.  The column *Mea
 | Sonoff | SNZB-03                              | Mbl                | [2991](../issues/2991)
 | Sonoff | SNZB-04                              | Obl                | [3036](../issues/3036)
 | Swann One | Motion sensor SWO-MOS1PA          | blMp               | [4971](../issues/4971)
-| Third Reality | 3RMS16BZ |
+| Third Reality | 3RMS16BZ Motion sensor | bM |
 | Trust   | ZPIR-8000 motion sensor             | Mbl                |
 | Trust   | ZCTS-808 door/window sensor         | Obl                |
 | Tuya / Blitzwolf| Temperature and Humidity Sensor TS0201 | bHT     | [2442](../issues/2442)
