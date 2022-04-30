@@ -527,5 +527,5 @@ The following smart plugs and switches are *proposed* for integration, for detai
 The following smart plugs and switches are *proposed* for integration, for details please refer to the related GitHub issues.
 | Vendor  | Product            | Description  | Remark/Issues  
 | - | ---------------------- | --------- | -----------------
-|Hampton Bay | Fan Module | Fan | [932](../issues/932)
+|Hampton Bay | Fan Module | Fan | [932](../issues/932) Fan low/med/hi & light work. 4th "Smart Speed" mode does not.
 |Xiaomi   | Aqara smart curtain motor B1 | Window Covering | [1654](../issues/1654)
