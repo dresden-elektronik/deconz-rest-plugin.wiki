@@ -18,6 +18,11 @@ Note: The number differences between I and II series *don't* represent feature o
 
 ## ConBee II and RaspBee II (R21)
 
+* 0x26780700 Beta 2022-05-15
+  - Improve handling the case when an end-device switches parent from router to the coordinator.
+  - Improve handling of neighbor table, preventing registered end-devices not to be replaced by routers.
+  - Improve network robustness for various devices from Ikea and Osram.
+  - Fix ZCL default response handling for manufacturer specific commands.
 * 0x26720700 Stable 2021-08-20
   - Fix invalid ZDP Parent Announce responses (relevant for IKEA routers)
 * 0x26710700 Stable 2021-08-18
