@@ -43,10 +43,10 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26400500.bin.GCF`
 
     ConBee II  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26720700.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26780700.bin.GCF`
 
     RaspBee II  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26720700.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26780700.bin.GCF`
 
 3. Flash deCONZ firmware. 
 
@@ -58,13 +58,13 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `sudo GCFFlasher_internal -t 60 -f deCONZ_Rpi_0x26400500.bin.GCF`
 
     RaspBee II   
-    `sudo GCFFlasher_internal -t 60 -f deCONZ_RaspBeeII_0x26720700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -f deCONZ_RaspBeeII_0x26780700.bin.GCF`
 
     ConBee  
     `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26400500.bin.GCF`
 
     ConBee II  
-    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26720700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
 
     You may run GCFFlasher with the additional parameter `-x 3` for verbose logging. In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
@@ -95,7 +95,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_Rpi_0x26400500.bin.GCF`
 
     ConBee II  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26720700.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26780700.bin.GCF`
 
 3. Flash deCONZ firmware. Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
 
@@ -105,7 +105,7 @@ This method cannot be used for the Home-Assistant add-on and no current workarou
     `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26400500.bin.GCF`
     
     ConBee II  
-    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26720700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
 
 4. [Optional] Update the deCONZ package as well.
 
@@ -150,7 +150,7 @@ Path             | Vendor | Product | Serial     | Type
 ```bash
 GCFFlasher -d COMX -t 60 -f Y
 ```
-Example: `GCFFlasher -d COM3 -t 60 -f deCONZ_ConBeeII_0x26720700.bin.GCF`
+Example: `GCFFlasher -d COM3 -t 60 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
 
 7. Output in Windows if flashing is successful
 ```txt
@@ -209,7 +209,7 @@ Path             | Vendor | Product | Serial     | Type
     `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_Rpi_0x26400500.bin.GCF`
 
     ConBee II  
-    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26720700.bin.GCF`
+    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26780700.bin.GCF`
 
 10. Output in Windows if flashing is successful
 ```txt
