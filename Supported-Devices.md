@@ -37,7 +37,7 @@ Wired switches are reconized as light too.
 |Enbrighten/GE | 43076 | US decora wall switch | |
 |Enbrighten/GE | 43080 | US decora dimmer wall switch | |
 |Enbrighten/GE | 45857 | US decora dimmer wall switch | [1058](https://github.com/dresden-elektronik/deconz-rest-plugin/issues/1058) Switch works same as 43080, but no energy monitoring |
-|eWeLink | ZB-CL01 Bulb E27 RGBCW 800lm | Color tempature light | |
+|eWeLink | ZB-CL01 Bulb E27 RGBCW 800lm | Color temperature light | |
 |GLEDOPTO | GL-C-007 | RGBW LED light strip controller | |
 |GLEDOPTO | GL-C-008P | 5 in 1 Mini LED light strip controller | |
 |iCasa | ICZB-IW11D | Dimmable switch module|[1124](../issues/1124)
@@ -101,6 +101,7 @@ Wired switches are reconized as light too.
 |SONOFF | BASICZBR3 | Zigbee on/off controller|[1950](../issues/1950)
 |SONOFF | S31 Lite zb | Smart Plug |
 |Sunricher | Micro Smart Dimmer | Dimmable light | [2829](../issues/2829)
+|Unbranded | E27 18W ZigBee LED bulb RGB | RGB+Warm+Cool Light| Often sold on eBay, but good quality/colors |
 |Usee Link/Tuya| TS0115 | Smart Power Strip 4 outlet / 1 USB bank | US/EU/UK/Brazil versions available. |
 |Xiaomi| ZNLDP12LM | Color temperature light | [1057](../issues/1057), [3442 (no Color Temperature in a Scene)](../issues/3442)
 |Yagusmart | TS0011 | No Neutral Wire Required. | |
