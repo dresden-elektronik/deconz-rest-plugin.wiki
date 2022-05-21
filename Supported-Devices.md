@@ -38,6 +38,8 @@ Wired switches are reconized as light too.
 |Enbrighten/GE | 43080 | US decora dimmer wall switch | |
 |Enbrighten/GE | 45857 | US decora dimmer wall switch | [1058](https://github.com/dresden-elektronik/deconz-rest-plugin/issues/1058) Switch works same as 43080, but no energy monitoring |
 |eWeLink | ZB-CL01 Bulb E27 RGBCW 800lm | Color tempature light | |
+|GLEDOPTO | GL-C-007 | RGBW LED light strip controller | |
+|GLEDOPTO | GL-C-008P | 5 in 1 Mini LED light strip controller | |
 |iCasa | ICZB-IW11D | Dimmable switch module|[1124](../issues/1124)
 |IKEA TRÅDFRI | Bulb E27 opal 1000lm | Dimmable light |
 |IKEA TRÅDFRI | Bulb E27 WS clear 806lm | Color temperature light |
