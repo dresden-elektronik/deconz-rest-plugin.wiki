@@ -36,6 +36,7 @@ Wired switches are reconized as light too.
 |dresden elektronik | FLS-H lp | Ballast for 12/24V Color temperature LED Stripe |
 |Enbrighten/GE | 43076 | US decora wall switch | |
 |Enbrighten/GE | 43080 | US decora dimmer wall switch | |
+|Enbrighten/GE | 43113 | US decora dimmer wall switch | |
 |Enbrighten/GE | 45857 | US decora dimmer wall switch | [1058](https://github.com/dresden-elektronik/deconz-rest-plugin/issues/1058) Switch works same as 43080, but no energy monitoring |
 |eWeLink | ZB-CL01 Bulb E27 RGBCW 800lm | Color temperature light | |
 |GLEDOPTO | GL-C-007 | RGBW LED light strip controller | |
