@@ -161,3 +161,8 @@ https://www.danfoss.com/en/products/dhs/smart-heating/smart-heating/danfoss-ally
 | Product Code(s)                       | Image type | Product(s)                                                                     | Observed FW Version(s)                              | OTAU via DeCONZ |
 |---------------------------------------|------------|--------------------------------------------------------------------------------|-----------------------------------------------------|-----------------|
 | eTRV0100 | 0x0100  | Danfoss Ally | [Firmware Version 1.18.0](https://files.danfoss.com/download/Heating/Ally/Danfoss%20Ally%20Radiator%20Thermostat%201.18%20OTA%20file%2001122021.zip) | ✅ |
+
+
+## Eurotronic
+
+https://github.com/EUROTRONIC-Technology/Spirit-ZigBee/releases
