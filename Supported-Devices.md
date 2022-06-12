@@ -50,6 +50,7 @@ Wired switches are reconized as light too.
 |IKEA TRÅDFRI | Bulb E27 WS opal 1000lm | Color temperature light |
 |IKEA TRÅDFRI | Bulb E27 CWS opal 806lm | Color light |
 |IKEA TRÅDFRI | Bulb E27 CWS opal 980lm | Color light |
+|IKEA TRÅDFRI | Bulb E14 CWS opal 470lm | Color light |
 |IKEA TRÅDFRI | Bulb E14 WS opal 400lm | Color temperature light |
 |IKEA TRÅDFRI | Bulb E12 W op/ch 400lm |  |
 |IKEA TRÅDFRI | Spot GU10 WS 400lm | Color temperature light |
