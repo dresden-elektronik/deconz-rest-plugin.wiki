@@ -4,7 +4,7 @@ Here are some things to try:
 
 ## SQLite not getting unlocked due to corruption
 
-It's possible for the main SQLite database to get into a permanently locked state, but not in a way that'd prevent deConz from starting up.
+It's possible for the main SQLite database to get into a permanently locked state, but not in a way that'd prevent deCONZ from starting up.
 
 Issue might be caused by corruption, seen most commonly if the filesystem is not completely POSIX-compliant (eg. CIFS mounts or risky mount flags).
 
@@ -21,7 +21,7 @@ And / or `zll.db` last file modification timestamp is old (meaning that changes 
 ### Fix 1
 Recreate the main database file by rerunning the SQL statements dumped from the locked database.
 
-1. Make sure deConz isn't running.
+1. Make sure deCONZ isn't running.
 
 2. Open terminal and `cd` to the folder containing `zll.db`. 
     
@@ -31,8 +31,8 @@ Run
     mv zll.db zll.bkp.db
     mv zll-recreated.db zll.db
 
-3. Start deConz.
-4. Try making a change and rebooting deConz. 
+3. Start deCONZ.
+4. Try making a change and rebooting deCONZ. 
 
 ### Fix 2 specific to CIFS mounts
 
