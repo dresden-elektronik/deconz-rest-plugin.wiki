@@ -355,7 +355,7 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Osram / LEDVANCE          | Lightify / Smart+ Switch mini         | 123 |[2917](../issues/2917)|
 | Philips                   | Hue Dimmer Switch<br>On, Up, Down, Off | <br>0123, 0123, 0123, 0123 |
 | Philips                   | Hue Smart Button                      | 0123 |
-| Philips                   | Hue Tap<sup>2</sup>                   | custom<sup>1</sup> |
+| Philips                   | Hue Tap                               | custom<sup>1</sup> |
 | RGBgenie                  | ZB-5001                               |     | [1256](../issues/1256)
 | RGBgenie                  | ZB-5121                               |     | [2732](../issues/2732)
 | ubisys                    | Control Unit C4, C4-R                 | 123, 123, 123, 123 |
@@ -395,7 +395,6 @@ Switches are supported as one or more `/sensors` resources of type ZHASwitch (or
 | Xiaomi                    | Aqara H1 EU (single rocker, no neutral wire) WS-EUK01 (lumi.switch.l1aeu1) |  |
 
 <sup>1&thinsp;</sup>  These switches use custom values for `state.buttonevent` please refer to the related GitHub issue pages for more information.
-<br><sup>2&thinsp;</sup>  Note that ZGP devices (like the Hue tap and FoH switches that harvest kinetic energy) currently don't work over the mesh network; they need to be in direct range of the coordinator.  Also note that ZGP devices aren't shown in the deCONZ GUI.
 
 ### Unsupported Switches
 
