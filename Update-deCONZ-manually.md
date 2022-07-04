@@ -231,3 +231,8 @@ Wait 10 seconds until application starts
 
 You get this message when the files **GCFFlasher.exe** and **GCFFlasherCommandline.bat** are missing from the folder where you opened the command prompt. Perform step 4 again to resolve the issue.
 
+### Other methods
+
+There is a method using the serial number, if others recommanded method realy don't work :   
+- Use `GCFflasher -l` to get the serial number   
+- Use `GCFFlasher -d COM7 -f ../firmware/deCONZ_ConBeeII_0x26780700.bin.GCF -sn serial_number`
