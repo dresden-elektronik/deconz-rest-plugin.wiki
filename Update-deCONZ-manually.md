@@ -16,6 +16,8 @@ As this question came up recently, this one should come in handy for some people
 * Debian ~~Jessie~~, ~~Stretch~~, Buster and Bullseye
 * Windows 7, 10 and 11
 
+**Please make also sure you've read the [FAQ](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Update-deCONZ-manually#faq) in case flashing doesn't succeed.**
+
 ## Update in Docker
 If you are using *deconz-community/deconz-docker* deCONZ Docker image the steps in this guide won't work.  
 Please refer to the following guide, which describes how to update the firmware inside Docker.
@@ -230,6 +232,10 @@ Wait 10 seconds until application starts
 ![image](https://user-images.githubusercontent.com/20448157/153686477-a67ece7d-cf19-4fae-af1d-6ace105c4c54.png)
 
 You get this message when the files **GCFFlasher.exe** and **GCFFlasherCommandline.bat** are missing from the folder where you opened the command prompt. Perform step 4 again to resolve the issue.
+
+#### What if Conbee II still refuses to flash
+
+There might be occasions where the stick still refuses to flash. In that case, issue the command to flash, make sure you you've selected the correct device on your system for the `-d` parameter and also ensure to use `-t 60 -x 3`. **Remove the stick prior to issuing the flash command and put it back in roughly 10 seconds after the command has been executed.** That typically gets the flash process going.
 
 ### Other methods
 
