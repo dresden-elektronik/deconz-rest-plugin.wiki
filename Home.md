@@ -16,6 +16,7 @@ Welcome to the deconz-rest-plugin wiki!
 - [Supported Devices](Supported-Devices)
 - [Source Routing](Source-Routing)
 - [Update deCONZ manually](Update-deCONZ-manually)
+- [Building GCFFlasher](Building-GCFFlasher)
 - [Firmware Changelog](Firmware-Changelog)
 - [Zigbee Error Codes in the Log](Zigbee-Error-Codes-in-the-Log)
 - [Compiling the REST plugin for device specific testing](Compiling-the-REST-plugin-for-device-specific-testing)
