@@ -8,6 +8,7 @@ Welcome to the deconz-rest-plugin wiki!
 - [Enable core dumps on Raspbian](Enable-core-dumps-on-Raspbian)
 - [How to read Clusters](How-to-read-Clusters)
 - [How to change DDF mode/Levels](How-to-change-DDF-modes-and-enable-or-disable-DDF-levels)
+- [How to submit a DDF to the codebase](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/How-to-create-a-pull-request-to-submit-a-new-Device-Description-File)
 - [Hue API Compatibility](Hue-API-Compatibility)
 - [Network lost issues](Network-lost-issues)
 - [Network lost and configuration restore does not help](Network-lost-and-configuration-restore-does-not-help)
