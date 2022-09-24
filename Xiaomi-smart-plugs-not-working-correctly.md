@@ -1,4 +1,6 @@
-This applies for Xiaomi smart plugs ZNCZ04LM (lumi.plug.mmeu01) and SP-EUC01 (lumi.plug.maeu01). Both should look like this from a deCONZ GUI perspective:
+This applies for Xiaomi smart plugs ZNCZ04LM (lumi.plug.mmeu01) and SP-EUC01 (lumi.plug.maeu01). It is mandatory that RaspBee/ConBee I fw 0x26400500 (or higher) or RaspBee/ConBeeII fw 0x266f0700 (or higher) is installed.
+
+Both should look like this from a deCONZ GUI perspective:
 
 ![grafik](https://user-images.githubusercontent.com/4005212/192047220-afac610d-f814-41bc-8a7d-7f2f9ce90908.png)
 
