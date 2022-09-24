@@ -24,7 +24,9 @@ Please refer to the following guide, which describes how to update the firmware 
 
 https://github.com/deconz-community/deconz-docker#updating-conbeeraspbee-firmware
 
-This method cannot be used for the Home-Assistant add-on and no current workaround is known. This also includes the button in Phoscon App within the addon.
+This method can also be used for Home Assistant OS users. Stop the deCONZ add-on in HA and use the 'SSH & Web Terminal' add-on.
+In the terminal you can install the above mentioned docker container and use the same steps to flash you firmware. After flashing you may remove that docker container again. More info: https://community.home-assistant.io/t/how-to-update-conbee-ii-on-hassio-with-deconz-phoscon-integration/402826/12
+
 
 ## Update in Raspbian
 
