@@ -6,6 +6,7 @@ Indicates interference issues when displayed very often. It is issued when a mes
 Causes:
 * Using a ConBee II without an USB extension cable.
 * USB 3.0 interference, using a USB 3.0 disk near to a ConBee II. This has a dramatic effect to 2.4 GHz radios when in close proximity.  See [Intel’s white paper](https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/usb3-frequency-interference-papers.pdf).
+* Interference with on board antennas close to the Raspbee II. In this case disabling of WiFi is highly recomended (see https://www.raspberrypi.com/documentation/computers/config_txt.html using the overlay_prefix _dtoverlay=disable-wifi_).
 * Overlapping Zigbee and WiFi channels.
   Learn more about it in [Zigbee and WiFi interference](https://community.home-assistant.io/t/zigbee-conbee-and-wifi-interference/112945/7)
 
