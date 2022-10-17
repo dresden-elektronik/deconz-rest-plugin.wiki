@@ -26,3 +26,4 @@ This page collects community reports for device support. A report here is just t
 | ------- | ------------------ | ------------ | -------------
 | tuya | QS-Zigbee-S04-2C-LN | 2 Gang Zigbee Switch Module [aliexpress](http://aliexpress.com/wholesale?SearchText=2+Gang+Zigbee+Switch+Module) | reported manufacturer Heiman, product TS0003, discovered as 2 'light' in phoscon, works as 2 'switch' in HA
 | Merten |MEG1971-3005 |  Wiser Relais-Schalter ready2use System M in Wall switch | reported as Schneider Electric 1GANG/SWITCH/1,  for pairing see:  https://github.com/dresden-elektronik/deconz-rest-plugin/issues/1615#issuecomment-713817648
+| SILVERCREST/Lidl | HG06338 | [3 sockets with 4 USB ports](https://www.lidl.de/p/silvercrest-steckerleiste-zigbee-smart-home/p100335221) | Working out of the Box
