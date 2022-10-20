@@ -22,9 +22,9 @@ Example: `/usr/bin/deCONZ --dev=/dev/ttyAMA0 --auto-connect=1`
 
 ### platform minimal
 In case you want to start headless, use this parameter.  In case you want to have access to deCONZ' GUI, just leave this parameter out.
+Note: This parameter has only one dash `-`.
 
-
-Example: `/usr/bin/deCONZ --platform minimal --auto-connect=1`
+Example: `/usr/bin/deCONZ -platform minimal --auto-connect=1`
 
 ### http-listen=\<listen interface IP>
 Pin deCONZ to the network interface specified through the provided IP address. By default (so if not explicitly provided), this is set to `0.0.0.0` to listen on any interface. This applies for the webserver as well as the websocket notifications.
