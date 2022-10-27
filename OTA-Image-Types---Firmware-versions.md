@@ -141,7 +141,7 @@ https://www.ubisys.de/en/support/firmware/
 
 | Product Code(s)                       | Image type | Product(s)                                                                     | Observed FW Version(s)                              | OTAU via DeCONZ |
 |---------------------------------------|------------|--------------------------------------------------------------------------------|-----------------------------------------------------|-----------------|
-| ubisys C4 | | Control Unit C4 | [Firmware Version 1.9.3, ubisys Zigbee Stack 2.2.1](https://www.ubisys.de/wp-content/uploads/10F2-7B29-0000-0004-01930221-spo-fmi4.ota.zigbee) | |
+| ubisys C4 | 0x7b29 -> 0x7b39| Control Unit C4 | [Firmware Version 1.9.3, ubisys Zigbee Stack 2.2.1](https://www.ubisys.de/wp-content/uploads/10F2-7B29-0000-0004-01930221-spo-fmi4.ota.zigbee) |1.9.4 ✅ |
 | ubisys D1 | | Universal Dimmer D1 | [Firmware Version 1.9.3, ubisys Zigbee Stack 2.0.14](https://www.ubisys.de/wp-content/uploads/10F2-7B21-0000-0006-0193020E-spo-fmd.ota.zigbee) | |
 | ubisys D1-R | | Universal Dimmer D1-R | [Firmware Version 1.9.4, ubisys Zigbee Stack 2.0.14](https://www.ubisys.de/wp-content/uploads/10F2-7B28-0000-0004-0194020E-spo-rmd.ota.zigbee) | |
 | ubisys J1 | | Shutter Control J1 | [Firmware Version 1.9.1, ubisys Zigbee Stack 2.0.13](https://www.ubisys.de/wp-content/uploads/10F2-7B04-0000-0007-0191020D-spo-fmsh.ota1.zigbee) | |
@@ -151,7 +151,7 @@ https://www.ubisys.de/en/support/firmware/
 | ubisys S1 | | Power Switch S1 | [Firmware Version 1.9.2, ubisys Zigbee Stack 2.0.13 (Hardware Revision >= 2)](https://www.ubisys.de/wp-content/uploads/10F2-7B02-0002-0007-0192020D-spo-fms.ota1.zigbee) | |
 | ubisys S1-R | | Power Switch S1-R | [Firmware Version 1.9.1, ubisys Zigbee Stack 2.0.13](https://www.ubisys.de/wp-content/uploads/10F2-7B05-0000-0004-0191020D-spo-rms.ota1.zigbee) | |
 | ubisys S2 | 0x7B03 -> 0x7b23 | Power Switch S2 | [Firmware Version 1.9.1, ubisys Zigbee Stack 2.0.13](https://www.ubisys.de/wp-content/uploads/10F2-7B03-0000-0006-0191020D-spo-fms2.ota1.zigbee) | 1.9.2 ✅ -> 2.0.0 ✅        |
-| ubisys S2-R | | Power Switch S2-R | [Firmware Version 1.9.1, ubisys Zigbee Stack 2.0.13](https://www.ubisys.de/wp-content/uploads/10F2-7B06-0000-0004-0191020D-spo-rms2.ota1.zigbee) |  1.9.2 ✅ -> 2.0.0 ✅ |
+| ubisys S2-R / BEGA 71 022 | 0x7b26 -> 0x7b36| Power Switch S2-R | [Firmware Version 1.9.1, ubisys Zigbee Stack 2.0.13](https://www.ubisys.de/wp-content/uploads/10F2-7B06-0000-0004-0191020D-spo-rms2.ota1.zigbee) |  1.9.2 ✅ -> 2.0.0 ✅ |
 | ubisys H10 | | Heating Regulator H10 | [Firmware Version 1.9.0, ubisys Zigbee Stack 2.1.0](https://www.ubisys.de/wp-content/uploads/10F2-7B0B-0000-0001-01900210-m7b-h10.ota1.zigbee) | |
 | ubisys LD6 | | Lighting Driver LD6 | [Firmware Version 1.0.1, ubisys Zigbee Stack 3.0.0](https://www.ubisys.de/wp-content/uploads/10F2-7B2C-0000-0001-01010300-ld6.ota.zigbee) | |
 | ubisys H1  | | Heating Regulator H1  | [Firmware Version 1.1.12, ubisys Zigbee Stack 3.0.0](https://www.ubisys.de/wp-content/uploads/10F2-7B0D-0000-0001-011C0300-m7b-h1.ota.zigbee) | |
