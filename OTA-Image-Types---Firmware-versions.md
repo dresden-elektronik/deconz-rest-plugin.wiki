@@ -141,7 +141,7 @@ https://www.ubisys.de/en/support/firmware/
 
 | Product Code(s)                       | Image type | Product(s)                                                                     | Observed FW Version(s)                              | OTAU via DeCONZ |
 |---------------------------------------|------------|--------------------------------------------------------------------------------|-----------------------------------------------------|-----------------|
-| ubisys C4 | 0x7b29 -> 0x7b39| Control Unit C4 | [Firmware Version 1.9.3, ubisys Zigbee Stack 2.2.1](https://www.ubisys.de/wp-content/uploads/10F2-7B29-0000-0004-01930221-spo-fmi4.ota.zigbee) |1.9.4 ✅ |
+| ubisys C4 | 0x7b29 -> 0x7b39| Control Unit C4 | [Firmware Version 1.9.3, ubisys Zigbee Stack 2.2.1](https://www.ubisys.de/wp-content/uploads/10F2-7B29-0000-0004-01930221-spo-fmi4.ota.zigbee) |1.9.4 ✅ -> 2.0.0 ✅ |
 | ubisys D1 | | Universal Dimmer D1 | [Firmware Version 1.9.3, ubisys Zigbee Stack 2.0.14](https://www.ubisys.de/wp-content/uploads/10F2-7B21-0000-0006-0193020E-spo-fmd.ota.zigbee) | |
 | ubisys D1-R | | Universal Dimmer D1-R | [Firmware Version 1.9.4, ubisys Zigbee Stack 2.0.14](https://www.ubisys.de/wp-content/uploads/10F2-7B28-0000-0004-0194020E-spo-rmd.ota.zigbee) | |
 | ubisys J1 | | Shutter Control J1 | [Firmware Version 1.9.1, ubisys Zigbee Stack 2.0.13](https://www.ubisys.de/wp-content/uploads/10F2-7B04-0000-0007-0191020D-spo-fmsh.ota1.zigbee) | |
