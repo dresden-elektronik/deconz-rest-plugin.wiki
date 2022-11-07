@@ -79,6 +79,7 @@ Wired switches are reconized as light too.
 |LIDL (Livarno Lux) | HG06492B CT Light (E14) |   |
 |LIDL (Livarno Lux) | HG06106B RGB Light (E14) |   |
 |LIDL (Livarno Lux) | HG06104A LED Light Strip |   |
+|LIDL (SilverCrest) | HG06337 Smart Plug |   |
 |Müller Licht tint | Dimming Retro 470 lm E27 | Dimmable light |
 |Müller Licht tint | White 806 lm  E27 | Color temperature light |
 |Müller Licht tint | Dimming 806 lm E27 | Dimmable light |
