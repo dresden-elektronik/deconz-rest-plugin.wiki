@@ -14,8 +14,8 @@ Given the environment presented in the screenshot above, we can read the followi
 LQI value meanings:
 
 - 255 excellent
-- - 200 good
+- \- 200 good
 - 130 flaky but can work
-- - < 100 problematic
+- \- < 100 problematic
 
 
