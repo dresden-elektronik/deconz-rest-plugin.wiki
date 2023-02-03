@@ -1,6 +1,7 @@
 #### Thermostat.   
 You can find more information to reconize devices here : https://github.com/zigpy/zigpy/discussions/653   
-Not all devices listed here are supported by deconz.
+
+_**Not all devices listed here are supported by deconz.**_
 
 | Manufacturer Name | Model Id | Manufacturer | Product | Use Tuya Cluster
 | - | ---------------------- | ------ | --------------|---|
