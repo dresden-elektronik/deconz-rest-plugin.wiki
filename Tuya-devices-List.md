@@ -91,7 +91,7 @@ _**Not all devices listed here are supported by deconz.**_
 | _TZ3000_arfwfgoa | TS0043 | | | 
 | _TZ3000_rrjR1Q0u | TS0043 | | 3 gangs |
 | _TZ3000_e98krvvk | TS0043 | | 3 gangs |
-| _TZ3000_w3c7ouru | TS0043 | MOES | 3 gangs |
+| _TZ3000_w3c7ouru | TS0043 | MOES | YSR-ZSW |
 
 
 #### Other. 
@@ -100,6 +100,6 @@ _**Not all devices listed here are supported by deconz.**_
 | - | ---------------------- | ------ | --------------|---|
 | _TZE200_d0yu2xgi | TS0601 | Tuya | Tuya siren | x
 | _TYST11_d0yu2xgi | 0yu2xgi | Tuya | Tuya siren | x
-| _TZE200_ztc6ggyl | TS0601 | Tuya | Human presence sensor | x
-| _TZE204_ztc6ggyl | TS0601 | Tuya | Human presence sensor | x
+| _TZE200_ztc6ggyl | TS0601 | Tuya | Human presence sensor ZY-M100-S| x
+| _TZE204_ztc6ggyl | TS0601 | Tuya | Human presence sensor ZY-M100 | x
 
