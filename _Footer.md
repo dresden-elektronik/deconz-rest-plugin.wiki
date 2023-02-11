@@ -1,1 +1,1 @@
-[Home](Home)
+[Home]_**Not all devices listed here are supported by deconz.**_(Home)
