@@ -93,7 +93,8 @@ _**Not all devices listed here are supported by deconz.**_
 | _TZ3000_rrjR1Q0u | TS0043 | | 3 gangs |
 | _TZ3000_e98krvvk | TS0043 | | 3 gangs |
 | _TZ3000_w3c7ouru | TS0043 | MOES | YSR-ZSW |
-
+| _TZ3000_ygvf9xzp | TS0044 | Tuya | 4 buttons remote |
+| _TZ3000_ee8nrt2l | TS0044 | Loratap | 4 buttons remote |
 
 #### Other. 
 
