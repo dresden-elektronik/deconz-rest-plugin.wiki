@@ -3,8 +3,8 @@ You can find more information to reconize devices here : https://github.com/zigp
 
 _**Not all devices listed here are supported by deconz.**_
 
-| Manufacturer Name | Model Id | Manufacturer | Product | Use Tuya Cluster
-| - | ---------------------- | ------ | --------------|---|
+| Manufacturer Name | Model Id | Manufacturer | Product | Use Tuya Cluster | Need Tuya "Magic" Sequence|
+| - | ---------------------- | ------ | --------------|---|---|
 | _TYST11_zuhszj9s | uhszj9s | HiHome | WZB-TRVL Thermostat | x
 | _TYST11_KGbxAXL2 | GbxAXL2 | Saswell | SEA801-ZIGBEE TRV | x
 | _TYST11_c88teujp | 88teujp | Saswell | SEA801-ZIGBEE TRV | x
@@ -59,8 +59,8 @@ _**Not all devices listed here are supported by deconz.**_
 
 #### Wired switch.   
 
-| Manufacturer Name | Model Id | Manufacturer | Product | Use tuya cluster
-| - | ---------------------- | ------ | --------------|---|
+| Manufacturer Name | Model Id | Manufacturer | Product | Use tuya cluster|Need Tuya "Magic" Sequence|
+| - | ---------------------- | ------ | --------------|---|--|
 | _TZE200_nkjintbl | TS0601 | Tuya/Moe | | x
 | _TZE200_dhdstcqc | TS0601 | Lerlink/Lonsonho/Zemismart | X711A/X712A/X713A | x
 | _TZE200_wunufsil | TS0601 | Tuya/Moe | | x
@@ -72,11 +72,12 @@ _**Not all devices listed here are supported by deconz.**_
 | _TZE200_ebwgzdqq | TS0601 | Larkkey | (dimmer) ZSTY-SM-1DMZG-EU | x
 | _TZE200_9i9dt8is | TS0601 | Earda/Tuya | (dimmer) EDM-1ZAA-EU | x
 | _TZE200_dfxkcots | TS0601 | Earda/Tuya | (dimmer) EDM-1ZAA-EU | x
+| _TZ3000_e98krvvk | TS0012 | BSEED | 2 way switch |  |X |
 
 #### Battery switches.   
 
-| Manufacturer Name | Model Id | Manufacturer | Product | Use tuya cluster
-| - | ---------------------- | ------ | --------------|---|
+| Manufacturer Name | Model Id | Manufacturer | Product | Use tuya cluster |Need Tuya "Magic" Sequence|
+| - | ---------------------- | ------ | --------------|---|--|
 | _TZ3000_bi6lpsew | TS0043 | | 3 gangs | 
 | _TZ3400_keyjhapk | TS0042 | | 2 gangs | 
 | _TYZB02_key8kk7r | TS0043 | | | 
@@ -96,10 +97,15 @@ _**Not all devices listed here are supported by deconz.**_
 
 #### Other. 
 
-| Manufacturer Name | Model Id | Manufacturer | Product | Use tuya cluster
-| - | ---------------------- | ------ | --------------|---|
+| Manufacturer Name | Model Id | Manufacturer | Product | Use tuya cluster | Need Tuya "Magic" Sequence|
+| - | ---------------------- | ------ | --------------|---|---|
 | _TZE200_d0yu2xgi | TS0601 | Tuya | Tuya siren | x
 | _TYST11_d0yu2xgi | 0yu2xgi | Tuya | Tuya siren | x
 | _TZE200_ztc6ggyl | TS0601 | Tuya | Human presence sensor ZY-M100-S| x
 | _TZE204_ztc6ggyl | TS0601 | Tuya | Human presence sensor ZY-M100 | x
+| _TZE200_v6ossqfy | TS0601 | Aubess | mmWave 2.4GHz radar | x
+| _TZE200_mx6u6l4y | TS0601 | Tuya | mmWave 2.4GHz radar | x
+| _TZE200_0u3bj3rc | TS0601 | Tuya | mmWave 2.4GHz radar | x
+| _TZ3000_cfnprab5 | TS011F | UseeLink | Powerbar SM-SO306-U | x | x|
+
 
