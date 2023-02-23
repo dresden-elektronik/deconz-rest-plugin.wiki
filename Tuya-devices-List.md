@@ -74,7 +74,7 @@ _**Not all devices listed here are supported by deconz.**_
 | _TZE200_dfxkcots | TS0601 | Earda/Tuya | (dimmer) EDM-1ZAA-EU | x
 | _TZ3000_e98krvvk | TS0012 | BSEED | 2 way switch |  |X |
 
-#### Battery switches.   
+#### Battery switches/remotes.   
 
 | Manufacturer Name | Model Id | Manufacturer | Product | Use tuya cluster |Need Tuya "Magic" Sequence|
 | - | ---------------------- | ------ | --------------|---|--|
