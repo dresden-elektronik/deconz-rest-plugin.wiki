@@ -1,5 +1,6 @@
 #### Thermostat.   
-You can find more information to reconize devices here : https://github.com/zigpy/zigpy/discussions/653   
+You can find more information to reconize devices here : https://github.com/zigpy/zigpy/discussions/653  
+You can find more information on how to add Tuya _magic_ sequence in DDF here : https://forum.phoscon.de/t/including-standard-tuya-magic-spell-sequence-during-joining/2916
 
 _**Not all devices listed here are supported by deconz.**_
 
