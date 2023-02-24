@@ -108,6 +108,8 @@ _**Not all devices listed here are supported by deconz.**_
 | _TZE200_mx6u6l4y | TS0601 | Tuya | mmWave 2.4GHz radar | x
 | _TZE200_0u3bj3rc | TS0601 | Tuya | mmWave 2.4GHz radar | x
 | _TZ3000_cfnprab5 | TS011F | UseeLink | Powerbar SM-SO306-U | x | x|
+| _TZ3000_vzopcetz | TS011F | LIDL/Silvercrest | Powerstrip HG06338 | x | x|
+| _TZ3000_lobwwnmqz | TS011F | LIDL/Silvercrest | Powerstrip HG06338 | x | x|
 | _TZ3000_dksbtrzs | TS011F | Lonsonho | 16A plug |  | |
  
 
