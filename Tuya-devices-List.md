@@ -102,7 +102,7 @@ _**Not all devices listed here are supported by deconz.**_
 | Manufacturer Name | Model Id | Manufacturer | Product | Use tuya cluster | Need Tuya "Magic" Sequence|
 | - | ---------------------- | ------ | --------------|---|---|
 | _TZE200_d0yu2xgi | TS0601 | Tuya | Tuya siren | x
-| _TYST11_d0yu2xgi | 0yu2xgi | Tuya | Tuya siren | x
+| _TYST11_d0yu2xgi | 0yu2xgi | Neo | Tuya siren | x
 | _TZE200_ztc6ggyl | TS0601 | Tuya | Human presence sensor ZY-M100-S| x
 | _TZE204_ztc6ggyl | TS0601 | Tuya | Human presence sensor ZY-M100 | x
 | _TZE200_v6ossqfy | TS0601 | Aubess | mmWave 2.4GHz radar | x
