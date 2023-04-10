@@ -171,3 +171,7 @@ https://www.danfoss.com/en/products/dhs/smart-heating/smart-heating/danfoss-ally
 ## Eurotronic
 
 https://github.com/EUROTRONIC-Technology/Spirit-ZigBee/releases
+
+## Salus / Computime
+
+https://eu.salusconnect.io/demo/default/status/firmware?timestamp=0
