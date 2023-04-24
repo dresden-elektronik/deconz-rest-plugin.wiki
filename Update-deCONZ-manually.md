@@ -79,7 +79,7 @@ In the terminal you can install the above mentioned docker container and use the
     `wget -O deconz-latest.deb https://deconz.dresden-elektronik.de/raspbian/stable/deconz-latest.deb` (Latest Stable Version)<br>
     `sudo dpkg -i deconz-latest-beta.deb` or `sudo dpkg -i deconz-latest.deb`
 
-5. [Optional] Check if deCONZ II still uses the desired port and will start after a reboot of the Pi
+5. [Optional] Check if ConBee II still uses the desired port and will start after a reboot of the Pi
 
     `sudo nano /lib/systemd/system/deconz.service`<br>
     Check existing of following line (minimal and port at your desire)<br>
