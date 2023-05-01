@@ -16,7 +16,7 @@ If the new device is not listed under *Supported Devices* or no GitHub issue exi
 
 * Clusters of the node, by clicking the right node circle
 * Node Info Panel
-* Basic cluster's attributes as shown in the *Cluster Info Panel*, with the data returned by read. **Please note that at least "Manufacturer Name" and "Model Identifier" must be populated with data (therefore, must not be empty), otherwise that information will not be usable**. For battery powered devices, after pressing read it is required to wake-up the device by pressing a button or any other means of interaction.
+* Basic cluster's attributes as shown in the *Cluster Info Panel*, with the data returned by read. **Please note that at least "Manufacturer Name" and "Model Identifier" must be populated with data (therefore, must not be empty), otherwise that information will not be usable**. For battery powered devices, after pressing read it is required to wake-up the device by pressing a button or any other means of interaction. [Info on how to read clusters](How-to-read-Clusters)
 * Further clusters (if available) including Simple Metering, Electrical Measurement, Power Configuration, Thermostat, etc. You can typically spare indentify, alarms, device temperature, on/off. **Again, please ensure data has been read prior to taking any screenshots**.
 
 In the following, you find examples of appropriate screenshots:
