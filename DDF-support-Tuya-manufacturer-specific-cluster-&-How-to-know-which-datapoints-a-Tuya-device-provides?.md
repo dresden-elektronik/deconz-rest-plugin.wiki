@@ -16,7 +16,7 @@ Example: MoesGo Smart Dimmer Module (_TZE200_e3oitdyu): [PR #5869](https://githu
 >           16-bit bitmap  0x19
 >           32-bit bitmap  0x1b
 
-In C++ code the write function is best used by the `StateChange` class, as this function does for REST-API `PUT /lights/<id>/state` endpoint when settings `{"on": bool, "bri": number}`. This has the benefit that if commands didn't workout they are repeated automatically. ... more on that soon in the updated docs.
+In C++ code the write function is best used by the `StateChange` class, as this function does for REST-API `PUT /lights/<id>/state` endpoint when settings `{"on": bool, "bri": number}`. This has the benefit that if commands didn't workout they are repeated automatically. 
 
 3. The `read` function is special and _must_ only be specified on one item (here `state/on`). It doesn't actually read a single value but **triggers the Tuya device to report all datapoint**s.
 
