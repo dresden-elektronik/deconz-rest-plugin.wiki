@@ -1,5 +1,5 @@
 # DDF support Tuya manufacturer specific cluster
-Using a specific `tuya` function, we can `read`, `parse` and `write` from/to Tuya manufacturer specific cluster (**0xEF00**) using a Data Description File (DDF : [See DDF-cheat-sheet](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/DDF-cheat-sheet))
+Using a specific `tuya` function, we can `read`, `parse` and `write` from/to Tuya manufacturer specific cluster (**0xEF00**) using a Device Description File (DDF : [See DDF-cheat-sheet](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/DDF-cheat-sheet))
 
 Example: MoesGo Smart Dimmer Module (_TZE200_e3oitdyu): [PR #5869](https://github.com/dresden-elektronik/deconz-rest-plugin/pull/5869)
 
