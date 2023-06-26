@@ -16,6 +16,14 @@ And for reminder (extract from deconz documentation [Deconz documentation](https
 
 # DDF Editor 101
 
+## How to access DDF editor
+
+As simple as that: Select a node in deCONZ GUI with a left-click (**this is important**). Then right-click on the node to bring up the context menu as below, now select _Edit DDF_.
+
+![grafik](https://github.com/dresden-elektronik/deconz-rest-plugin/assets/4005212/9b92012f-7989-4a74-90ec-542a26e246b6)
+
+
+
 ## Items panel
 
 The items pane is the default view of the DDF editor and allows you to define exposure of a device via deCONZ REST API.
