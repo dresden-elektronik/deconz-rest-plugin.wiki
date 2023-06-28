@@ -89,7 +89,7 @@ Manufacturer code: **0x1135**
 | Product Code(s) | Image type | Product(s)  | Observed FW Version(s) | OTAU via DeCONZ |
 |-----------------|------------|-------------|------------------------|-----------------|
 |Phoscon Hive   | 0x0101     | Phoscon Hive| [0x0020001B](https://deconz.dresden-elektronik.de/otau/1135-0101-0020001B-Hive.zigbee) | ✅              |
-|Phoscon Kobold   | 0x0100     | Phoscon Kobold | [0xF090002A](https://deconz.dresden-elektronik.de/otau/1135-0100-F090002A-Kobold.zigbee) | ✅              |
+|Phoscon Kobold   | 0x0100     | Phoscon Kobold | [0xF090002A](https://deconz.dresden-elektronik.de/otau/1135-0100-1000002A-Kobold.zigbee) | ✅              |
 | FLS-PP3         | 0x0000     | FLS-PP lp   | [0x201000F5](https://deconz.dresden-elektronik.de/otau/1135-0000-201000F5-FLS-PP3_RGBW_16Mhz.zigbee)             | ✅              |
 | FLS-A lp         | 0x0004     | FLS-A lp   | [0x201000E9](https://deconz.dresden-elektronik.de/otau/1135-0004-201000E9-FLS-A2_MD.zigbee)             | ✅              |
 | Lighting Switch  | 0x0005     | Lighting Switch | [0x0202001C](https://deconz.dresden-elektronik.de/otau/1135-0005-0202001C-JUTA.zigbee)             | ✅              |
