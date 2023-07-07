@@ -5,6 +5,7 @@ Welcome to the deconz-rest-plugin wiki!
 - [Debugging 101](Debugging-101)
 - [deCONZ for Dummies](deCONZ-for-Dummies)
 - [deCONZ debug flags/parameters](deCONZ-debug-flags)
+- [deCONZ on macOS](deCONZ-on-macOS)
 - [Enable core dumps on Raspbian](Enable-core-dumps-on-Raspbian)
 - [How to read Clusters](How-to-read-Clusters)
 - [How to change DDF mode/Levels](How-to-change-DDF-modes-and-enable-or-disable-DDF-levels)
