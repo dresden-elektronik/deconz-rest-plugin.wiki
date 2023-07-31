@@ -1,6 +1,6 @@
 ## Installation
 
-The deCONZ application on macOS can be downloaded from https://deconz.dresden-elektronik.de/macos/.test.
+The deCONZ application on macOS can be downloaded from https://deconz.dresden-elektronik.de/macos.
 For now there's only an Intel version, but it works on Apple Silicon through Rosetta.
 The zip-file contains an `app` bundle, which is installed by moving it to `/Applications`
 
