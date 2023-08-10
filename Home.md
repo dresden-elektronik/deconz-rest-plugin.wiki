@@ -1,16 +1,19 @@
 Welcome to the deconz-rest-plugin wiki!
 
 - [Backup & Restore](Backup-&-Restore)
-- [DDF cheat sheet](DDF-cheat-sheet)
-- [DDF support Tuya manufacturer specific cluster](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/DDF-support-Tuya-manufacturer-specific-cluster-&-How-to-know-which-datapoints-a-Tuya-device-provides%3F)
 - [Debugging 101](Debugging-101)
 - [deCONZ for Dummies](deCONZ-for-Dummies)
 - [deCONZ debug flags/parameters](deCONZ-debug-flags)
+- DDF:
+   - [DDF cheat sheet](DDF-cheat-sheet)
+   - [How to change DDF mode/Levels](How-to-change-DDF-modes-and-enable-or-disable-DDF-levels)
+   - [How to submit a DDF to the codebase](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/How-to-create-a-pull-request-to-submit-a-new-Device-Description-File)
+   - [DDF support Tuya manufacturer specific cluster](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/DDF-support-Tuya-manufacturer-specific-cluster-&-How-to-know-which-datapoints-a-Tuya-device-provides%3F)
+
 - [deCONZ on macOS](deCONZ-on-macOS)
 - [Enable core dumps on Raspbian](Enable-core-dumps-on-Raspbian)
 - [How to read Clusters](How-to-read-Clusters)
-- [How to change DDF mode/Levels](How-to-change-DDF-modes-and-enable-or-disable-DDF-levels)
-- [How to submit a DDF to the codebase](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/How-to-create-a-pull-request-to-submit-a-new-Device-Description-File)
+
 - [Hue API Compatibility](Hue-API-Compatibility)
 - [Network lost issues](Network-lost-issues)
 - [Network lost and configuration restore does not help](Network-lost-and-configuration-restore-does-not-help)
