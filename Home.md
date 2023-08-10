@@ -2,7 +2,7 @@ Welcome to the deconz-rest-plugin wiki!
 
 - [Backup & Restore](Backup-&-Restore)
 - [DDF cheat sheet](DDF-cheat-sheet)
-- [DDF support Tuya manufacturer specific cluster] (DDF-support-Tuya-manufacturer-specific-cluster-&-How-to-know-which-datapoints-a-Tuya-device-provides%3F)
+- [DDF support Tuya manufacturer specific cluster](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/DDF-support-Tuya-manufacturer-specific-cluster-&-How-to-know-which-datapoints-a-Tuya-device-provides%3F)
 - [Debugging 101](Debugging-101)
 - [deCONZ for Dummies](deCONZ-for-Dummies)
 - [deCONZ debug flags/parameters](deCONZ-debug-flags)
