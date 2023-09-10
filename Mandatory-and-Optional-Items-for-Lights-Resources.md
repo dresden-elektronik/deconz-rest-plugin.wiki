@@ -28,12 +28,12 @@ Item | Zigbee | OF | Dim | CT | C | EC |  Notes
 `color/gradient/pixel_count` | 0xFC03/0x0030* | - | - | - | - | o | Gradient lights.<br>Use `static` to correct where needed.
 `color/gradient/pixel_length`| 0xFC03/0x0031* | - | - | - | - | o | Gradient lights.<br>Use `static` to correct where needed.
 `color/gradient/styles` | 0xFC03/0x0013*| - | - | - | - | o | Gradient lights.<br>Use `static` to correct where needed.
-`color/xy/blue/x`| 0x0300/0x003A<br>0x0300/0x0019 | - | - | M | - | M | Use `static` to correct where needed.
-`color/xy/blue/y`| 0x0300/0x003B<br>0x0300/0x001A | - | - | M | - | M | Use `static` to correct where needed.
-`color/xy/green/x`| 0x0300/0x0036<br>0x0300/0x0015 | - | - | M | - | M | Use `static` to correct where needed.
-`color/xy/green/y`| 0x0300/0x0037<br>0x0300/0x0016 | - | - | M | - | M | Use `static` to correct where needed.
-`color/xy/red/x`| 0x0300/0x0032<br>0x0300/0x0011 | - | - | M | - | M | Use `static` to correct where needed.
-`color/xy/red/y`| 0x0300/0x0033<br>0x0300/0x0012 | - | - | M | - | M | Use `static` to correct where needed.
+`color/xy/blue/x`| 0x0300/0x003A<br>0x0300/0x0019 | - | - | - | M | M | Use `static` to correct where needed.
+`color/xy/blue/y`| 0x0300/0x003B<br>0x0300/0x001A | - | - | - | M | M | Use `static` to correct where needed.
+`color/xy/green/x`| 0x0300/0x0036<br>0x0300/0x0015 | - | - | - | M | M | Use `static` to correct where needed.
+`color/xy/green/y`| 0x0300/0x0037<br>0x0300/0x0016 | - | - | - | M | M | Use `static` to correct where needed.
+`color/xy/red/x`| 0x0300/0x0032<br>0x0300/0x0011 | - | - | - | M | M | Use `static` to correct where needed.
+`color/xy/red/y`| 0x0300/0x0033<br>0x0300/0x0012 | - | - | - | M | M | Use `static` to correct where needed.
 `groups/not_supported` | 0x0004 | o | o | o | o | o | Light does not support _Groups_.
 `on/off_with_effect` | 0x0006 | o | o | o | o | o | Light supports _Off with Effect_.
 `transition_block` | 0x0008<br>0x0300 | - | - | o | o | o | Light does not honour other command during transition.<br>IKEA firmware bug.
