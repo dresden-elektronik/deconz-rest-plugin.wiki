@@ -67,8 +67,8 @@ Item | Zigbee | OF | Dim | CT | C | EC |  Notes
 `y` | 0x0300/0x0004 | - | - | - | o | o | Mandatory when color capabilities include `xy`.
 `effect` | 0x0300/0x4002 | - | - | o | o | o | Mandatory when color capabilities include `effect` or when light supports dynamic effects.
 `gradient` | - | - | - | - | - | o | Gradient lights.
-`hue` | 0x0300/0x4000<br>0x0300/0x0000 | - | - | o | - | o | Mandatory when color capabilities include `hs`.
-`sat` | 0x0300/0x0001 | - | - | o | - | o | Mandatory when color capabilities include `hs`.
+`hue` | 0x0300/0x4000<br>0x0300/0x0000 | - | - | - | o | o | Mandatory when color capabilities include `hs`.
+`sat` | 0x0300/0x0001 | - | - | - | o | o | Mandatory when color capabilities include `hs`.
 
 ### Top-Level Items
 Item | Zigbee | OF | Dim | CT | C | EC |  Notes
