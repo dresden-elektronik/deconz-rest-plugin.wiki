@@ -7,7 +7,6 @@ Dim | _Dimmable Light_
 CT | _Colour Temperature Light_
 C | _Color Light_
 EC | _Enhanced Color Light_
-This page gives an overview of the man
 
 Note that _Color Dimmable Light_ should be mapped to _Colour Temperature Light_, _Color Light_, or _Enhanced Color Light_, depending on the colour capabilities of the light.
 
