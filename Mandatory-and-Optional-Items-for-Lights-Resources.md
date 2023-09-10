@@ -19,7 +19,7 @@ Item | Zigbee | OF | Dim | CT | C | EC |  Notes
 `bri/min_dim_level`   | 0x0008/0x0003* | - | o | o | o | o | Hue lights.
 `bri/move_with_onoff`  | 0x0008       | o | o | o | o | o | _Move to Level (with On/Off)_ turns light on and off.<br>This will turn the light on smoothly.
 `color/capabilities`   | 0x0300/0x400A  | - | - | M | M | M | Use `static` to correct where needed.
-`color/ct/computes_xy` | 0x0300       | - | - | - | - | M | Light updates _Current X_ and _Current Y_ when changing colour temperature.
+`color/ct/computes_xy` | 0x0300       | - | - | - | - | o | Light updates _Current X_ and _Current Y_ when changing colour temperature.
 `color/ct/max`         | 0x0300/0x400A  | - | - | M | - | M | Use `static` to correct where needed.
 `color/ct/min`         | 0x0300/0x400B  | - | - | M | - | M | Use `static` to correct where needed.
 `color/effects`        | 0x0300       | - | - | o | o | o | Include when light supports dynamic effects.<br>The actual values are defined in the C++ code.
