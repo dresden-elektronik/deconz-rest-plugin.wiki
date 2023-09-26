@@ -4,13 +4,14 @@ This page provides guideline to get new devices integrated and supported in the 
 
 ## Check Supported Devices
 
-The first step should be checking if the device is already supported or in in investigation. The [Supported Devices](Supported-Devices) Wiki page provides information on already integrated devices and links to GitHub issues for ongoing device integration.
+The first step should be checking if the device is already supported or support is currently being worked on. 
+Please refer to the [list of DDF supported devices](https://dresden-elektronik.github.io/deconz-rest-doc/devices/) as well as the [list of legacy supported devices](Supported-Devices). The latter is a Wiki page of this repository and provides information on already integrated devices and links to GitHub issues for respective device integration. Also, it is not a bad idea to take a peak at the currently open PRs.
 
-If the the device is listed and links to GitHub issues are present please use the *existing* issues for requests, comments and discussion. 
+If there's already an open issue for your device, please feel free to contribute as necessary. In case any issue got closed on missing feedback or information, we're more than happy to re-open as appropriate.
 
 ## Create New Device Request
 
-If the new device is not listed under *Supported Devices* or no GitHub issue exits a new issue should be created, with the information as described below.
+If the new device is not listed under *the sources mentioned above* or no GitHub issue exits, a new issue should be created with the information as described below. Please do take note that the form to create an issue already provides useful guidance on what is expected and how to obtain that information. Additionally, please refer to the below.
 
 ### Required screenshots
 
@@ -29,13 +30,13 @@ Screenshot of the *Node Info Panel*
 
 ![Screenshot of nodes info panel](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/img/dev_integration_1.png?raw=true)
 
-Note to include a screenshot in a GitHub issue just copy it to clipboard and paste it in the GitHub issue editor.
+**Note**: To include a screenshot in a GitHub, issue just copy it to clipboard and paste it in the GitHub issue editor.
 
 ### Debug Output (optional upon request)
 
-Debug prints provide further more detailed data on send and received commands. To enable verbose logging start deCONZ on the command line as follows:
+Debug prints provide further more detailed data on send and received commands. To enable verbose logging, start deCONZ on the command line as follows:
 
-    $ deCONZ --dbg-info=1 --dbg-aps=1 --dbg-zcl=1 --dbg-zdp=1 --http-port=80
+    $ deCONZ --dbg-info=2 --dbg-error=2 --dbg-aps=1
 
 
 
