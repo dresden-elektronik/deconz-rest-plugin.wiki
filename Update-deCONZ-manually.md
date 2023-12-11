@@ -8,7 +8,7 @@ As this question came up recently, this one should come in handy for some people
 * [Update in Windows](#update-in-windows)
 
 ### Supported platforms
-* RaspBee, RaspBee II, ConBee and ConBee II
+* RaspBee, RaspBee II, ConBee, ConBee II and ConBee III
 * Raspbian ~~Jessie~~, ~~Stretch~~ Buster and Bullseye
 * ~~Ubuntu 16.04 LTS 64-Bit PC (AMD64)~~
 * Ubuntu 18.04 LTS 64-Bit PC (AMD64)
@@ -49,6 +49,10 @@ In the terminal you can install the above mentioned docker container and use the
     ConBee II  
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26780700.bin.GCF`
 
+
+    ConBee III  
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeIII_0x264e0900.bin.GCF`
+
     RaspBee II  
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26780700.bin.GCF`
 
@@ -68,7 +72,10 @@ In the terminal you can install the above mentioned docker container and use the
     `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26400500.bin.GCF`
 
     ConBee II  
-    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
+    `GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
+
+    ConBee III  
+    `GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_ConBeeIII_0x264e0900.bin.GCF`
 
     You may run GCFFlasher with the additional parameter `-x 3` for verbose logging. In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
@@ -107,6 +114,9 @@ In the terminal you can install the above mentioned docker container and use the
     ConBee II  
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26780700.bin.GCF`
 
+    ConBee III  
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeIII_0x264e0900.bin.GCF`
+
 3. Flash deCONZ firmware. Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
 
     Before starting the update, stop ModemManager: `sudo systemctl stop ModemManager`.
@@ -115,12 +125,15 @@ In the terminal you can install the above mentioned docker container and use the
     `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26400500.bin.GCF`
     
     ConBee II  
-    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
+    `GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
+
+    ConBee III  
+    `GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_ConBeeIII_0x264e0900.bin.GCF`
 
 4. [Optional] Update the deCONZ package as well.
 
-    `wget https://deconz.dresden-elektronik.de/ubuntu/stable/deconz-2.14.01-qt5.deb`<br>
-    `sudo dpkg -i deconz-2.14.01-qt5.deb`
+    `wget https://deconz.dresden-elektronik.de/ubuntu/stable/deconz-2.23.02-qt5.deb`<br>
+    `sudo dpkg -i deconz-2.23.02-qt5.deb`
 
 5. Start deCONZ again.<br>
 
@@ -145,7 +158,7 @@ Are you performing the update from a system, where you also have the deCONZ soft
    - In Windows Explorer <kbd>Shift</kbd>+<kbd>Right Click</kbd> in a free area of the folder and select "Open command window here" from the context menu. In new versions of Windows 10, select "Open PowerShell window here" - if using Powershell, you will need to add a `.\` before every command.
 **Make sure to run the PowerShell or CMD window as Administrator!**
 
-4. Plug the ConBee or ConBee II in and wait 10 seconds
+4. Plug the ConBee, ConBee II or ConBee III in and wait 10 seconds
 
 5. List all available devices and their COM ports with: `GCFFlasher -l`
 ```txt
@@ -220,6 +233,9 @@ Path             | Vendor | Product | Serial     | Type
 
     ConBee II  
     `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26780700.bin.GCF`
+
+    ConBee III  
+    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeIII_0x264e0900.bin.GCF`
 
 10. Output in Windows if flashing is successful
 ```txt
