@@ -3,7 +3,8 @@
 
 `Lights              ` `/lights  - Filtered out devices from other categories.`
 
-`Plugs               ` `/lights  - Type containing the string "plug" e.g. Smart plug, On/Off plug-in unit or included`                                        `Phoscon App whitelist.`
+`Plugs               ` `/lights  - Type containing the string "plug" e.g. Smart plug, On/Off plug-in unit or included`
+                       `Phoscon App whitelist.`
 
 `Blinds              ` `/lights  - Type "Window covering controller" or "Window covering device" or included in Phoscon App whitelist.`
 
