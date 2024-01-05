@@ -25,7 +25,7 @@ Note that deCONZ needs to have permissions to access the serial port.
 On Raspbian buster, the user running deCONZ needs to be member of the `dialout` group.
 
 Note that the device firmware is **not** open source.
-Also note the device firmware version, 0x26xx0500 (for Raspbee and ConBee) or 0x26xx0700 (for ConBee II and RaspBee II), versus the deCONZ version: 2.05.xx.
+Also note the device firmware version, 0x26xx0500 (for Raspbee and ConBee), 0x26xx0700 (for ConBee II and RaspBee II), or 0x26xx0900 (for ConBee III) versus the deCONZ version: 2.05.xx.
 The device firmware is updated by the `GCFFlasher_internal` programme.
 Type `GCFFlasher_internal -h` for help.
 The latest released firmware is published on [dresden-elektronik.de](http://deconz.dresden-elektronik.de/deconz-firmware/?C=M;O=A).
