@@ -53,7 +53,6 @@ The header files for this interface do contain in-line documentation.
 These are installed to `/usr/include/deconz` by the `deconz-dev` package.
 
 To use a plugin that isn't included in the deCONZ distribution, or to use a developer version of a plugin, you need to compile it yourself.
-Compiling plugins is supported on Linux systems only.
 See the [instructions](https://github.com/dresden-elektronik/deconz-rest-plugin/blob/master/BUILDING.md) of the REST API plugin.
 
 ## Phoscon
