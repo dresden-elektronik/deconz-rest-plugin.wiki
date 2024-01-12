@@ -19,7 +19,7 @@ Note: The number differences between I, II and III series *don't* represent feat
 
 ## ConBee III (Silabs)
 
-* 0x264f0900 Stable 2024-01-12
+* 0x264f0900 Beta 2024-01-12
   -  Changed default application watchdog timeout to 10 minutes.
   -  Gecko SDK bump version from 4.3.0 to 4.3.2.
   -  Support application based Source Routing.
