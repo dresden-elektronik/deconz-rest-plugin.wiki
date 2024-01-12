@@ -6,6 +6,7 @@ Firmware files can be found in https://deconz.dresden-elektronik.de/deconz-firmw
 
 |Device      | Version
 |------------| -----------------
+|ConBee III   | 0x264e0900
 |ConBee II   | 0x26780700
 |RaspBee II  | 0x26780700
 
@@ -14,7 +15,24 @@ Firmware files can be found in https://deconz.dresden-elektronik.de/deconz-firmw
 |ConBee I    | 0x26400500
 |RaspBee I   | 0x26400500
 
-Note: The number differences between I and II series *don't* represent feature or bugfix equality as there are different underlying Zigbee stacks in use.
+Note: The number differences between I, II and III series *don't* represent feature or bug fix equality as there are different underlying Zigbee stacks in use.
+
+## ConBee III (Silabs)
+
+* 0x264f0900 Stable 2024-01-12
+  -  Changed default application watchdog timeout to 10 minutes.
+  -  Gecko SDK bump version from 4.3.0 to 4.3.2.
+  -  Support application based Source Routing.
+  -  Enable ZDP Indications.
+  -  Add configurable ZDP response handling by host app.
+* 0x264e0900 Stable 2023-12-08
+  - Fix wrong handling of network keys containing a zero byte.
+  - Fix serial protocol handling of commands for reset and parameter read/writes and others.
+  - Enable error codes on data indication requests when none are pending (ZHA).
+  - Implement serial protocol update neighbor command.
+  - New command to factory reset via UART (cmdId: 0x23, magicPayload: 0xDEC0C0DE)
+* 0x26450900 Stable 2023-11-15
+  - Initial shipping firmware.
 
 ## ConBee II and RaspBee II (R21)
 
