@@ -6,7 +6,7 @@ Firmware files can be found in https://deconz.dresden-elektronik.de/deconz-firmw
 
 |Device      | Version
 |------------| -----------------
-|ConBee III   | 0x264e0900
+|ConBee III  | 0x26500900
 |ConBee II   | 0x26780700
 |RaspBee II  | 0x26780700
 
@@ -18,6 +18,17 @@ Firmware files can be found in https://deconz.dresden-elektronik.de/deconz-firmw
 Note: The number differences between I, II and III series *don't* represent feature or bug fix equality as there are different underlying Zigbee stacks in use.
 
 ## ConBee III (Silabs)
+
+**Important:** Before flashing new firmware always make sure to create a backup in the Phoscon App. If after an firmware update settings network problems arise, please refer to [Wiki: Network Lost Issues](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Network-lost-issues) for instructions how to restore previous network configuration settings.
+
+* 0x26500900 Stable 2024-02-07
+  - Fixed multiple issues related to joining via a non Coordinator Parent
+  - Implemented Security Device Address Cache for correct Link-Key distribution
+  - Fixed configurable ZDP response handling by Host-App being active all the time
+  - Fixed a issue where sometimes the APS-Ack Flag was not handled correctly
+  - Added safeguards to ensure Joining and Rejoining with the default Trust-Center Link-Key is allowed
+  - Devices that announce themself now allways get send the current Trust-Center Link-Key
+  - Fixed the corrupt add_neighbour response in the deCONZ Protocol Handler
 
 * 0x264f0900 Beta 2024-01-12
   -  Changed default application watchdog timeout to 10 minutes.
