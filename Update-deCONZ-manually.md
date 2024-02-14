@@ -9,11 +9,11 @@ As this question came up recently, this one should come in handy for some people
 
 ### Supported platforms
 * RaspBee, RaspBee II, ConBee, ConBee II and ConBee III
-* Raspbian ~~Jessie~~, ~~Stretch~~ Buster and Bullseye
+* Raspbian ~~Jessie~~, ~~Stretch~~ Buster, Bullseye and Bookworm
 * ~~Ubuntu 16.04 LTS 64-Bit PC (AMD64)~~
 * Ubuntu 18.04 LTS 64-Bit PC (AMD64)
 * Ubuntu 20.04 LTS 64-Bit PC (AMD64)
-* Debian ~~Jessie~~, ~~Stretch~~, Buster and Bullseye
+* Debian ~~Jessie~~, ~~Stretch~~, Buster, Bullseye and Bookworm
 * Windows 7, 10 and 11
 
 **Please make also sure you've read the [FAQ](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Update-deCONZ-manually#faq) in case flashing doesn't succeed.**
@@ -30,12 +30,6 @@ In the terminal you can install the above mentioned docker container and use the
 
 ## Update in Raspbian
 
-**Important** On Raspberry Pi 4B with a RaspBee you need to update the WiringPi package manually to version 2.52, otherwise the update will fail.
-
-    cd /tmp
-    wget https://project-downloads.drogon.net/wiringpi-latest.deb
-    sudo dpkg -i wiringpi-latest.deb
-
 1. Login to your machine and stop the deCONZ service.
 
     `sudo systemctl stop deconz` (Headless version), or<br>
@@ -51,7 +45,7 @@ In the terminal you can install the above mentioned docker container and use the
 
 
     ConBee III  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeIII_0x264e0900.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeIII_0x26500900.bin.GCF`
 
     RaspBee II  
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26780700.bin.GCF`
@@ -75,7 +69,7 @@ In the terminal you can install the above mentioned docker container and use the
     `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
 
     ConBee III  
-    `sudo GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_ConBeeIII_0x264e0900.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_ConBeeIII_0x26500900.bin.GCF`
 
     You may run GCFFlasher with the additional parameter `-x 3` for verbose logging. In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
@@ -115,7 +109,7 @@ In the terminal you can install the above mentioned docker container and use the
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26780700.bin.GCF`
 
     ConBee III  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeIII_0x264e0900.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeIII_0x26500900.bin.GCF`
 
 3. Flash deCONZ firmware. Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
 
@@ -128,12 +122,12 @@ In the terminal you can install the above mentioned docker container and use the
     `GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
 
     ConBee III  
-    `GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_ConBeeIII_0x264e0900.bin.GCF`
+    `GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_ConBeeIII_0x26500900.bin.GCF`
 
 4. [Optional] Update the deCONZ package as well.
 
-    `wget https://deconz.dresden-elektronik.de/ubuntu/stable/deconz-2.23.02-qt5.deb`<br>
-    `sudo dpkg -i deconz-2.23.02-qt5.deb`
+    `wget https://deconz.dresden-elektronik.de/ubuntu/stable/deconz-2.25.3-qt5.deb`<br>
+    `sudo dpkg -i deconz-2.25.3-qt5.deb`
 
 5. Start deCONZ again.<br>
 
@@ -161,11 +155,11 @@ Are you performing the update from a system, where you also have the deCONZ soft
 4. Plug the ConBee, ConBee II or ConBee III in and wait 10 seconds
 
 5. List all available devices and their COM ports with: `GCFFlasher -l`
-```txt
-GCFFlasher V3_10 (c) dresden elektronik ingenieurtechnik gmbh
-Path             | Vendor | Product | Serial     | Type
------------------+--------+---------+------------+-------
-\\.\COM7         | 0x1CF1 | 0x0030  | DE214xxxx  | ConBee II
+```raw
+GCFFlasher.exe -l
+Path              | Serial      | Type
+------------------+-------------+---------------
+COM8              | DE1948474   | ConBee II
 ```
   **Do not proceed, if there is no ConBee Stick listed here!**
 
@@ -173,18 +167,21 @@ Path             | Vendor | Product | Serial     | Type
 ```bash
 GCFFlasher -d COMX -t 60 -f Y
 ```
-Example: `GCFFlasher -d COM3 -t 60 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
+Example: `GCFFlasher -d COM8 -t 60 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
 
 7. Output in Windows if flashing is successful
-```txt
-GCFFlasher V3_17 (c) dresden elektronik ingenieurtechnik gmbh
-Reboot device COM7 (ConBee II)
-deCONZ firmware version 266f0700
-action: update firmware after 7166 ms
-flashing 164373 bytes: |==============================|
-verify: .
-SUCCESS
-Wait 10 seconds until application starts
+```raw
+read file success: deCONZ_ConBeeII_0x26780700.bin.GCF (163244 bytes)
+flash firmware
+connect \\.\COM8, baudrate 115200
+command reset timeout
+connect \\.\COM8, baudrate 115200
+query bootloader id V1
+bootloader detected (60)
+bootloader synced: unlock! READY
+ 100% uploading #############################################################
+done, wait validation...
+firmware successful written
 ```
 
 ### Update on a system where deCONZ is already installed
@@ -218,11 +215,11 @@ Wait 10 seconds until application starts
 7. Plug the ConBee or ConBee II in again and wait 10 seconds
 
 8. List all available devices and their COM ports with: `GCFFlasher -l`
-```txt
-GCFFlasher V3_10 (c) dresden elektronik ingenieurtechnik gmbh
-Path             | Vendor | Product | Serial     | Type
------------------+--------+---------+------------+-------
-\\.\COM7         | 0x1CF1 | 0x0030  | DE214xxxx  | ConBee II
+```raw
+GCFFlasher.exe -l
+Path              | Serial      | Type
+------------------+-------------+---------------
+COM8              | DE1948474   | ConBee II
 ```
   **Do not proceed, if there is no ConBee Stick listed here!**
 
@@ -238,15 +235,18 @@ Path             | Vendor | Product | Serial     | Type
     `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeIII_0x264e0900.bin.GCF`
 
 10. Output in Windows if flashing is successful
-```txt
-GCFFlasher V3_17 (c) dresden elektronik ingenieurtechnik gmbh
-Reboot device COM7 (ConBee II)
-deCONZ firmware version 266f0700
-action: update firmware after 7166 ms
-flashing 164373 bytes: |==============================|
-verify: .
-SUCCESS
-Wait 10 seconds until application starts
+```raw
+read file success: deCONZ_ConBeeII_0x26780700.bin.GCF (163244 bytes)
+flash firmware
+connect \\.\COM8, baudrate 115200
+command reset timeout
+connect \\.\COM8, baudrate 115200
+query bootloader id V1
+bootloader detected (60)
+bootloader synced: unlock! READY
+ 100% uploading #############################################################
+done, wait validation...
+firmware successful written
 ```
 
 ### FAQ
@@ -257,7 +257,7 @@ Wait 10 seconds until application starts
 
 You get this message when the files **GCFFlasher.exe** and **GCFFlasherCommandline.bat** are missing from the folder where you opened the command prompt. Perform step 4 again to resolve the issue.
 
-#### What if Conbee II still refuses to flash
+#### What if ConBee (all Versions) still refuses to flash
 
 There might be occasions where the stick still refuses to flash. In that case, issue the command to flash, make sure you you've selected the correct device on your system for the `-d` parameter and also ensure to use `-t 60 -x 3`. **Remove the stick prior to issuing the flash command and put it back in roughly 10 seconds after the command has been executed.** That typically gets the flash process going.
 
