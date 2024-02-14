@@ -1,6 +1,14 @@
-As this question came up recently, this one should come in handy for some people having trouble to update deCONZ and the firmware via Phoscon App.
 
-**Warning: It is strongly advised to use a native installation of one of the update methods. Virtual Machines _may_ work but are not supported, using a VM while trying to update firmware is on your own risk.**
+### IMPORTANT
+In case flashing doesn't succeed or causes any Zigbee network troubles afterwards, please refer to the [FAQ](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Update-deCONZ-manually#faq) section.
+
+**Backup first:** Before flashing new firmware always make sure to create a backup, see [Phoscon App Settings Documentation](https://phoscon.de/en/app/doc#settings-en).
+
+**Warning:** It is strongly advised to use a native installation of one of the update methods. Virtual Machines _may_ work but are not supported, using a VM while trying to update firmware is on your own risk.
+
+------------------------------------
+
+### Guides
 
 * [Update in Docker](#update-in-docker)
 * [Update in Raspbian](#update-in-raspbian)
@@ -15,8 +23,6 @@ As this question came up recently, this one should come in handy for some people
 * Ubuntu 20.04 LTS 64-Bit PC (AMD64)
 * Debian ~~Jessie~~, ~~Stretch~~, Buster, Bullseye and Bookworm
 * Windows 7, 10 and 11
-
-**Please make also sure you've read the [FAQ](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Update-deCONZ-manually#faq) in case flashing doesn't succeed.**
 
 ## Update in Docker
 If you are using *deconz-community/deconz-docker* deCONZ Docker image the steps in this guide won't work.  
@@ -251,7 +257,13 @@ firmware successful written
 
 ### FAQ
 
-#### `The term './GCFFlasher' is not recognized as the name of ...`
+#### Network lost after firmware update
+
+If after an firmware update settings network problems arise, please refer to [Wiki: Network Lost Issues](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Network-lost-issues) for instructions how to restore previous network configuration settings.
+
+#### Can't start GCFFlasher on Windows
+
+`The term './GCFFlasher' is not recognized as the name of ...`
 
 ![image](https://user-images.githubusercontent.com/20448157/153686477-a67ece7d-cf19-4fae-af1d-6ace105c4c54.png)
 
@@ -259,7 +271,13 @@ You get this message when the files **GCFFlasher.exe** and **GCFFlasherCommandli
 
 #### What if ConBee (all Versions) still refuses to flash
 
-There might be occasions where the stick still refuses to flash. In that case, issue the command to flash, make sure you you've selected the correct device on your system for the `-d` parameter and also ensure to use `-t 60 -x 3`. **Remove the stick prior to issuing the flash command and put it back in roughly 10 seconds after the command has been executed.** That typically gets the flash process going.
+There might be occasions where the stick still refuses to flash. In that case:
+
+* Unplug the ConBee and wait 10 seconds
+* Issue the command to flash, make sure you you've selected the correct device on your system for the `-d` parameter and also ensure to use `-t 60 -x 3`
+* Attach the ConBee again
+
+That typically gets the flash process going.
 
 ### Other methods
 
