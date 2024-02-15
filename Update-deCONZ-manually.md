@@ -63,13 +63,13 @@ In the terminal you can install the above mentioned docker container and use the
     Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
 
     RaspBee  
-    `sudo GCFFlasher_internal -t 60 -f deCONZ_Rpi_0x26400500.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/serial0 -f deCONZ_Rpi_0x26400500.bin.GCF`
 
     RaspBee II   
-    `sudo GCFFlasher_internal -t 60 -f deCONZ_RaspBeeII_0x26780700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/serial0 -f deCONZ_RaspBeeII_0x26780700.bin.GCF`
 
     ConBee  
-    `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26400500.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_Rpi_0x26400500.bin.GCF`
 
     ConBee II  
     `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
@@ -122,7 +122,7 @@ In the terminal you can install the above mentioned docker container and use the
     Before starting the update, stop ModemManager: `sudo systemctl stop ModemManager`.
 
     ConBee  
-    `sudo GCFFlasher_internal -t 60 -d 0 -f deCONZ_Rpi_0x26400500.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_Rpi_0x26400500.bin.GCF`
     
     ConBee II  
     `GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
@@ -232,13 +232,13 @@ COM8              | DE1948474   | ConBee II
 9. Update the firmware. **Use the COM port from the previous step.**
 
     ConBee  
-    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_Rpi_0x26400500.bin.GCF`
+    `GCFFlasher -d COM8 -t 60 -f ../firmware/deCONZ_Rpi_0x26400500.bin.GCF`
 
     ConBee II  
-    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26780700.bin.GCF`
+    `GCFFlasher -d COM8 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26780700.bin.GCF`
 
     ConBee III  
-    `GCFFlasher -d COM7 -t 60 -f ../firmware/deCONZ_ConBeeIII_0x264e0900.bin.GCF`
+    `GCFFlasher -d COM8 -t 60 -f ../firmware/deCONZ_ConBeeIII_0x264e0900.bin.GCF`
 
 10. Output in Windows if flashing is successful
 ```raw
