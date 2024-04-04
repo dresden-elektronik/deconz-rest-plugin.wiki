@@ -5,7 +5,7 @@ However, there's a workaround which can be applied, but involves a change in dec
 1. Find the DB named `zll.db` on your file system
 2. Make sure deconz is NOT running
 3. Open the DB on the command line with sqlite3 (assuming here you go with Linux). `sqlite3 zll.db`
-4. Once connected to the DB, issue the following command: `update groups set state="deleted" where gid="0xFFF0";`
+4. Once connected to the DB, issue the following command: `UPDATE GROUPS SET state='deleted' WHERE gid='0xFFF0';`
 5. Close the DB again with `.exit`
 6. Start deconz again
 
