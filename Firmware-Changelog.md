@@ -6,7 +6,7 @@ Firmware files can be found in https://deconz.dresden-elektronik.de/deconz-firmw
 
 |Device      | Version
 |------------| -----------------
-|ConBee III  | 0x26500900
+|ConBee III  | 0x26510900
 |ConBee II   | 0x26780700
 |RaspBee II  | 0x26780700
 
@@ -20,6 +20,11 @@ Note: The number differences between I, II and III series *don't* represent feat
 ## ConBee III (Silabs)
 
 **Important:** Before flashing new firmware always make sure to create a backup in the Phoscon App. If after an firmware update settings network problems arise, please refer to [Wiki: Network Lost Issues](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Network-lost-issues) for instructions how to restore previous network configuration settings.
+
+* 0x26510900 Stable 2024-02-08
+  - Changed reset button behavior to a full non volatile flash erase
+  - **Breaking change:** Fixed configurations going missing after a firmware update.  
+    Downgrading from this version will potentially cause loss of configuration.
 
 * 0x26500900 Stable 2024-02-07
   - Fixed multiple issues related to joining via a non Coordinator Parent
