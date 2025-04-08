@@ -21,6 +21,16 @@ Note: The number differences between I, II and III series *don't* represent feat
 
 **Important:** Before flashing new firmware always make sure to create a backup in the Phoscon App. If after an firmware update settings network problems arise, please refer to [Wiki: Network Lost Issues](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Network-lost-issues) for instructions how to restore previous network configuration settings.
 
+* 0x26540900 Beta 2025-04-08
+  - Fixed a bug relating to failed join and rejoin attempts
+  - Migrated from GeckoSDK 4.3.2 to Simplicity Studio SDK 2024.12.1
+  - Improved UART-TX command throughput
+  - Changed default node descriptor to Rev. 20 for better device compatibility
+  - Added MAC Poll Indication for better SED responsiveness
+  - Added NetworkKey Param 2 (incl. seq. number)
+  - Streamlined APS-request process
+  - Tuned source routing params
+
 * 0x26530900 Stable 2024-07-02
   - Removed forced Trust Center Link Key transmission that caused problems joining some devices
   - Fix query of Install Code that is printed on ConBee III package
