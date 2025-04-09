@@ -51,7 +51,7 @@ In the terminal you can install the above mentioned docker container and use the
 
 
     ConBee III  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeIII_0x26500900.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeIII_0x26530900.bin.GCF`
 
     RaspBee II  
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_RaspBeeII_0x26780700.bin.GCF`
@@ -75,7 +75,7 @@ In the terminal you can install the above mentioned docker container and use the
     `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
 
     ConBee III  
-    `sudo GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_ConBeeIII_0x26500900.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_ConBeeIII_0x26530900.bin.GCF`
 
     You may run GCFFlasher with the additional parameter `-x 3` for verbose logging. In case manual flashing ConBee II fails with an error message similar to:  
     `flashing 160930 bytes: |======error: timeout flashing firmware after 3002 ms` 
@@ -115,7 +115,7 @@ In the terminal you can install the above mentioned docker container and use the
     `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeII_0x26780700.bin.GCF`
 
     ConBee III  
-    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeIII_0x26500900.bin.GCF`
+    `wget https://deconz.dresden-elektronik.de/deconz-firmware/deCONZ_ConBeeIII_0x26530900.bin.GCF`
 
 3. Flash deCONZ firmware. Change the filename according to your download in step 2. If you are using multiple USB devices, use `ls -la /dev/serial/by-id/` to check for the correct serial port.<br>
 
@@ -128,7 +128,7 @@ In the terminal you can install the above mentioned docker container and use the
     `GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
 
     ConBee III  
-    `GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_ConBeeIII_0x26500900.bin.GCF`
+    `GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_ConBeeIII_0x26530900.bin.GCF`
 
 4. [Optional] Update the deCONZ package as well.
 
@@ -238,7 +238,7 @@ COM8              | DE1948474   | ConBee II
     `GCFFlasher -d COM8 -t 60 -f ../firmware/deCONZ_ConBeeII_0x26780700.bin.GCF`
 
     ConBee III  
-    `GCFFlasher -d COM8 -t 60 -f ../firmware/deCONZ_ConBeeIII_0x264e0900.bin.GCF`
+    `GCFFlasher -d COM8 -t 60 -f ../firmware/deCONZ_ConBeeIII_0x26530900.bin.GCF`
 
 10. Output in Windows if flashing is successful
 ```raw
