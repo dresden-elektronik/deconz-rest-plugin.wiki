@@ -25,7 +25,7 @@ Note: The number differences between I, II and III series *don't* represent feat
   - Increased APS Indication Buffer Size 16->32
   - Increased UART TX Frame-Buffer Amount 8 ->16
   - Increased UART RX Frame-Buffer Amount 4 ->12
-  - Added TX Buffer Triage and Watchdog
+  - Added UART TX Buffer Triage and Watchdog
   - Fixes for APS indication read Request with SourceAddress-Option 0x4 (Both)
 
 * 0x26540900 Beta 2025-04-08
