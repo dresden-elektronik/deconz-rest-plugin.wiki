@@ -6,7 +6,7 @@ Firmware files can be found in https://deconz.dresden-elektronik.de/deconz-firmw
 
 |Device      | Version
 |------------| -----------------
-|ConBee III  | 0x26530900
+|ConBee III  | 0x26550900
 |ConBee II   | 0x26780700
 |RaspBee II  | 0x26780700
 
@@ -20,6 +20,13 @@ Note: The number differences between I, II and III series *don't* represent feat
 ## ConBee III (Silabs)
 
 **Important:** Before flashing new firmware always make sure to create a backup in the Phoscon App. If after an firmware update settings network problems arise, please refer to [Wiki: Network Lost Issues](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Network-lost-issues) for instructions how to restore previous network configuration settings.
+
+* 0x26550900 Stable 2025-04-14
+  - Increased APS Indication Buffer Size 16->32
+  - Increased UART TX Frame-Buffer Amount 8 ->16
+  - Increased UART RX Frame-Buffer Amount 4 ->12
+  - Added TX Buffer Triage and Watchdog
+  - Fixes for APS indcation read Request with SourceAddress-Option 0x4 (Both)
 
 * 0x26540900 Beta 2025-04-08
   - Fixed a bug relating to failed join and rejoin attempts
