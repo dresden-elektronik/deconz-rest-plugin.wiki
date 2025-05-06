@@ -125,10 +125,10 @@ In the terminal you can install the above mentioned docker container and use the
     `sudo GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_Rpi_0x26400500.bin.GCF`
     
     ConBee II  
-    `GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyACM0 -f deCONZ_ConBeeII_0x26780700.bin.GCF`
 
     ConBee III  
-    `GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_ConBeeIII_0x26550900.bin.GCF`
+    `sudo GCFFlasher_internal -t 60 -d /dev/ttyUSB0 -f deCONZ_ConBeeIII_0x26550900.bin.GCF`
 
 4. [Optional] Update the deCONZ package as well.
 
