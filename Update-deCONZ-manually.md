@@ -17,6 +17,7 @@ It is always recommended to use the latest stable version, refer to [Firmware Ch
 * [Update in Raspbian](#update-in-raspbian)
 * [Update in Ubuntu or Debian](#update-in-ubuntu-or-debian)
 * [Update in Windows](#update-in-windows)
+* [GCFFlasher standalone](#gcfflasher-standalone)
 
 ### Supported platforms
 * RaspBee, RaspBee II, ConBee, ConBee II and ConBee III
@@ -117,7 +118,7 @@ In the terminal you can install the above mentioned docker container and use the
 
 ## Update in Ubuntu or Debian
 
-*Note: If you have not yet installed deCONZ, you will need to do so in order to use the `GCFFlasher_internal` command below. You install the utility following the instructions here: [https://phoscon.de/en/conbee/install#ubuntu](https://phoscon.de/en/conbee/install#ubuntu)*
+*Note: If you have not yet installed deCONZ, you will need to do so in order to use the `GCFFlasher_internal` command below or alternatively install the [GCFFlasher standalone](#gcfflasher-standalone) package. You can install deCONZ incl. GCFFlasher following the instructions here: [https://phoscon.de/en/conbee/install#ubuntu](https://phoscon.de/en/conbee/install#ubuntu)*
 
 1. Login to your machine and stop the deCONZ service
 
@@ -162,7 +163,7 @@ In the terminal you can install the above mentioned docker container and use the
 
 ### Requirements
 
-- **GCFFlasher**. Can be downloaded here: https://deconz.dresden-elektronik.de/win/
+**GCFFlasher** can be downloaded from: https://github.com/dresden-elektronik/gcfflasher/releases
 
 Are you performing the update from a system, where you also have the deCONZ software running? Then continue to [this chapter](#update-on-a-system-where-deconz-is-already-installed).
 
@@ -272,6 +273,10 @@ bootloader synced: unlock! READY
 done, wait validation...
 firmware successful written
 ```
+## GCFFlasher standalone
+
+The command line firmware update tool GCFFlasher is also available as standalone package which doesn't require installation of deCONZ.
+The latest release can be downloaded from https://github.com/dresden-elektronik/gcfflasher/releases
 
 ### FAQ
 
