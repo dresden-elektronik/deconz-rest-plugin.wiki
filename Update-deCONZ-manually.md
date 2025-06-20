@@ -10,6 +10,7 @@ In case flashing doesn't succeed or causes any Zigbee network troubles afterward
 
 ### Guides
 
+* [Update ConBee via Browser](#update-via-browser)
 * [Update in Docker](#update-in-docker)
 * [Update in Raspbian](#update-in-raspbian)
 * [Update in Ubuntu or Debian](#update-in-ubuntu-or-debian)
@@ -23,6 +24,21 @@ In case flashing doesn't succeed or causes any Zigbee network troubles afterward
 * Ubuntu 20.04 LTS 64-Bit PC (AMD64)
 * Debian ~~Jessie~~, ~~Stretch~~, Buster, Bullseye and Bookworm
 * Windows 7, 10 and 11
+
+## Update ConBee via Browser
+
+This is the easiest method to update the firmware without the need to use command line tools.
+
+Visit https://phoscon.de/updater and follow the steps there (requires Google Chrome or MS Edge browser).
+
+**Important:** Supported products for the Web Updater:
+- FLS-M
+- ConBee III
+- ConBee II (coming soon)
+
+
+**Tip:** You can save the *updater* HTML page to your desktop it contains the full updater and also works locally.
+
 
 ## Update in Docker
 If you are using *deconz-community/deconz-docker* deCONZ Docker image the steps in this guide won't work.  
