@@ -6,6 +6,8 @@ In case flashing doesn't succeed or causes any Zigbee network troubles afterward
 
 **Warning:** It is strongly advised to use a native installation of one of the update methods. Virtual Machines _may_ work but are not supported, using a VM while trying to update firmware is on your own risk.
 
+It is always recommended to use the latest stable version, refer to [Firmware Changelog](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/Firmware-Changelog) for details on each version.
+
 ------------------------------------
 
 ### Guides
