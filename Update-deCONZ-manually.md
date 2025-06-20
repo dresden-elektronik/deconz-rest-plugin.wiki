@@ -12,7 +12,7 @@ It is always recommended to use the latest stable version, refer to [Firmware Ch
 
 ### Guides
 
-* [Update ConBee via Browser](#update-via-browser)
+* [Update ConBee via Browser](#update-conbee-via-browser)
 * [Update in Docker](#update-in-docker)
 * [Update in Raspbian](#update-in-raspbian)
 * [Update in Ubuntu or Debian](#update-in-ubuntu-or-debian)
