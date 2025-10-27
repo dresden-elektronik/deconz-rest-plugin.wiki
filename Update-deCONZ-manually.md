@@ -151,8 +151,8 @@ In the terminal you can install the above mentioned docker container and use the
 
 4. [Optional] Update the deCONZ package as well.
 
-    `wget https://deconz.dresden-elektronik.de/ubuntu/stable/deconz-2.25.3-qt5.deb`<br>
-    `sudo dpkg -i deconz-2.25.3-qt5.deb`
+    `wget https://deconz.dresden-elektronik.de/ubuntu/stable/deconz-2.31.2-qt5.deb`<br>
+    `sudo dpkg -i deconz-2.31.2-qt5.deb`
 
 5. Start deCONZ again.<br>
 
