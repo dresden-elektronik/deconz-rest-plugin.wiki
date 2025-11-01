@@ -113,6 +113,22 @@ E.g.: the resource item `attr/modelid` has a default parsing stanza. In that cas
 
 Try to use the good endpoint instead of "auto".
 
+**parse function parameters**
+
+<img width="460" height="138" alt="image" src="https://github.com/user-attachments/assets/c3b88c1d-d004-4872-bb09-658b99a2341f" />
+
+
+| Content | Description |
+| --- | ----------- |
+| **at** | The attribute ID in hex. |
+| **cl** | The cluster ID in hex. |
+| **ep** | The target endpoint on the device intended receiving the write. Can be provided as hex (with double quotes) or as decimal (without any quotes). |
+| **eval** | Optional in line processing of the item value. Mutually exclusive with _script_. |
+| **fn** | The function to use for the write operation. Currently available functions are:<br>zcl:attr, zcl:cmd, xiaomi:special, ias:zonestatus, tuya, numtostr, time |
+| **mf** | The manucaturer code ID for the attribute/command, if required. |
+| **script** | Includes optional data processing via an external script. Mutually exclusive with _eval_. |
+
+
 **write function parameters**
 
 <img width="306" height="172" alt="image" src="https://github.com/user-attachments/assets/198e6c88-1f80-4bfd-8f93-8acd094dc10f" />
