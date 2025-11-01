@@ -113,6 +113,24 @@ E.g.: the resource item `attr/modelid` has a default parsing stanza. In that cas
 
 Try to use the good endpoint instead of "auto".
 
+**write function parameters**
+
+<img width="306" height="172" alt="image" src="https://github.com/user-attachments/assets/198e6c88-1f80-4bfd-8f93-8acd094dc10f" />
+
+
+| Content | Available since | Description |
+| --- | --- | ----------- |
+| **at** | | The attribute ID in hex. |
+| **change.timeout** | v2.21.0-beta | The time in seconds to keep a state change internally alive.<br>[PR](https://github.com/dresden-elektronik/deconz-rest-plugin/pull/6323) |
+| **cl** | | The cluster ID in hex. |
+| **dt** | | The data type of the attribute in hex. |
+| **ep** | | The target endpoint on the device intended receiving the write. Can be provided as hex (with double quotes) or as decimal (without any quotes). |
+| **eval** | | Optional in line processing of the item value. Mutually exclusive with _script_. |
+| **fn** | | The function to use for the write operation. Currently available functions are:<br>zcl:attr, zcl:cmd, tuya |
+| **mf** | | The manucaturer code ID for the attribute/command, if required. |
+| **script** | | Includes optional data processing via an external script. Mutually exclusive with _eval_. |
+| **state.timeout** | v2.18.1-beta | The internal state change timeout in seconds. |
+
 **Scripts/Expressions**
 
 The above mentioned resource item files also contain a corresponding Script or Expression in case a function stanza is defined. If you wish or need to change the data processing, there're various deCONZ objects and methods which can be used. Taken from `device_js.h`:
