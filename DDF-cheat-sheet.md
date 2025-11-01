@@ -128,6 +128,17 @@ Try to use the good endpoint instead of "auto".
 | **mf** | The manucaturer code ID for the attribute/command, if required. |
 | **script** | Includes optional data processing via an external script. Mutually exclusive with _eval_. |
 
+**read function parameters**
+
+<img width="153" height="118" alt="image" src="https://github.com/user-attachments/assets/f5e04ace-7c5e-4d15-ac51-e5406012d2e6" />
+
+| Content | Description |
+| --- | ----------- |
+| **at** | The attribute ID in hex. |
+| **cl** | The cluster ID in hex. |
+| **ep** | The target endpoint on the device intended receiving the write. Can be provided as hex (with double quotes) or as decimal (without any quotes). |
+| **fn** | The function to use for the write operation. Currently available functions are:<br>zcl:attr, zcl:cmd, xiaomi:special, ias:zonestatus, tuya, numtostr, time |
+| **mf** | The manucaturer code ID for the attribute/command, if required. |
 
 **write function parameters**
 
