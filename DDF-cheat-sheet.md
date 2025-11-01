@@ -121,7 +121,7 @@ Try to use the good endpoint instead of "auto".
 | Content | Available since | Description |
 | --- | --- | ----------- |
 | **at** | | The attribute ID in hex. |
-| **change.timeout** | v2.21.0-beta | The time in seconds to keep a state change internally alive.<br>[PR](https://github.com/dresden-elektronik/deconz-rest-plugin/pull/6323) |
+| **change.timeout** | [v2.21.0-beta](https://github.com/dresden-elektronik/deconz-rest-plugin/pull/6323) | The time in seconds to keep a state change internally alive. |
 | **cl** | | The cluster ID in hex. |
 | **dt** | | The data type of the attribute in hex. |
 | **ep** | | The target endpoint on the device intended receiving the write. Can be provided as hex (with double quotes) or as decimal (without any quotes). |
@@ -129,7 +129,7 @@ Try to use the good endpoint instead of "auto".
 | **fn** | | The function to use for the write operation. Currently available functions are:<br>zcl:attr, zcl:cmd, tuya |
 | **mf** | | The manucaturer code ID for the attribute/command, if required. |
 | **script** | | Includes optional data processing via an external script. Mutually exclusive with _eval_. |
-| **state.timeout** | v2.18.1-beta | The internal state change timeout in seconds. |
+| **state.timeout** | [v2.18.1-beta](https://github.com/dresden-elektronik/deconz-rest-plugin/pull/6290) | The internal state change timeout in seconds. |
 
 **Scripts/Expressions**
 
