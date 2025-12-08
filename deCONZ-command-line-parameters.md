@@ -34,10 +34,15 @@ This parameter explicitly specifies the HTTP port for deCONZ webserver to use.
 
 Example: `/usr/bin/deCONZ --http-port=8080`
 
+### https-port=\<Port>
+This parameter explicitly specifies the HTTPS port for deCONZ webserver to use. The default setting is to use port 443, it can be disabled with value 0.
+
+Example: `/usr/bin/deCONZ --https-port=8443`
+
 ### http-root
 
 ### ws-port=\<Port>
-This parameter explicitly specifies the websocket port for deCONZ to use.
+This parameter explicitly specifies the websocket port for deCONZ to use. This parameter might be omitted, as deconz can serve websockets on the same port as web traffic, giving the option to use secure websocket (WSS) since v2.32.0.
 
 Example: `/usr/bin/deCONZ --http-port=8080 --ws-port=8081`
 
