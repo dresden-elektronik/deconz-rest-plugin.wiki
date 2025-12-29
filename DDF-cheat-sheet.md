@@ -153,8 +153,10 @@ Try to use the good endpoint instead of "auto".
 | **dt** | | The data type of the attribute in hex. |
 | **ep** | | The target endpoint on the device intended receiving the write. Can be provided as hex (with double quotes) or as decimal (without any quotes). |
 | **eval** | | Optional in line processing of the item value. Mutually exclusive with _script_. |
+| **fc** | | ZCLFrame Control field. One byte, allowing to set frame type, manufacturer specific, direction and default response |
 | **fn** | | The function to use for the write operation. Currently available functions are:<br>zcl:attr, zcl:cmd, tuya |
 | **mf** | | The manucaturer code ID for the attribute/command, if required. |
+| **noseq** | | (optional) Ignore the response sequence number. This is a bool value which must be set to `true` to be considered.<br>IT MUST ONLY BE USED IF EXPLICITLY NEEDED! |
 | **script** | | Includes optional data processing via an external script. Mutually exclusive with _eval_. |
 | **state.timeout** | [v2.18.1-beta](https://github.com/dresden-elektronik/deconz-rest-plugin/pull/6290) | The internal state change timeout in seconds. |
 
