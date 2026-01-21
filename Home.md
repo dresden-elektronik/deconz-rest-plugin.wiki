@@ -12,8 +12,8 @@ Welcome to the deconz-rest-plugin wiki!
 
 - [deCONZ on macOS](deCONZ-on-macOS)
 - [Enable core dumps on Raspbian](Enable-core-dumps-on-Raspbian)
+- [How to change deCONZ HTTP/Websocket port on Linux](https://github.com/dresden-elektronik/deconz-rest-plugin/wiki/How-to-change-deCONZ-HTTP-and-Websocket-port-on-Linux)
 - [How to read Clusters](How-to-read-Clusters)
-
 - [Hue API Compatibility](Hue-API-Compatibility)
 - [Network lost issues](Network-lost-issues)
 - [Network lost and configuration restore does not help](Network-lost-and-configuration-restore-does-not-help)
