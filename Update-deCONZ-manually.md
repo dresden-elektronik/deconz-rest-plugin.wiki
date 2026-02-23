@@ -298,7 +298,7 @@ There might be occasions where the stick still refuses to flash. In that case:
 
 * Unplug the ConBee and wait 10 seconds
 * Issue the command to flash, make sure you you've selected the correct device on your system for the `-d` parameter and also ensure to use `-t 60 -x 3`
-* Attach the ConBee again
+* **Keep the command running**, and attach the ConBee again
 
 That typically gets the flash process going.
 
