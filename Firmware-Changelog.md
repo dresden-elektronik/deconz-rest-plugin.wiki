@@ -73,6 +73,16 @@ Note: The number differences between I, II and III series *don't* represent feat
 
 ## ConBee II and RaspBee II (R21)
 
+* 0x28010700 Beta 2026-10-09
+     - Added Zigbee sniffer (promiscuous) mode: the host enables it via `ZM_CMD_SNIFFER` (0x23) and raw 802.15.4 frames are pushed to the host as
+ `ZM_CMD_PHY_FRAME` (0x1B). Detected by FEATURE request `FEATURE_SNIFFER` (0x12).
+     - Rewrote the USB device driver. Fixes devices which did not enumerate reliably and links which got stuck after the host closed and
+ re-opened the port.
+     - Improved serial protocol throughput — transmit data is drained through a TX ring buffer instead of waiting for each USB transmit callback.
+     - Support NWK key sequence number in the protocol and NVRAM.
+     - Reduced flash and RAM usage by removing unused stack code, which pays for the sniffer buffers.
+     - This beta is for ConBee II only, RaspBee II follows.
+
 * 0x26780700 Beta 2022-05-15
   - Improve handling the case when an end-device switches parent from router to the coordinator.
   - Improve handling of neighbor table, preventing registered end-devices not to be replaced by routers.
