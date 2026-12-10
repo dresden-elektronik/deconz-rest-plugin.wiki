@@ -73,6 +73,11 @@ Note: The number differences between I, II and III series *don't* represent feat
 
 ## ConBee II and RaspBee II (R21)
 
+* 0x28020700 Beta 2026-12-10
+     - Fixed the "free APS request slots" status flag (0x20). It now reports whether a request slot is free at the moment the status is sent. Before, it stayed set even when all 10 slots were in use, so hosts sending many commands at once (more than ~10, e.g. switching many lights) got BUSY responses and commands were lost.
+     - Push a status change when a firmware-internal ZCL default response frees a slot of a full request pool.
+     - For ConBee II and RaspBee II, includes all changes of 0x28010700.
+
 * 0x28010700 Beta 2026-10-09
      - Added Zigbee sniffer (promiscuous) mode: the host enables it via `ZM_CMD_SNIFFER` (0x23) and raw 802.15.4 frames are pushed to the host as
  `ZM_CMD_PHY_FRAME` (0x1B). Detected by FEATURE request `FEATURE_SNIFFER` (0x12).
