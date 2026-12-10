@@ -73,6 +73,10 @@ Note: The number differences between I, II and III series *don't* represent feat
 
 ## ConBee II and RaspBee II (R21)
 
+* 0x28030700 Beta 2026-12-10
+     - Fixed lost incoming frames when many devices answer at once. The firmware buffered only 3 received frames for the host; when the buffer was full, further frames were dropped although the sender had already received an APS ACK, so the device did not retry. Hosts saw timeouts ("no response") even though the device had executed the command. The buffer now holds 10 frames.
+     - When the buffer runs low, the firmware withholds APS ACKs for incoming unicast frames to its application endpoints, so devices retry until the host has read the queued frames instead of their frames being lost.
+
 * 0x28020700 Beta 2026-12-10
      - Fixed the "free APS request slots" status flag (0x20). It now reports whether a request slot is free at the moment the status is sent. Before, it stayed set even when all 10 slots were in use, so hosts sending many commands at once (more than ~10, e.g. switching many lights) got BUSY responses and commands were lost.
      - Push a status change when a firmware-internal ZCL default response frees a slot of a full request pool.
