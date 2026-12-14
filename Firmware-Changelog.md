@@ -73,6 +73,13 @@ Note: The number differences between I, II and III series *don't* represent feat
 
 ## ConBee II and RaspBee II (R21)
 
+* 0x28040700 Beta 2026-12-14
+     - Fixed the firmware crashing and restarting when devices join or rejoin the network. Commands sent at that moment were lost, and the host could wait a long time for an answer.
+     - Improved pairing of routers (e.g. mains-powered lights and plugs) that connect directly to the coordinator; replies now reach them right after joining.
+     - Fixed a crash and an occasional hang when the network is restarted while commands are being sent. Pending commands now report an error instead of never finishing.
+     - Fixed a rare case where the firmware stopped sending commands until it was restarted.
+     - After an internal error the firmware now restarts right away instead of freezing for about 16 seconds.
+
 * 0x28030700 Beta 2026-12-10
      - Fixed lost incoming frames when many devices answer at once. The firmware buffered only 3 received frames for the host; when the buffer was full, further frames were dropped although the sender had already received an APS ACK, so the device did not retry. Hosts saw timeouts ("no response") even though the device had executed the command. The buffer now holds 10 frames.
      - When the buffer runs low, the firmware withholds APS ACKs for incoming unicast frames to its application endpoints, so devices retry until the host has read the queued frames instead of their frames being lost.
